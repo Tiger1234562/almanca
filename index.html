@@ -138,6 +138,10 @@ body.bt{font-size:18px}body.bt .opt,body.bt .tok{font-size:20px}body.bt .q{font-
 .kj{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center;margin:14px 0 4px}.kj label{color:var(--mu);font-weight:600;text-align:right}.kj .kfix{grid-column:2;color:var(--ok);font-weight:700;font-size:14px;margin-top:-4px}.kj .kfix:empty{display:none}
 .kj input.kok{border-color:var(--ok);background:rgba(88,204,2,.12)}.kj input.kbad{border-color:var(--bad);background:rgba(255,75,75,.1)}
 .tip{background:rgba(255,200,0,.14);border:1px solid rgba(255,200,0,.45);border-radius:10px;padding:7px 10px;font-size:13.5px;margin-top:8px;text-align:left;font-weight:500}
+.sec{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;margin:22px 2px 4px;padding:0;background:none;border:0;font-size:18px;font-weight:800;text-align:left}.sec .mu{font-weight:400;font-size:13px;text-align:right}
+button.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0 4px}
+.uhr{display:flex;align-items:center;gap:6px}.pinb{background:rgba(255,255,255,.18);border:0;border-radius:10px;font-size:15px;padding:4px 6px;opacity:.45}.pinb.on{opacity:1;background:rgba(255,255,255,.35)}
+.nt{border-collapse:collapse;margin:8px 0;font-size:13.5px;width:100%}.nt td,.nt th{border:1px solid var(--line);padding:4px 6px;text-align:left}.nt th{color:var(--mu);font-weight:600}.note b{color:var(--tx)}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -452,7 +456,7 @@ die|Hilfe|yardım|
 der|Notfall|acil durum|Notfälle`,sent:`Ich habe einen Termin beim Arzt.|Doktorda randevum var.
 Mein Kopf tut weh.|Başım ağrıyor.
 Wo ist die Apotheke?|Eczane nerede?`},
-{id:'u26',t:'Konjunktionen',ic:'🔗',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`Ich lerne Deutsch, ___ ich in Berlin wohne.|weil|aber|oder|Berlin'de yaşadığım için Almanca öğreniyorum.
+{id:'u26',t:'Konjunktionen',ic:'🔗',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Ich lerne Deutsch, ___ ich in Berlin wohne.|weil|aber|oder|Berlin'de yaşadığım için Almanca öğreniyorum.
 Ich weiß, ___ du müde bist.|dass|weil|und|Yorgun olduğunu biliyorum.
 Ich bleibe zu Hause, ___ ich krank bin.|weil|dass|oder|Hasta olduğum için evde kalıyorum.
 Möchtest du Tee ___ Kaffee?|oder|aber|weil|Çay mı kahve mi istersin?
@@ -537,10 +541,198 @@ Ich ___ früh aufstehen. (müssen)|musste|muss|müsste|Erken kalkmak zorundaydı
 Wir ___ den Film im Kino. (sehen)|sahen|sehten|sahten|Filmi sinemada gördük.
 Der Zug ___ pünktlich. (kommen)|kam|kommte|kamm|Tren zamanında geldi.
 Er ___ mir ein Geschenk. (geben)|gab|gebte|gibt|Bana bir hediye verdi.
-Ich ___ das nicht. (wissen)|wusste|wisste|weiß|Bunu bilmiyordum.`}
+Ich ___ das nicht. (wissen)|wusste|wisste|weiß|Bunu bilmiyordum.`},
+{id:'u34',t:'Konjunktiv II: Wünsche',ic:'💭',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Ich ___ gern mehr Zeit. (haben)|hätte|habe|hatte|Daha çok vaktim olsun isterdim.
+Es ___ schön, wenn du mitkommen würdest. (sein)|wäre|war|ist|Benimle gelsen güzel olurdu.
+___ Sie mir bitte helfen? (können)|Könnten|Konnten|Kann|Bana yardım edebilir miydiniz?
+Wenn ich reich ___, würde ich viel reisen. (sein)|wäre|war|bin|Zengin olsaydım çok seyahat ederdim.
+Wenn ich ein Auto ___, würde ich ans Meer fahren. (haben)|hätte|hatte|habe|Arabam olsaydı denize giderdim.
+Ich ___ gern in Hamburg wohnen. (werden)|würde|wurde|werde|Hamburg'da yaşamak isterdim.
+___ du mir das Salz geben? (können)|Könntest|Konntest|Könntet|Bana tuzu verebilir misin?
+Was ___ du machen, wenn du Millionär wärst? (werden)|würdest|wurdest|wirst|Milyoner olsaydın ne yapardın?
+Ich wünschte, ich ___ besser Deutsch sprechen. (können)|könnte|konnte|kann|Keşke daha iyi Almanca konuşabilsem.
+___ es möglich, den Termin zu verschieben? (sein)|Wäre|War|Würde|Randevuyu ertelemek mümkün olur muydu?`},
+{id:'u35',t:'Konjunktiv II: Ratschläge',ic:'🧭',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Du ___ mehr schlafen. (sollen)|solltest|solltet|sollte|Daha çok uyumalısın.
+An deiner Stelle ___ ich zum Arzt gehen. (werden)|würde|wurde|werde|Senin yerinde olsam doktora giderdim.
+Ihr ___ weniger Kaffee trinken. (sollen)|solltet|solltest|sollten|Daha az kahve içmelisiniz.
+Wenn ich du ___, würde ich die Stelle nehmen. (sein)|wäre|war|bist|Senin yerinde olsam o işi alırdım.
+Es ___ besser, früher loszufahren. (sein)|wäre|war|würde|Daha erken yola çıkmak daha iyi olurdu.
+Wenn ich mehr Geld hätte, ___ ich ein Auto kaufen. (werden)|würde|wurde|werde|Daha çok param olsaydı araba alırdım.
+Wenn es nicht so kalt ___, würden wir spazieren gehen. (sein)|wäre|war|ist|Bu kadar soğuk olmasaydı yürüyüşe çıkardık.
+Ich ___ an deiner Stelle mehr Deutsch sprechen. (werden)|würde|werde|wurde|Senin yerinde olsam daha çok Almanca konuşurdum.
+Du ___ dich bei ihm entschuldigen. (sollen)|solltest|solltet|sollten|Ondan özür dilemelisin.
+Wenn ich Zeit gehabt ___, wäre ich gekommen. (haben)|hätte|habe|hatte|Vaktim olsaydı gelirdim.`},
+{id:'u36',t:'Indirekte Fragen',ic:'❔',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Können Sie mir sagen, ___ der Bahnhof ist?|wo|ob|dass|Tren istasyonunun nerede olduğunu söyleyebilir misiniz?
+Ich weiß nicht, ___ er heute kommt.|ob|wenn|was|Bugün gelip gelmeyeceğini bilmiyorum.
+Weißt du, ___ der Kurs beginnt?|wann|wenn|als|Kursun ne zaman başladığını biliyor musun?
+Ich möchte wissen, ___ Sie morgen Zeit haben.|ob|dass|was|Yarın vaktiniz olup olmadığını öğrenmek istiyorum.
+Ich frage mich, warum er nicht ___. (anrufen)|anruft|ruft an|anrufen|Neden aramadığını merak ediyorum.
+Wissen Sie, wo ich eine Fahrkarte kaufen ___? (können)|kann|kannst|können|Nereden bilet alabileceğimi biliyor musunuz?
+Können Sie mir erklären, ___ das funktioniert?|wie|was|wo|Bunun nasıl çalıştığını bana açıklayabilir misiniz?
+Er hat gefragt, ___ ich morgen Zeit habe.|ob|dass|wenn|Yarın vaktim olup olmadığını sordu.
+Weißt du, wer das ___? (sein)|ist|sein|bist|Bunun kim olduğunu biliyor musun?
+Können Sie mir sagen, wie viel die Fahrkarte ___? (kosten)|kostet|kosten|kostest|Biletin ne kadar olduğunu söyleyebilir misiniz?`},
+{id:'u37',t:'Reflexive Verben',ic:'🪞',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Ich freue ___ auf das Wochenende.|mich|mir|sich|Hafta sonunu dört gözle bekliyorum.
+Du musst ___ beeilen!|dich|dir|sich|Acele etmelisin!
+Er interessiert ___ für Fußball.|sich|ihn|ihm|Futbolla ilgileniyor.
+Wir treffen ___ um acht Uhr.|uns|euch|sich|Saat sekizde buluşuyoruz.
+Habt ihr ___ schon angemeldet?|euch|uns|sich|Kaydınızı yaptırdınız mı?
+Ich wasche ___ die Hände.|mir|mich|sich|Ellerimi yıkıyorum.
+Sie ärgert ___ über den Lärm.|sich|ihr|ihn|Gürültüye sinirleniyor.
+Ich ziehe ___ schnell an.|mich|mir|sich|Hızlıca giyiniyorum.
+Kannst du ___ das vorstellen?|dir|dich|sich|Bunu hayal edebiliyor musun?
+Die Kinder ___ sich auf die Ferien. (freuen)|freuen|freut|freust|Çocuklar tatili dört gözle bekliyor.`},
+{id:'u38',t:'Verben mit Präpositionen',ic:'🔗',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Ich warte ___ den Bus.|auf|für|an|Otobüsü bekliyorum.
+Ich denke oft ___ meine Familie.|an|auf|über|Ailemi sık sık düşünüyorum.
+Wir freuen uns ___ den Urlaub im Sommer.|auf|an|für|Yazdaki tatili dört gözle bekliyoruz.
+Sie freut sich sehr ___ das Geschenk, das sie bekommen hat.|über|auf|an|Aldığı hediyeye çok seviniyor.
+Er hat Angst ___ der Prüfung.|vor|von|für|Sınavdan korkuyor.
+Kannst du dich ___ die Katze kümmern?|um|für|an|Kediyle ilgilenebilir misin?
+Wir sprechen ___ das Wetter.|über|von|an|Hava hakkında konuşuyoruz.
+Ich träume ___ einer Reise nach Japan.|von|über|auf|Japonya'ya bir seyahat hayal ediyorum.
+___ wartest du? – Auf den Zug.|Worauf|Wofür|Woran|Neyi bekliyorsun? – Treni.
+Freust du dich auf die Party? – Ja, ich freue mich sehr ___.|darauf|dafür|daran|Partiyi bekliyor musun? – Evet, çok bekliyorum.`},
+{id:'u39',t:'wenn, als, wann',ic:'⏳',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`___ ich ein Kind war, wohnte ich in Ankara.|Als|Wenn|Wann|Çocukken Ankara'da oturuyordum.
+___ es regnet, bleibe ich zu Hause.|Wenn|Als|Wann|Yağmur yağarsa evde kalırım.
+Immer ___ ich Zeit habe, lese ich.|wenn|als|wann|Ne zaman vaktim olsa okurum.
+___ ich nach Berlin kam, konnte ich kein Deutsch.|Als|Wenn|Wann|Berlin'e geldiğimde hiç Almanca bilmiyordum.
+___ kommst du nach Hause?|Wann|Wenn|Als|Eve ne zaman geliyorsun?
+Ruf mich an, ___ du angekommen bist.|wenn|als|wann|Vardığında beni ara.
+___ wir gestern im Kino waren, hat mein Handy geklingelt.|Als|Wenn|Wann|Dün sinemadayken telefonum çaldı.
+Ich weiß nicht, ___ der Zug abfährt.|wann|wenn|als|Trenin ne zaman kalktığını bilmiyorum.
+Jedes Mal, ___ ich ihn sehe, lacht er.|wenn|als|wann|Onu her gördüğümde gülüyor.
+Ich war sehr glücklich, ___ ich die Prüfung bestanden habe.|als|wenn|wann|Sınavı geçtiğimde çok mutluydum.`},
+{id:'u40',t:'Adjektive mit der/die/das',ic:'🎨',kind:'gram',lab:'Dilbilgisi',lv:'A2',items:`Der ___ Mann ist mein Lehrer. (alt)|alte|alten|alter|Yaşlı adam benim öğretmenim.
+Ich kaufe den ___ Laptop. (neu)|neuen|neue|neuer|Yeni dizüstünü alıyorum.
+Die ___ Wohnung ist teuer. (groß)|große|großen|großer|Büyük daire pahalı.
+Das ___ Auto gehört mir. (rot)|rote|roten|rotes|Kırmızı araba benim.
+Ich wohne in dem ___ Haus. (gelb)|gelben|gelbe|gelbes|Sarı evde oturuyorum.
+Wir helfen der ___ Frau. (alt)|alten|alte|alter|Yaşlı kadına yardım ediyoruz.
+Die ___ Kinder spielen im Park. (klein)|kleinen|kleine|kleiner|Küçük çocuklar parkta oynuyor.
+Siehst du den ___ Hund? (schwarz)|schwarzen|schwarze|schwarzer|Siyah köpeği görüyor musun?
+Ich spreche mit dem ___ Kollegen. (neu)|neuen|neue|neuem|Yeni iş arkadaşıyla konuşuyorum.
+Ich nehme die ___ Tasche. (blau)|blaue|blauen|blauer|Mavi çantayı alıyorum.`},
+{id:'u42',t:'Passiv',ic:'🏗️',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`Das Haus ___ gerade gebaut.|wird|werden|hat|Ev şu an inşa ediliyor.
+Die Briefe ___ heute verschickt.|werden|wird|haben|Mektuplar bugün gönderiliyor.
+In Deutschland ___ viel Brot gegessen.|wird|werden|hat|Almanya'da çok ekmek yenir.
+Der Film wurde 2010 ___. (drehen)|gedreht|drehte|dreht|Film 2010'da çekildi.
+Die Prüfung ___ morgen geschrieben.|wird|werden|wurde|Sınav yarın yazılacak.
+Das Fenster ___ gestern repariert.|wurde|wird|werden|Pencere dün tamir edildi.
+Hier ___ nicht geraucht.|wird|werden|ist|Burada sigara içilmez.
+Die Wohnung muss renoviert ___.|werden|wird|wurde|Dairenin yenilenmesi gerekiyor.
+Das Paket wird ___ der Post gebracht.|von|mit|durch|Paket postacı tarafından getiriliyor.
+Die Rechnungen ___ letzte Woche bezahlt.|wurden|werden|wurde|Faturalar geçen hafta ödendi.`},
+{id:'u43',t:'Relativsätze',ic:'🧷',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`Das ist der Mann, ___ neben mir wohnt.|der|den|dem|Bu yanımda oturan adam.
+Das ist die Frau, ___ ich gestern getroffen habe.|die|der|den|Bu dün karşılaştığım kadın.
+Das ist das Buch, ___ ich gerade lese.|das|die|dem|Bu şu an okuduğum kitap.
+Der Kollege, ___ ich helfe, ist neu.|dem|den|der|Yardım ettiğim iş arkadaşı yeni.
+Die Stadt, in ___ ich wohne, ist groß.|der|die|dem|Oturduğum şehir büyük.
+Das ist der Laptop, ___ ich gekauft habe.|den|der|dem|Bu satın aldığım dizüstü.
+Die Leute, ___ hier arbeiten, sind nett.|die|der|denen|Burada çalışan insanlar nazik.
+Die Kinder, mit ___ ich spiele, sind laut.|denen|die|der|Birlikte oynadığım çocuklar gürültülü.
+Das Haus, ___ Dach rot ist, gehört uns.|dessen|das|dem|Çatısı kırmızı olan ev bizim.
+Der Kurs, ___ um neun Uhr beginnt, ist voll.|der|den|dem|Saat dokuzda başlayan kurs dolu.`},
+{id:'u44',t:'Infinitiv mit zu',ic:'➡️',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`Ich habe keine Lust, heute ___ kochen.|zu|um|für|Bugün yemek yapmaya hiç hevesim yok.
+Es ist wichtig, jeden Tag Deutsch ___ üben.|zu|um|für|Her gün Almanca çalışmak önemli.
+Vergiss nicht, die Tür ___ schließen.|zu|um|zum|Kapıyı kapatmayı unutma.
+Ich versuche, früher ___. (aufstehen)|aufzustehen|zu aufstehen|aufstehen|Daha erken kalkmaya çalışıyorum.
+Er hat vor, nach Spanien ___. (fahren)|zu fahren|fahren|fährt|İspanya'ya gitmeyi planlıyor.
+Hast du Zeit, mir ___? (helfen)|zu helfen|helfen|hilfst|Bana yardım etmeye vaktin var mı?
+Ich kann heute leider nicht ___. (kommen)|kommen|zu kommen|komme|Maalesef bugün gelemem.
+Es macht Spaß, mit dir ___. (sprechen)|zu sprechen|sprechen|sprichst|Seninle konuşmak eğlenceli.
+Ich habe angefangen, Gitarre ___. (spielen)|zu spielen|spielen|gespielt|Gitar çalmaya başladım.
+Er hofft, bald eine Wohnung ___. (finden)|zu finden|finden|gefunden|Yakında bir daire bulmayı umuyor.`},
+{id:'u45',t:'um … zu, damit',ic:'🎯',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`Ich lerne Deutsch, ___ in Deutschland zu arbeiten.|um|damit|dass|Almanya'da çalışmak için Almanca öğreniyorum.
+Ich spreche langsam, ___ du mich verstehst.|damit|um|dass|Beni anlaman için yavaş konuşuyorum.
+Er spart Geld, ___ ein Auto zu kaufen.|um|damit|weil|Araba almak için para biriktiriyor.
+Wir fahren früh los, ___ wir pünktlich sind.|damit|um|obwohl|Zamanında orada olmak için erken yola çıkıyoruz.
+Sie geht zum Arzt, ___ wieder gesund zu werden.|um|damit|dass|Yeniden sağlıklı olmak için doktora gidiyor.
+Ich schreibe es auf, ___ ich es nicht vergesse.|damit|um|ob|Unutmamak için not alıyorum.
+Ich brauche den Laptop, ___ zu arbeiten.|um|damit|für|Çalışmak için dizüstüne ihtiyacım var.
+Ich erkläre es dir noch einmal, ___ du es verstehst.|damit|um|ob|Anlaman için sana bir kez daha açıklıyorum.
+Er geht ins Fitnessstudio, ___ fit zu bleiben.|um|damit|wenn|Formda kalmak için spor salonuna gidiyor.
+Mach bitte das Fenster zu, ___ es nicht kalt wird.|damit|um|als|Soğuk olmasın diye lütfen pencereyi kapat.`},
+{id:'u46',t:'obwohl, trotzdem, deshalb',ic:'⚖️',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`___ es regnet, gehe ich spazieren.|Obwohl|Trotzdem|Deshalb|Yağmur yağmasına rağmen yürüyüşe çıkıyorum.
+Es regnet. ___ gehe ich spazieren.|Trotzdem|Obwohl|Weil|Yağmur yağıyor. Yine de yürüyüşe çıkıyorum.
+Ich bin krank. ___ bleibe ich zu Hause.|Deshalb|Trotzdem|Obwohl|Hastayım. Bu yüzden evde kalıyorum.
+Er ist müde, ___ er viel geschlafen hat.|obwohl|deshalb|trotzdem|Çok uyumasına rağmen yorgun.
+Die Wohnung ist teuer. ___ nehmen wir sie.|Trotzdem|Obwohl|Deshalb|Daire pahalı. Yine de tutuyoruz.
+Ich habe morgen eine Prüfung. ___ lerne ich heute.|Deshalb|Trotzdem|Obwohl|Yarın sınavım var. Bu yüzden bugün çalışıyorum.
+___ ich wenig Zeit habe, helfe ich dir.|Obwohl|Deshalb|Trotzdem|Az vaktim olmasına rağmen sana yardım ediyorum.
+Der Bus kam zu spät. ___ habe ich den Zug verpasst.|Deshalb|Trotzdem|Obwohl|Otobüs geç geldi. Bu yüzden treni kaçırdım.
+Sie spricht gut Deutsch, ___ sie erst seit einem Jahr hier ist.|obwohl|deshalb|trotzdem|Sadece bir yıldır burada olmasına rağmen iyi Almanca konuşuyor.
+Das Wetter war schlecht. ___ hatten wir viel Spaß.|Trotzdem|Deshalb|Obwohl|Hava kötüydü. Yine de çok eğlendik.`},
+{id:'u47',t:'bevor, nachdem, während',ic:'🕰️',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`___ ich esse, wasche ich mir die Hände.|Bevor|Nachdem|Während|Yemekten önce ellerimi yıkarım.
+___ er gegessen hatte, ging er spazieren.|Nachdem|Bevor|Während|Yemek yedikten sonra yürüyüşe çıktı.
+___ ich koche, höre ich Musik.|Während|Nachdem|Als|Yemek yaparken müzik dinlerim.
+Nachdem wir den Film gesehen ___, gingen wir nach Hause.|hatten|haben|hätten|Filmi izledikten sonra eve gittik.
+Nachdem sie angekommen ___, rief sie mich an.|war|hatte|ist|Vardıktan sonra beni aradı.
+___ ich in Berlin wohne, lerne ich Deutsch.|Seit|Bis|Bevor|Berlin'de oturduğumdan beri Almanca öğreniyorum.
+Warte hier, ___ ich zurückkomme.|bis|seit|während|Ben dönene kadar burada bekle.
+Ich hatte das Buch schon ___, als der Film kam. (lesen)|gelesen|lesen|las|Film çıktığında kitabı çoktan okumuştum.
+___ du gehst, mach bitte das Licht aus.|Bevor|Nachdem|Seit|Gitmeden önce lütfen ışığı kapat.
+Als ich ankam, ___ der Zug schon abgefahren. (sein)|war|hatte|wurde|Vardığımda tren çoktan kalkmıştı.`},
+{id:'u48',t:'Genitiv',ic:'🏷️',kind:'gram',lab:'Dilbilgisi',lv:'B1',items:`Das ist das Auto ___ Lehrers.|des|der|dem|Bu öğretmenin arabası.
+Die Farbe ___ Tasche gefällt mir.|der|des|die|Çantanın rengi hoşuma gidiyor.
+Das Ende ___ Films war traurig.|des|der|dem|Filmin sonu üzücüydü.
+___ des Regens bleiben wir zu Hause.|Wegen|Trotz|Während|Yağmur yüzünden evde kalıyoruz.
+___ des schlechten Wetters sind wir gewandert.|Trotz|Wegen|Während|Kötü havaya rağmen yürüyüş yaptık.
+___ des Kurses darf man nicht telefonieren.|Während|Wegen|Trotz|Kurs sırasında telefonla konuşulmaz.
+Das ist die Wohnung meiner ___. (Schwester)|Schwester|Schwesters|Schwestern|Bu kız kardeşimin dairesi.
+Das Zimmer meines ___ ist klein. (Bruder)|Bruders|Bruder|Brudern|Erkek kardeşimin odası küçük.
+Die Meinung ___ Kunden ist wichtig. (Plural)|der|des|den|Müşterilerin fikri önemli.
+Der Name ___ Kindes ist Lea.|des|der|dem|Çocuğun adı Lea.`},
+{id:'u49',t:'Medien & Technik',ic:'💻',kind:'noun',lab:'İsimler',lv:'B1',items:`der|Bildschirm|ekran|Bildschirme
+die|Nachricht|haber, mesaj|Nachrichten
+das|Passwort|şifre|Passwörter
+die|Datei|dosya|Dateien
+der|Drucker|yazıcı|Drucker
+das|Netzwerk|ağ|Netzwerke
+die|Anwendung|uygulama|Anwendungen
+der|Akku|batarya|Akkus
+die|Zeitung|gazete|Zeitungen
+die|Sendung|yayın, program; gönderi|Sendungen`,sent:`Ich habe mein Passwort vergessen.|Şifremi unuttum.
+Der Akku ist fast leer.|Batarya neredeyse bitmiş.
+Hast du meine Nachricht bekommen?|Mesajımı aldın mı?`},
+{id:'u50',t:'Umwelt & Natur',ic:'🌳',kind:'noun',lab:'İsimler',lv:'B1',items:`die|Umwelt|çevre|
+der|Müll|çöp|
+das|Klima|iklim|
+die|Energie|enerji|Energien
+der|Wald|orman|Wälder
+die|Luft|hava (solunan)|
+das|Tier|hayvan|Tiere
+die|Pflanze|bitki|Pflanzen
+der|Fluss|nehir|Flüsse
+die|Verpackung|ambalaj|Verpackungen`,sent:`Wir müssen die Umwelt schützen.|Çevreyi korumalıyız.
+Der Müll wird getrennt.|Çöpler ayrıştırılıyor.
+Im Wald ist die Luft sauber.|Ormanda hava temiz.`},
+{id:'u51',t:'Behörden & Alltag',ic:'📋',kind:'noun',lab:'İsimler',lv:'B1',items:`der|Antrag|başvuru (resmî)|Anträge
+das|Formular|form|Formulare
+die|Behörde|resmî daire|Behörden
+der|Ausweis|kimlik|Ausweise
+die|Versicherung|sigorta|Versicherungen
+die|Steuer|vergi|Steuern
+die|Gebühr|harç, ücret|Gebühren
+die|Unterschrift|imza|Unterschriften
+die|Frist|süre, son tarih|Fristen
+die|Bescheinigung|belge|Bescheinigungen`,sent:`Ich muss einen Antrag stellen.|Bir başvuru yapmam gerekiyor.
+Bitte füllen Sie das Formular aus.|Lütfen formu doldurun.
+Die Frist endet am Freitag.|Süre cuma günü doluyor.`},
+{id:'u52',t:'Verben 5',ic:'🧠',kind:'verb',lab:'Fiiller',lv:'B1',items:`erklären|açıklamak|erkläre|erklärst|erklärt|erklärte|hat erklärt|erklären|erklärt|erklären
+entscheiden|karar vermek|entscheide|entscheidest|entscheidet|entschied|hat entschieden|entscheiden|entscheidet|entscheiden
+vergessen|unutmak|vergesse|vergisst|vergisst|vergaß|hat vergessen|vergessen|vergesst|vergessen
+verstehen|anlamak|verstehe|verstehst|versteht|verstand|hat verstanden|verstehen|versteht|verstehen
+bekommen|almak (eline geçmek)|bekomme|bekommst|bekommt|bekam|hat bekommen|bekommen|bekommt|bekommen
+vorschlagen|önermek|schlage vor|schlägst vor|schlägt vor|schlug vor|hat vorgeschlagen|schlagen vor|schlagt vor|schlagen vor
+empfehlen|tavsiye etmek|empfehle|empfiehlst|empfiehlt|empfahl|hat empfohlen|empfehlen|empfehlt|empfehlen
+teilnehmen|katılmak|nehme teil|nimmst teil|nimmt teil|nahm teil|hat teilgenommen|nehmen teil|nehmt teil|nehmen teil
+verbringen|(zaman) geçirmek|verbringe|verbringst|verbringt|verbrachte|hat verbracht|verbringen|verbringt|verbringen
+umziehen|taşınmak|ziehe um|ziehst um|zieht um|zog um|ist umgezogen|ziehen um|zieht um|ziehen um`,sent:`Kannst du mir das erklären?|Bunu bana açıklayabilir misin?
+Ich habe mich noch nicht entschieden.|Henüz karar vermedim.
+Wir ziehen nächsten Monat um.|Gelecek ay taşınıyoruz.`}
 ];
 const LVL={};U.forEach(u=>{const n=+u.id.slice(1);LVL[u.id]=u.lv||(n<=16?'A1':n<=23?'A2':'B1')});
-const ORDER='u1 u2 u3 u4 u5 u6 u7 u8 u9 u10 u11 u12 u13 u14 u15 u16 u32 u17 u18 u19 u30 u29 u31 u20 u21 u27 u22 u28 u23 u33 u24 u25 u26'.split(' ');
+const ORDER='u1 u2 u3 u4 u5 u6 u7 u8 u9 u10 u11 u12 u13 u14 u15 u16 u32 u17 u18 u19 u30 u29 u31 u20 u21 u27 u22 u40 u28 u23 u33 u26 u37 u38 u39 u34 u35 u36 u52 u24 u42 u43 u49 u44 u45 u25 u46 u51 u47 u50 u48'.split(' ');
 U.sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
 const NOTES={
 u1:'Resmî ve gayriresmî selamlar: "Guten Tag" gün içinde, "Tschüss" arkadaşlar arasında, "Auf Wiedersehen" resmî ortamlarda kullanılır.',
@@ -573,9 +765,39 @@ u27:'in, an, auf, vor, unter, über, neben: "nereye?" sorusunda Akkusativ (in di
 u28:'Komparativ: sıfat + -er (schneller), karşılaştırmada "als". Superlativ: am + sıfat + -sten (am schnellsten). Bazılarında ünlü değişir: groß → größer, alt → älter, gut → besser → am besten.',
 u29:'Seyahatte sık kalıplar: "Ich möchte ein Zimmer reservieren." ve "Wo ist der Bahnhof?" Reise ve Urlaub farklıdır: Urlaub tatil, Reise yolculuktur.',
 u30:'Restoranda "Ich möchte ... bestellen" ve "Die Rechnung, bitte." denir. Bahşiş için "Stimmt so." (kalanı kalsın) kullanılır.',
+u34:'Konjunktiv II: hätte, wäre, würde, könnte — dilek ve kibar rica.',u35:'Konjunktiv II: sollte, an deiner Stelle würde ich…, wenn ich … wäre/hätte.',u36:'İndirekt sorular: W-kelimesi ya da ob + fiil sonda.',u37:'Dönüşlü fiiller: mich/mir, dich/dir, sich, uns, euch.',u38:'Edatlı fiiller: warten auf, denken an, sich freuen auf/über; worauf/darauf.',u39:'als (geçmişte bir kez), wenn (her seferinde / eğer), wann (soru).',u40:'der/die/das + sıfat: -e ya da -en.',u42:'Passiv: werden + Partizip II.',u43:'Relativsätze: der, den, dem, denen, dessen.',u44:'zu + mastar.',u45:'Amaç: um … zu / damit.',u46:'obwohl, trotzdem, deshalb.',u47:'bevor, nachdem, während, seit, bis + Plusquamperfekt.',u48:'Genitiv: des/der, wegen, trotz, während.',
+u49:'Teknoloji ve medya kelimeleri. Bileşik isimlerde artikeli son kelime belirler: das Netz + das Werk = das Netzwerk.',u50:'Çevre kelimeleri. die Umwelt, der Müll, das Klima çoğul kullanılmaz.',u51:'Resmî işler: einen Antrag stellen (başvuru yapmak), ein Formular ausfüllen (form doldurmak), eine Frist (süre).',u52:'B1 fiilleri. vorschlagen, teilnehmen, umziehen ayrılabilir; empfehlen, vergessen, bekommen ayrılmaz (be-, emp-, ent-, ver- ön ekleri ayrılmaz).',
 u32:'Çoğulun artikeli her zaman "die"dir. Çoğul ekleri ezberlenir: -e (die Tische), -en/-n (die Wohnungen), -er (die Kinder), -s (die Autos) ya da değişmez (die Zimmer). Çoğu zaman ünlü de değişir: der Apfel → die Äpfel, der Bruder → die Brüder.',
 u33:'Präteritum yazı dilinde kullanılır; konuşmada da sein, haben ve modal fiillerde çok yaygındır: ich war, ich hatte, ich konnte. Düzenli fiiller -te alır (wohnte), düzensizlerin kökü değişir (ging, kam, sah). ich ve er formu aynıdır.',
 u31:'Ayrılabilen fiillerde ön ek cümle sonuna gider: aufstehen → "Ich stehe um sieben Uhr auf." an-, auf-, ein-, aus-, mit-, ab- ve zurück- ön ekleri ayrılır.'};
+const NT=(h,rows)=>`<table class="nt">${h?`<tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>`:''}${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table>`;
+const NOTEH={
+u20:`<b>Akkusativ</b> = nesne hâli (kimi? neyi?). Sadece eril değişir:`+NT(['','der','die','das','Pl.'],[['Nom.','der / ein','die / eine','das / ein','die'],['Akk.','<b>den / einen</b>','die / eine','das / ein','die']])+`Ich sehe <b>den</b> Tisch. · Ich habe <b>einen</b> Termin.<br>Akkusativ isteyen edatlar: für, ohne, gegen, durch, um.`,
+u21:`<b>Dativ</b> = -e hâli (kime? nerede?).`+NT(['','der','die','das','Pl.'],[['Dat.','<b>dem / einem</b>','<b>der / einer</b>','<b>dem / einem</b>','<b>den</b> + -n']])+`Ich helfe <b>dem</b> Mann. · mit <b>der</b> U-Bahn · mit <b>den</b> Kinder<b>n</b><br>Dativ edatları: mit, bei, aus, zu, von, nach, seit. Dativ fiilleri: helfen, danken, gehören, gefallen, schmecken.`,
+u27:`<b>Wechselpräpositionen</b>: in, an, auf, vor, hinter, über, unter, neben, zwischen.<br><b>Wohin?</b> (nereye, hareket) → <b>Akkusativ</b>: Ich gehe in <b>die</b> Küche.<br><b>Wo?</b> (nerede, durum) → <b>Dativ</b>: Ich bin in <b>der</b> Küche.<br>legen/stellen/hängen (koymak) → Akk. · liegen/stehen/hängen (durmak) → Dat.<br>Kısaltmalar: in dem = im, in das = ins, an dem = am, an das = ans.`,
+u22:`<b>ein / kein / mein</b> + sıfat:`+NT(['','der','die','das','Pl. (keine)'],[['Nom.','ein groß<b>er</b>','eine groß<b>e</b>','ein groß<b>es</b>','keine groß<b>en</b>'],['Akk.','einen groß<b>en</b>','eine groß<b>e</b>','ein groß<b>es</b>','keine groß<b>en</b>'],['Dat.','einem groß<b>en</b>','einer groß<b>en</b>','einem groß<b>en</b>','keinen groß<b>en</b>']])+`İpucu: Artikel cinsiyeti göstermiyorsa (ein) sıfat gösterir: ein groß<b>er</b> Tisch, ein groß<b>es</b> Zimmer.`,
+u40:`<b>der / die / das</b> + sıfat: sıfat sadece <b>-e</b> ya da <b>-en</b> alır.`+NT(['','der','die','das','Pl.'],[['Nom.','der groß<b>e</b>','die groß<b>e</b>','das groß<b>e</b>','die groß<b>en</b>'],['Akk.','den groß<b>en</b>','die groß<b>e</b>','das groß<b>e</b>','die groß<b>en</b>'],['Dat.','dem groß<b>en</b>','der groß<b>en</b>','dem groß<b>en</b>','den groß<b>en</b>']])+`Kural: Nominativ tekil ile die/das Akkusativ → <b>-e</b>; geri kalan hepsi → <b>-en</b>.`,
+u26:`<b>weil, dass, wenn, ob</b> → yan cümle, <b>fiil sona</b>: …, weil ich müde <b>bin</b>.<br><b>und, oder, aber, denn, sondern</b> → sıra değişmez: …, denn ich <b>bin</b> müde.<br>Yan cümle başta ise ana cümle fiille başlar: Weil ich müde bin, <b>gehe</b> ich nach Hause.`,
+u33:`<b>Präteritum</b> (yazı dili; konuşmada sein, haben ve modal fiillerde):`+NT(['','sein','haben','können','machen','gehen'],[['ich','war','hatte','konnte','machte','ging'],['du','warst','hattest','konntest','machtest','gingst'],['er/sie','war','hatte','konnte','machte','ging'],['wir/sie','waren','hatten','konnten','machten','gingen'],['ihr','wart','hattet','konntet','machtet','gingt']])+`Düzenli fiil: kök + <b>-te</b> (wohnte). Düzensiz: kök değişir (kam, sah, gab). ich = er.`,
+u34:`<b>Konjunktiv II</b>: dilek, hayal ve <b>kibar rica</b> için.`+NT(['','haben','sein','werden','können'],[['ich','hätte','wäre','würde','könnte'],['du','hättest','wärst','würdest','könntest'],['er/sie/es','hätte','wäre','würde','könnte'],['wir / sie','hätten','wären','würden','könnten'],['ihr','hättet','wärt','würdet','könntet']])+`<b>Kibar rica:</b> <i>Könnten</i> Sie mir helfen? · Ich <i>hätte</i> gern einen Kaffee. · <i>Wäre</i> es möglich, …?<br><b>Dilek:</b> Ich <i>würde</i> gern reisen. · Ich wünschte, ich <i>könnte</i> …<br><b>Hayal:</b> Wenn ich reich <i>wäre</i>, <i>würde</i> ich reisen.<br>Çoğu fiilde Konjunktiv II = <b>würde + mastar</b> (sonda).`,
+u35:`<b>Tavsiye</b>: Du <b>solltest</b> mehr schlafen. · An deiner Stelle <b>würde</b> ich … · Wenn ich du <b>wäre</b>, würde ich …`+NT(['','sollen → sollte'],[['ich','sollte'],['du','solltest'],['er/sie','sollte'],['wir / sie','sollten'],['ihr','solltet']])+`<b>Gerçek dışı koşul:</b> Wenn + Konj. II (fiil sonda), sonra Konj. II: Wenn ich mehr Geld <b>hätte</b>, <b>würde</b> ich ein Auto kaufen.<br><b>Geçmiş:</b> hätte / wäre + Partizip II: Wenn ich Zeit <b>gehabt hätte</b>, <b>wäre</b> ich <b>gekommen</b>.`,
+u36:`Soruyu kibarca ya da dolaylı sormak: <b>Können Sie mir sagen, …? · Wissen Sie, …? · Ich weiß nicht, … · Ich frage mich, …</b><br><b>1) W-sorusu</b> (wo, wann, wie, warum, wer, was, wie viel): soru kelimesi kalır, <b>fiil sona</b> gider.<br>Wo <i>ist</i> der Bahnhof? → Können Sie mir sagen, wo der Bahnhof <b>ist</b>?<br><b>2) Evet/hayır sorusu:</b> başına <b>ob</b> gelir, fiil sona gider.<br><i>Kommt</i> er heute? → Ich weiß nicht, <b>ob</b> er heute <b>kommt</b>.<br><b>Dikkat:</b> ayrılabilen fiil birleşir (…, ob er <b>anruft</b>), modal fiil en sona (…, wo ich ein Ticket kaufen <b>kann</b>). Burada <i>wenn</i> kullanılmaz.`,
+u37:`<b>Dönüşlü fiiller</b>: kişi işi kendine yapar.`+NT(['','Akk.','Dat.'],[['ich','mich','mir'],['du','dich','dir'],['er/sie/es','sich','sich'],['wir','uns','uns'],['ihr','euch','euch'],['sie/Sie','sich','sich']])+`Başka bir nesne varsa <b>Dativ</b>: Ich wasche <b>mir</b> die Hände. Yoksa <b>Akkusativ</b>: Ich wasche <b>mich</b>.<br>Sık kullanılanlar: sich freuen, sich beeilen, sich treffen, sich ärgern, sich anziehen, sich interessieren für, sich (Dat.) etwas vorstellen.`,
+u38:`<b>Edatlı fiiller</b> (edatıyla birlikte ezberle):`+NT(null,[['warten auf + Akk.','beklemek'],['denken an + Akk.','düşünmek'],['sich freuen auf + Akk.','dört gözle beklemek (gelecek)'],['sich freuen über + Akk.','sevinmek (olmuş şey)'],['Angst haben vor + Dat.','korkmak'],['sich kümmern um + Akk.','ilgilenmek'],['sprechen über + Akk.','hakkında konuşmak'],['träumen von + Dat.','hayal etmek'],['sich interessieren für + Akk.','ilgilenmek']])+`<b>Soru:</b> şeyler için <b>wo(r)+edat</b>: <i>Worauf</i> wartest du? · kişiler için edat + wen/wem: <i>Auf wen</i> wartest du?<br><b>Cevap:</b> <b>da(r)+edat</b>: Ich warte <i>darauf</i>. Edat ünlüyle başlıyorsa araya -r- girer: worauf, darüber.`,
+u39:`<b>als</b>: geçmişte <u>bir kez</u> olan şey: <i>Als</i> ich ein Kind war, … · <i>Als</i> ich nach Berlin kam, …<br><b>wenn</b>: şimdi / gelecek, ya da geçmişte <u>her seferinde</u> (immer wenn, jedes Mal wenn); ayrıca "eğer": <i>Wenn</i> es regnet, …<br><b>wann</b>: sadece soru: <i>Wann</i> kommst du? · Ich weiß nicht, <i>wann</i> …<br>Üçünde de yan cümlede <b>fiil sona</b> gider.`,
+u42:`<b>Passiv</b> = <b>werden + Partizip II</b>. Kimin yaptığı değil, yapılan iş önemli.<br>Präsens: Das Haus <b>wird gebaut</b>. · Präteritum: Das Haus <b>wurde gebaut</b>. · Modal fiille: Das Haus muss <b>gebaut werden</b>.`+NT(['','Präsens','Präteritum'],[['ich','werde','wurde'],['du','wirst','wurdest'],['er/sie/es','wird','wurde'],['wir / sie','werden','wurden'],['ihr','werdet','wurdet']])+`Yapan söylenecekse <b>von + Dativ</b>: Das Paket wird <b>von der</b> Post gebracht.`,
+u43:`<b>Relativsatz</b>: bir ismi açıklayan yan cümle, <b>fiil sona</b> gider. Zamir ismin cinsiyetini, yan cümledeki görevin hâlini alır.`+NT(['','der','die','das','Pl.'],[['Nom.','der','die','das','die'],['Akk.','<b>den</b>','die','das','die'],['Dat.','<b>dem</b>','<b>der</b>','<b>dem</b>','<b>denen</b>'],['Gen.','dessen','deren','dessen','deren']])+`Der Mann, <b>der</b> hier wohnt (Nom.) · Der Mann, <b>den</b> ich kenne (Akk.) · Der Mann, <b>dem</b> ich helfe (Dat.) · Edatla: Die Stadt, <b>in der</b> ich wohne.`,
+u44:`<b>zu + mastar</b> şu ifadelerden sonra: Lust haben, Zeit haben, versuchen, vergessen, anfangen, vorhaben, hoffen, Es ist wichtig / schön / schwer …<br><b>zu</b> en sonda, mastarın hemen önünde: Ich versuche, früher <b>zu kommen</b>.<br>Ayrılabilen fiilde araya girer: auf<b>zu</b>stehen, an<b>zu</b>rufen, ein<b>zu</b>kaufen.<br><b>Dikkat:</b> modal fiillerden sonra zu yok: Ich kann <b>kommen</b>.`,
+u45:`<b>Amaç</b> (… için):<br>Özne aynıysa <b>um … zu</b>: Ich lerne Deutsch, <b>um</b> in Deutschland <b>zu arbeiten</b>.<br>Özne farklıysa <b>damit</b> (fiil sona): Ich spreche langsam, <b>damit</b> du mich <b>verstehst</b>.<br>Aynı özneyle damit de olur, ama um … zu daha doğal.`,
+u46:`<b>obwohl</b> (-e rağmen) → yan cümle, fiil sona: <i>Obwohl</i> es regnet, gehe ich spazieren.<br><b>trotzdem</b> (yine de) ve <b>deshalb / deswegen / darum</b> (bu yüzden) → ana cümlede 1. sırada, fiil hemen arkasından: Es regnet. <i>Trotzdem</i> <b>gehe</b> ich spazieren. · Ich bin krank. <i>Deshalb</i> <b>bleibe</b> ich zu Hause.<br>Mantık: <b>weil</b> = neden · <b>deshalb</b> = sonuç · <b>obwohl / trotzdem</b> = beklenmeyen sonuç.`,
+u47:`<b>bevor</b> (-den önce), <b>nachdem</b> (-den sonra), <b>während</b> (-iken), <b>seit</b> (-den beri), <b>bis</b> (-e kadar): hepsinde fiil sona.<br><b>nachdem</b> ile zaman bir geri kayar: Nachdem er gegessen <b>hatte</b>, <b>ging</b> er spazieren.<br><b>Plusquamperfekt</b> = <b>hatte / war + Partizip II</b> (geçmişten önceki geçmiş): ich hatte gelesen, ich war gefahren.`,
+u48:`<b>Genitiv</b> = -in hâli (kimin?).`+NT(['','der','die','das','Pl.'],[['Gen.','<b>des</b> Mann<b>es</b> / eines','<b>der</b> Frau / einer','<b>des</b> Kind<b>es</b> / eines','<b>der</b> Kinder']])+`Eril ve nötr isim <b>-s / -es</b> alır: des Lehrers, des Kindes. Dişil isim değişmez: der Schwester.<br>Genitiv edatları: <b>wegen</b> (yüzünden), <b>trotz</b> (rağmen), <b>während</b> (sırasında), statt.<br>Konuşmada çoğu zaman <b>von + Dativ</b>: das Auto von meinem Bruder.`
+};
+const noteHtml=uid=>NOTEH[uid]||esc(NOTES[uid]||'');
+const SUB={};['u17','u18','u19','u30','u29','u31','u20','u21','u27','u22','u40','u28','u23'].forEach(i=>SUB[i]='A2.1');['u33','u26','u37','u38','u39','u34','u35','u36'].forEach(i=>SUB[i]='A2.2');
+const subOf=u=>SUB[u.id]||LVL[u.id];
+const lr=l=>({A1:1,A2:2,B1:3})[l]||1;
+
 const COLORS=['#58cc02','#1cb0f6','#ce82ff','#ff9600','#ff4b4b','#00cd9c'];
 const PRON=['ich','du','er','wir','ihr','sie'],PRONL=['ich','du','er/sie/es','wir','ihr','sie/Sie'];
 const conjLine=it=>`ich ${esc(it.f[0])} · du ${esc(it.f[1])} · er ${esc(it.f[2])}`+(it.f[3]?`<br>wir ${esc(it.f[3])} · ihr ${esc(it.f[4])} · sie ${esc(it.f[5])}`:'');
@@ -631,6 +853,7 @@ if(!S.mig){try{const o=JSON.parse(localStorage.getItem(OLD)||'[]');
     if(c.box)S.items['c:'+c.w]={box:c.box,due:c.due||0}}})}catch(e){}
   S.mig=1;saveLocal()}
 rebuild();recalc();
+if(!S.lvlset){S.lvlset=1;S.lvl='A2';S.lvlt=1;U.forEach(u=>{if(LVL[u.id]==='A1')S.done[u.id]=[true,true,true]});if(!S.pin){S.pin=['u34','u35','u36'];S.pint=1}saveLocal()}
 const dn=it=>it.kind==='noun'?it.art+' '+it.de:it.de;
 const dh=it=>it.kind==='noun'?`<span class="${it.art}">${it.art}</span> ${esc(it.de)}`:it.kind==='gram'?esc(it.de).replace(esc(it.ans),m=>`<b>${m}</b>`):esc(it.de);
 function addXp(n){if(n<=0)return;const t=today(),d=(S.dv[DEV]=S.dv[DEV]||{});d[t]=(d[t]||0)+n;recalc();save()}
@@ -640,7 +863,7 @@ function stat(id,ok){if(!id)return;const s=Object.assign({box:0,due:0},S.items[i
 
 /* ---------- Senkron: telefon ↔ bilgisayar ---------- */
 const canon=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.keys(v).sort().reduce((a,x)=>(a[x]=v[x],a),{}):v);
-const core=s=>({dv:s.dv||{},ac:s.ac||{},items:s.items||{},done:s.done||{},custom:s.custom||[],placed:s.placed?1:0,xb:s.xb||0,ak:s.ak||{},rd:s.rd||{},gen:s.gen||{}});
+const core=s=>({dv:s.dv||{},ac:s.ac||{},items:s.items||{},done:s.done||{},custom:s.custom||[],placed:s.placed?1:0,xb:s.xb||0,ak:s.ak||{},rd:s.rd||{},gen:s.gen||{},lvl:s.lvl||'',lvlt:s.lvlt||0,lvlset:s.lvlset?1:0,pin:s.pin||[],pint:s.pint||0});
 function mergeS(a,b){const r=JSON.parse(JSON.stringify(a));b=b||{};
   r.dv=r.dv||{};for(const d in b.dv||{}){const x=r.dv[d]||(r.dv[d]={});for(const k in b.dv[d])x[k]=Math.max(x[k]||0,b.dv[d][k]||0)}
   r.ac=r.ac||{};for(const d in b.ac||{}){const x=r.ac[d],y=b.ac[d];if(!x||(y.t||0)>(x.t||0))r.ac[d]=Object.assign({},y)}
@@ -652,6 +875,8 @@ function mergeS(a,b){const r=JSON.parse(JSON.stringify(a));b=b||{};
     ra.lg=ra.lg||{};for(const d in ba.lg||{}){const x=ra.lg[d]||(ra.lg[d]={});for(const k in ba.lg[d]){const y=ba.lg[d][k];if(!x[k]||y[0]>x[k][0])x[k]=y.slice()}}}
   if(b.rd){r.rd=r.rd||{};for(const id in b.rd){const y=b.rd[id],z=r.rd[id];if(!z||(y.t||0)>(z.t||0))r.rd[id]=Object.assign({},y)}}
   if(b.gen){r.gen=r.gen||{};for(const id in b.gen){const y=b.gen[id],z=r.gen[id];if(!z||(y.tt||0)>(z.tt||0))r.gen[id]=JSON.parse(JSON.stringify(y))}}
+  if((b.lvlt||0)>(r.lvlt||0)){r.lvl=b.lvl;r.lvlt=b.lvlt}r.lvlset=(a.lvlset||b.lvlset)?1:0;
+  if((b.pint||0)>(r.pint||0)){r.pin=(b.pin||[]).slice();r.pint=b.pint}
   r.placed=(a.placed||b.placed)?1:0;r.mig=1;r.xb=Math.max(a.xb||0,b.xb||0);r.u=Math.max(a.u||0,b.u||0);return r}
 const syncIcon=()=>({ok:'☁️',off:'📴',wait:'⏳'})[SYNC]||'';
 const syncText=()=>({ok:'☁️ Senkron açık'+(PWA?' (GitHub Gist)':'')+': telefonda ve bilgisayarda aynı ilerleme.',off:'📴 Şu an bağlantı yok. İlerleme bu cihazda kayıtlı, internet gelince eşitlenir.',wait:'⏳ Senkron bağlanıyor…'})[SYNC]||(PWA?'Senkron kapalı. Aşağıdan GitHub Gist ile açabilirsin.':'Senkron bu görünümde yok: ilerleme sadece bu cihazda. Aşağıdaki yedekle taşıyabilirsin.');
@@ -752,19 +977,21 @@ G.prat=it=>{const sep=it.pr.includes(' '),pool=ALL.filter(x=>x.kind==='verb'&&x.
   const reg=sep?'':it.de.replace(/e?n$/,'')+'te';return{t:'mc',item:it.id,q:'Präteritum: ich / er ___',big:esc(it.de),sub:esc(it.tr),ans:it.pr,sa:'er '+it.pr,opts:shuffle([it.pr,...uniq(it.pr,[reg,it.f[2]].concat(pick(pool,4)),3)])}};
 G.perf=it=>{const sw=(it.pf.startsWith('ist ')?'hat ':'ist ')+it.pf.slice(4),others=ALL.filter(x=>x.kind==='verb'&&x.pf&&x.id!==it.id).map(x=>x.pf).filter(x=>x!==sw);
   return{t:'mc',item:it.id,q:'Perfekt: er ___',big:esc(it.de),sub:esc(it.tr),ans:it.pf,sa:'er '+it.pf,opts:shuffle([it.pf,sw,...uniq(it.pf,others,2)])}};
-const KINDS={noun:['mcTr','art','mcDe','type','listen','plu'],adj:['mcTr','mcDe','opp','cloze','listen'],verb:['mcTr','mcDe','conj','prat','perf'],phrase:['mcTr','mcDe','type','listen'],gram:['gram']};
-const kindsOf=it=>KINDS[it.kind].filter(k=>(k!=='opp'||it.opp)&&(k!=='cloze'||it.ex)&&(k!=='listen'||canSpeak())&&(k!=='plu'||(it.pl&&unitDone('u32')))&&((k!=='prat'&&k!=='perf')||(it.pr&&unitDone('u33'))));
+G.gramT=it=>({t:'type',item:it.id,q:it.sent.replace('___','_____'),sub:'Boşluğu doldur · '+it.tr,ans:[it.ans],sa:it.de});
+G.gramO=it=>{const u=U.find(x=>x.id===it.unit);const e=order({de:it.de,tr:it.tr},u?u.sents:[]);e.item=it.id;return e};
+const KINDS={noun:['mcTr','art','mcDe','type','listen','plu'],adj:['mcTr','mcDe','opp','cloze','listen'],verb:['mcTr','mcDe','conj','prat','perf'],phrase:['mcTr','mcDe','type','listen'],gram:['gram','gramT','gramO']};
+const kindsOf=it=>KINDS[it.kind].filter(k=>(k!=='opp'||it.opp)&&(k!=='cloze'||it.ex)&&(k!=='listen'||canSpeak())&&(k!=='plu'||(it.pl&&unitDone('u32')))&&((k!=='prat'&&k!=='perf')||(it.pr&&unitDone('u33')))&&(k!=='gramO'||it.de.split(' ').length<=11));
 function match(items){const l=items.map(i=>({id:i.id,l:dn(i),r:i.tr}));
   return{t:'match',pairs:l,lo:shuffle(l.map((_,i)=>i)),ro:shuffle(l.map((_,i)=>i))}}
-function order(s,pool){const words=s.de.replace(/[.,!?]/g,'').split(' ');
-  const extra=pick(pool.flatMap(x=>x.de.replace(/[.,!?]/g,'').split(' ')).filter(w=>!words.includes(w)),2);
+function order(s,pool){const cl=t=>t.replace(/[.,!?–]/g,'').split(' ').filter(Boolean),words=cl(s.de);
+  const extra=pick(pool.filter(x=>x.de).flatMap(x=>cl(x.de)).filter(w=>!words.includes(w)),2);
   return{t:'order',q:'Cümleyi Almancaya çevir',big:esc(s.tr),words,sa:s.de,bank:shuffle(words.concat([...new Set(extra)]))}}
 function sentTr(s,pool){return{t:'mc',q:'Cümlenin Türkçesi hangisi?',big:esc(s.de),say:s.de,ans:s.tr,opts:shuffle([s.tr,...uniq(s.tr,pool.map(x=>x.tr),3)])}}
 function dict(s){return{t:'type',listen:1,q:s.de,say:s.de,sub:'Duyduğun cümleyi yaz',ans:[s.de]}}
 function buildLesson(u,li){const its=u.list,sel=li===0?its.slice(0,5):li===1?its.slice(5):its;let ex=[];
   const gram=u.kind==='gram';
   if(li<2){sel.forEach(it=>pick(kindsOf(it),2).forEach(k=>ex.push(G[k](it))));ex=shuffle(ex);if(!gram)ex.splice(Math.min(5,ex.length),0,match(sel));
-    ex.unshift({t:'intro',items:sel.map(i=>i.id),note:li===0?NOTES[u.id]:''})}
+    ex.unshift({t:'intro',items:sel.map(i=>i.id),nid:li===0?u.id:''})}
   else{pick(its,8).forEach(it=>ex.push(G[pick(kindsOf(it),1)[0]](it)));
     pick(u.sents.filter(s=>s.de),4).forEach((s,k)=>ex.push(k===2?sentTr(s,u.sents):k===3&&canSpeak()?dict(s):order(s,u.sents)));ex=shuffle(ex);if(!gram)ex.splice(4,0,match(pick(its,5)))}
   return ex}
@@ -811,7 +1038,7 @@ function renderEx(){
   if(L.i>=L.ex.length)return finish();
   const e=cur();L.sel=null;L.checked=false;L.ans=[];L.noclick=false;const pct=Math.round(L.i/L.ex.length*100);saveCur();
   if(e.t==='intro'){const its=e.items.map(id=>BYID.get(id)).filter(Boolean);
-    shell(`<div class="q">${its[0]&&its[0].kind==='gram'?'Yeni kalıplar':'Yeni kelimeler'}</div>${e.note?`<div class="note">📖 ${esc(e.note)}</div>`:''}<div class="intro">${its.map(it=>`<div class="w"><div><b>${dh(it)}</b>${it.kind==='verb'?`<div class="mu">${conjLine(it)}</div>`:''}${it.kind==='adj'&&it.opp?`<div class="mu">↔ ${esc(it.opp)}</div>`:''}${it.kind==='noun'&&it.pl?`<div class="mu">Çoğul: die ${esc(it.pl)}</div>`:''}</div><div class="ir">${esc(it.tr)} <button class="spk" data-a="say" data-s="${esc(dn(it))}" aria-label="Dinle">🔊</button></div></div>`).join('')}</div>`,`<button class="btn" data-a="next">Anladım</button>`,pct)}
+    shell(`<div class="q">${its[0]&&its[0].kind==='gram'?'Yeni kalıplar':'Yeni kelimeler'}</div>${e.nid||e.note?`<div class="note">📖 ${e.nid?noteHtml(e.nid):esc(e.note)}</div>`:''}<div class="intro">${its.map(it=>it.kind==='gram'?`<div class="w"><div><b>${dh(it)}</b> <button class="spk" data-a="say" data-s="${esc(it.de)}" aria-label="Dinle">🔊</button><div class="mu">${esc(it.tr)}</div></div></div>`:`<div class="w"><div><b>${dh(it)}</b>${it.kind==='verb'?`<div class="mu">${conjLine(it)}</div>`:''}${it.kind==='adj'&&it.opp?`<div class="mu">↔ ${esc(it.opp)}</div>`:''}${it.kind==='noun'&&it.pl?`<div class="mu">Çoğul: die ${esc(it.pl)}</div>`:''}</div><div class="ir">${esc(it.tr)} <button class="spk" data-a="say" data-s="${esc(dn(it))}" aria-label="Dinle">🔊</button></div></div>`).join('')}</div>`,`<button class="btn" data-a="next">Anladım</button>`,pct)}
   else if(e.t==='mc'){shell(`<div class="q">${e.q}</div><div class="big">${e.listen?bigSpk(e.say):e.big+(e.say?` <button class="spk" data-a="say" data-s="${esc(e.say)}" aria-label="Dinle">🔊</button>`:'')}</div>${e.sub?`<div class="mu" style="text-align:center">${e.sub}</div>`:''}<div class="opts">${e.opts.map((o,k)=>`<button class="opt" data-a="opt" data-k="${k}"><span class="kn">${k+1}</span>${esc(o)}</button>`).join('')}</div>${e.listen?SKIP:''}`,CHK,pct);
     if(e.say&&canSpeak())setTimeout(()=>{if(L&&cur()===e)say(e.say)},280)}
   else if(e.t==='type'){const keys=(e.noun?ARTS.map(a=>`<button class="${a}" data-a="art" data-c="${a}">${a}</button>`).join(''):'')+['ä','ö','ü','ß'].map(c=>`<button data-a="ch" data-c="${c}">${c}</button>`).join('');
@@ -874,7 +1101,7 @@ function quit(){const mid=!!(L&&!L.fin);if(L&&L.fin)clearCur();try{speechSynthes
 /* ---------- Ekranlar ---------- */
 let tab='path',q='';const OPEN=new Set();
 const doneN=u=>(S.done[u.id]||[]).filter(Boolean).length;
-function unlocked(ui){return ui===0||doneN(U[ui-1])===3||doneN(U[ui])>0}
+function unlocked(ui){return ui===0||doneN(U[ui-1])===3||doneN(U[ui])>0||lr(LVL[U[ui].id])<=lr(S.lvl||'A1')}
 function nextLesson(){for(let ui=0;ui<U.length;ui++){if(doneN(U[ui])===3)continue;if(!unlocked(ui))return null;
   const d=S.done[U[ui].id]||[];for(let li=0;li<3;li++)if(!d[li])return{ui,li}}return null}
 function renderTop(){const g=S.day[today()]||0,G0=goal();
@@ -895,12 +1122,20 @@ function vHome(){const c=getCur(),n=nextLesson(),due=dueCount(),seen=ALL.some(i=
     h=`<div class="card home"><span class="mu">Yarım kalan</span><b>${esc(lab)}</b><div class="goal"><i style="width:${Math.round(c.i/c.ex.length*100)}%"></i></div><button class="btn" data-a="resume">▶ Kaldığın yerden devam</button><button class="lnk" data-a="drop">Bu dersi bırak</button></div>`}
   else if(n)h=`<div class="card home"><span class="mu">Sıradaki ders</span><b>${esc(labOf(n.ui,n.li))}</b><button class="btn" data-a="go">▶ Başla</button></div>`;
   else h=`<div class="card home"><b>🏆 Tüm üniteler bitti!</b><span class="mu">Tekrar ve kartlarla sıcak tut.</span></div>`;
+  const pins=(S.pin||[]).map(id=>U.findIndex(u=>u.id===id)).filter(i=>i>=0);let pc='';
+  if(pins.length)pc=`<div class="card"><b>📌 Kursta şu an</b>${pins.map(ui=>{const u=U[ui],d=S.done[u.id]||[],li=[0,1,2].find(i=>!d[i]),L0=li===undefined?2:li;
+    return`<button class="drow" data-a="lesson" data-u="${ui}" data-l="${L0}" ${unlocked(ui)?'':'disabled'}><span><b>${u.ic} ${esc(u.t)}</b><span class="mu">${subOf(u)} · ${li===undefined?'bitti ✓ · tekrar et':li===2?'Tekrar & cümle':'Ders '+(li+1)}</span></span><span class="mu">▶</span></button>`}).join('')}<div class="mu" style="margin-top:6px">Ünite başlığındaki 📌 ile ekleyip çıkarabilirsin.</div></div>`;
+  h=c?h+pc:pc+h;
   const ad=qTotal(queue('*'));
   return h+`<div class="g2 quick"><button class="btn alt" data-a="review" ${due?'':'data-f="force"'} ${seen?'':'disabled'}>⚡ Hızlı tekrar${due?' · '+due:''}</button><button class="btn alt" data-a="astudy" data-id="*">🗂️ Kartlar${ad?' · '+ad:''}</button></div>`}
+function secHead(sb){if(sb==='A1'&&lr(S.lvl)>1)return`<button class="sec" data-a="ux" data-id="A1"><span>A1 · geçildi ✓</span><span class="mu">${OPEN.has('A1')?'gizle ▴':'göster ▾'}</span></button>`;
+  const sub={A1:'Temel seviye','A2.1':'A2 temel konuları · tekrar','A2.2':'A2 ikinci yarı · Konjunktiv II, indirekte Fragen…','B1':'Sıradaki hedef'}[sb]||'';
+  return`<div class="sec"><span>${sb}</span><span class="mu">${sub}</span></div>`}
 function vPath(){const started=Object.keys(S.done).length>0;
-  const pl=!S.placed&&!started?`<div class="card"><b>Almancan var mı?</b><p class="mu">14 soruluk kısa testle bildiğin üniteleri atla.</p><button class="btn alt" data-a="place">Seviye testi</button></div>`:'';
-  return vHome()+pl+U.map((u,ui)=>{const d=S.done[u.id]||[],full=doneN(u)===3,un=unlocked(ui),c=COLORS[ui%COLORS.length];
-  return`<section class="unit${full?' cmp':''}${OPEN.has(u.id)?' open':''}" style="--c:${c}"><div class="uh"${full?` data-a="ux" data-id="${u.id}"`:''}><div><b>Ünite ${ui+1} · ${esc(u.t)}<span class="lvl">${LVL[u.id]}</span>${full?'<span class="lvl">✓</span>':''}</b><span>${u.lab} · ${u.list.length} ${u.kind==='gram'?'alıştırma':'kelime'}${full?(OPEN.has(u.id)?' · kapat ▴':' · aç ▾'):''}</span></div><span class="ic">${u.ic}</span></div><details><summary>📖 Konu anlatımı</summary>${esc(NOTES[u.id]||'')}</details><div class="lessons">${[0,1,2].map(li=>{
+  const pl=!S.placed&&!started&&!S.lvlset?`<div class="card"><b>Almancan var mı?</b><p class="mu">14 soruluk kısa testle bildiğin üniteleri atla.</p><button class="btn alt" data-a="place">Seviye testi</button></div>`:'';
+  let cs='';return vHome()+pl+U.map((u,ui)=>{const sb=subOf(u),hd=sb!==cs?secHead(sb):'';cs=sb;if(sb==='A1'&&lr(S.lvl)>1&&!OPEN.has('A1'))return hd;
+  const d=S.done[u.id]||[],full=doneN(u)===3,un=unlocked(ui),c=COLORS[ui%COLORS.length],pn=(S.pin||[]).includes(u.id);
+  return hd+`<section class="unit${full?' cmp':''}${OPEN.has(u.id)?' open':''}" style="--c:${c}"><div class="uh"${full?` data-a="ux" data-id="${u.id}"`:''}><div><b>Ünite ${ui+1} · ${esc(u.t)}<span class="lvl">${subOf(u)}</span>${full?'<span class="lvl">✓</span>':''}</b><span>${u.lab} · ${u.list.length} ${u.kind==='gram'?'alıştırma':'kelime'}${full?(OPEN.has(u.id)?' · kapat ▴':' · aç ▾'):''}</span></div><span class="uhr"><button class="pinb${pn?' on':''}" data-a="pin" data-id="${u.id}" aria-label="Kursta şu an olarak işaretle">📌</button><span class="ic">${u.ic}</span></span></div><details><summary>📖 Konu anlatımı</summary><div class="note" style="margin:8px 0 0">${noteHtml(u.id)}</div></details><div class="lessons">${[0,1,2].map(li=>{
     const open=un&&(li===0||d[li-1]||d[li]);const cls=d[li]?'done':open?'':'lock';
     return`<div class="ls"><button class="lb2 ${cls}" data-a="lesson" data-u="${ui}" data-l="${li}" ${open?'':'disabled'} aria-label="${li===2?'Tekrar ve cümle':'Ders '+(li+1)}">${d[li]?'✓':open?'★':'🔒'}</button><div class="mu">${li===2?'Tekrar & cümle':'Ders '+(li+1)}</div></div>`}).join('')}</div></section>`}).join('')}
 function wordRows(){const k=nz(q);const rows=[];
@@ -917,6 +1152,7 @@ ${muted?`<div class="row"><span class="mu">Dinleme alıştırmaları ${new Date(
 ${tg('auto','Dokununca kontrol et','Şıkka dokunur dokunmaz cevaplar. Sallanan otobüste yanlış dokunmaya dikkat.')}
 ${tg('vib','Titreşim','Doğru ve yanlışta kısa titreşim (Android)')}
 ${tg('big','Büyük yazı','')}
+<div class="row"><span><b>Seviyem</b><span class="mu">Altındaki üniteler geçilmiş sayılır, seviyendeki tüm üniteler açılır</span></span><span class="seg">${['A1','A2','B1'].map(l=>`<button class="${(S.lvl||'A1')===l?'on':''}" data-a="setlvl" data-l="${l}">${l}</button>`).join('')}</span></div>
 <div class="row"><span><b>Günlük hedef</b></span><span class="seg">${[20,50,100].map(g=>`<button class="${goal()===g?'on':''}" data-a="goal" data-g="${g}">${g} XP</button>`).join('')}</span></div>
 <div class="mu" style="margin-top:12px">${esc(syncText())}</div></div>
 ${vSyncCard()}
@@ -950,7 +1186,7 @@ const aday=()=>dnum(new Date(Date.now()-4*36e5).toLocaleDateString('sv'));
 const BUILTIN=[{id:'A1',name:'A1 kelimeleri',ic:'🟢'},{id:'A2',name:'A2 kelimeleri',ic:'🔵'},{id:'B1',name:'B1 kelimeleri',ic:'🟣'},{id:'gram',name:'Dilbilgisi cümleleri',ic:'🧩'},{id:'my',name:'Benim destem',ic:'⭐'}];
 const decks=()=>BUILTIN.map(d=>Object.assign({b:1},d)).concat(Object.values(AK().dk).filter(d=>!d.del).sort((x,y)=>(x.c||0)-(y.c||0)).map(d=>({id:d.id,name:d.name,ic:'📁'})));
 const deckById=id=>decks().find(d=>d.id===id);
-function cfgOf(id){const c=Object.assign({nl:id==='gram'?10:20,rev:0},AK().cfg[id]||{});if(c.xd!==aday())c.xn=0;return c}
+function cfgOf(id){const c=Object.assign({nl:id==='gram'?10:(id==='A1'&&lr(S.lvl)>1)?0:20,rev:0},AK().cfg[id]||{});if(c.xd!==aday())c.xn=0;return c}
 function setCfg(id,p){const a=AK();a.cfg[id]=Object.assign({},a.cfg[id]||{},p,{t:Date.now()});save()}
 const gs=id=>{const s=AK().c[id];return s&&s.s!=='x'?s:null};
 const sib=id=>id.endsWith(':r')?id.slice(0,-2):id+':r';
@@ -958,7 +1194,7 @@ const sibToday=(id,td)=>{const s=gs(sib(id));return!!(s&&s.ld===td)};
 function deckCards(did){const a=AK(),cf=cfgOf(did),out=[];
   const add=it=>{out.push({id:'k:'+it.id,it,r:0,deck:did});if(cf.rev&&it.kind!=='gram')out.push({id:'k:'+it.id+':r',it,r:1,deck:did})};
   if(did==='A1'||did==='A2'||did==='B1')U.forEach(u=>{if(LVL[u.id]===did&&u.kind!=='gram')u.list.forEach(add)});
-  else if(did==='gram')U.forEach(u=>{if(u.kind==='gram')u.list.forEach(add)});
+  else if(did==='gram')U.forEach(u=>{if(u.kind==='gram'&&!(LVL[u.id]==='A1'&&lr(S.lvl)>1))u.list.forEach(add)});
   else if(did==='my')ALL.forEach(i=>{if(i.unit==='c')add(i)});
   Object.values(a.my).filter(m=>!m.del&&m.deck===did).sort((x,y)=>(x.c||0)-(y.c||0)).forEach(m=>{out.push({id:'m:'+m.id,m,r:0,deck:did});if(m.rv)out.push({id:'m:'+m.id+':r',m,r:1,deck:did})});
   return out}
@@ -1093,6 +1329,7 @@ function ankiStats(){const a=AK(),td=aday();let nw=0,lr=0,yg=0,mt=0;const fc=Arr
 <div class="mu" style="margin-top:12px">Önümüzdeki 7 gün gelecek kartlar</div><div class="bars">${fc.map(v=>`<div style="height:${Math.max(3,v/mx*100)}%;background:var(--der)" title="${v} kart"></div>`).join('')}</div><div class="blab">${['Bugün','Yarın','+2','+3','+4','+5','+6'].map((x,i)=>`<span>${x}<br>${fc[i]}</span>`).join('')}</div></div>`}
 
 const TEXTS=[{"id": "t1", "lv": "A1", "t": "Emre in Berlin", "ic": "🏙️", "s": [["Das ist Emre.", "Bu Emre."], ["Er kommt aus der Türkei.", "O Türkiye'den geliyor."], ["Er wohnt jetzt in Berlin.", "Şimdi Berlin'de oturuyor."], ["Seine Wohnung ist klein, aber hell.", "Dairesi küçük ama aydınlık."], ["Er lernt jeden Tag Deutsch.", "Her gün Almanca öğreniyor."], ["Deutsch ist schwer, aber schön.", "Almanca zor ama güzel."]], "g": {"Das": "das · bu", "Er": "er · o (erkek)", "ist": "sein · olmak", "kommt": "kommen · gelmek", "aus": "aus · -den, -dan", "Türkei": "die Türkei · Türkiye", "wohnt": "wohnen · oturmak, yaşamak", "jetzt": "jetzt · şimdi", "Seine": "sein · onun (eril sahiplik)", "Wohnung": "die Wohnung · daire", "klein": "klein · küçük", "aber": "aber · ama", "hell": "hell · aydınlık", "lernt": "lernen · öğrenmek", "jeden": "jeden Tag · her gün", "Tag": "der Tag · gün", "Deutsch": "Deutsch · Almanca", "schwer": "schwer · zor", "schön": "schön · güzel"}, "q": [["Emre nereden geliyor?", ["Türkiye'den", "Polonya'dan", "İtalya'dan", "Yunanistan'dan"], 0], ["Emre'nin dairesi nasıl?", ["Küçük ama aydınlık", "Büyük ve karanlık", "Çok pahalı", "Eski ve gürültülü"], 0], ["Emre ne sıklıkla Almanca öğreniyor?", ["Her gün", "Sadece hafta sonu", "Ayda bir", "Hiç"], 0]]}, {"id": "t2", "lv": "A1", "t": "Im Bus", "ic": "🚌", "s": [["Es ist sieben Uhr morgens.", "Saat sabahın yedisi."], ["Emre wartet an der Haltestelle.", "Emre durakta bekliyor."], ["Der Bus kommt pünktlich.", "Otobüs tam zamanında geliyor."], ["Emre steigt ein und setzt sich ans Fenster.", "Emre biniyor ve pencerenin yanına oturuyor."], ["Er hört Musik und liest seine Karteikarten.", "Müzik dinliyor ve kelime kartlarını okuyor."], ["Nach zwanzig Minuten steigt er aus.", "Yirmi dakika sonra iniyor."]], "g": {"sieben": "sieben · yedi", "Uhr": "die Uhr · saat", "morgens": "morgens · sabahları", "wartet": "warten · beklemek", "an": "an · -de (yanında)", "Haltestelle": "die Haltestelle · durak", "Bus": "der Bus · otobüs", "kommt": "kommen · gelmek", "pünktlich": "pünktlich · zamanında", "steigt": "einsteigen / aussteigen · binmek / inmek", "ein": "einsteigen · binmek (ayrılan ön ek)", "setzt": "sich setzen · oturmak", "sich": "sich · kendini (dönüşlü zamir)", "ans": "an das · -in yanına", "Fenster": "das Fenster · pencere", "hört": "hören · dinlemek, duymak", "Musik": "die Musik · müzik", "liest": "lesen · okumak", "seine": "sein · onun (eril sahiplik)", "Karteikarten": "die Karteikarte · kelime kartı", "Nach": "nach · -den sonra", "zwanzig": "zwanzig · yirmi", "Minuten": "die Minute · dakika", "aus": "aussteigen · inmek (ayrılan ön ek)"}, "q": [["Emre nerede bekliyor?", ["Durakta", "Evde", "Tren istasyonunda", "Kafede"], 0], ["Otobüste ne yapıyor?", ["Müzik dinleyip kart okuyor", "Uyuyor", "Telefonla konuşuyor", "Kahvaltı ediyor"], 0], ["Yolculuk ne kadar sürüyor?", ["Yirmi dakika", "Bir saat", "Beş dakika", "İki saat"], 0]]}, {"id": "t3", "lv": "A1", "t": "Beim Bäcker", "ic": "🥐", "s": [["Emre geht zum Bäcker.", "Emre fırına gidiyor."], ["„Guten Morgen! Ich hätte gern zwei Brötchen, bitte.“", "\"Günaydın! İki küçük ekmek alabilir miyim, lütfen?\""], ["„Gern. Sonst noch etwas?“", "\"Tabii. Başka bir şey?\""], ["„Ja, einen Kaffee zum Mitnehmen.“", "\"Evet, bir de götürmek için kahve.\""], ["„Das macht vier Euro fünfzig.“", "\"Toplam dört avro elli.\""], ["Emre bezahlt mit Karte und sagt: „Danke, schönen Tag noch!“", "Emre kartla ödüyor ve \"Teşekkürler, iyi günler!\" diyor."]], "g": {"geht": "gehen · gitmek", "zum": "zu dem · -e (yönelme)", "Bäcker": "der Bäcker · fırıncı, fırın", "Guten": "Guten Morgen · günaydın", "Morgen": "der Morgen · sabah", "hätte": "ich hätte gern · … isterdim (kibar istek)", "gern": "gern · seve seve, memnuniyetle", "zwei": "zwei · iki", "Brötchen": "das Brötchen · küçük ekmek", "bitte": "bitte · lütfen", "Sonst": "sonst noch etwas? · başka bir şey?", "noch": "noch · daha, hâlâ", "etwas": "etwas · bir şey", "einen": "ein · bir", "Kaffee": "der Kaffee · kahve", "Mitnehmen": "zum Mitnehmen · götürmek için", "macht": "das macht … · toplam … eder", "vier": "vier · dört", "Euro": "der Euro · avro", "fünfzig": "fünfzig · elli", "bezahlt": "bezahlen · ödemek", "mit": "mit · ile", "Karte": "die Karte · kart", "sagt": "sagen · demek, söylemek", "Danke": "danke · teşekkürler", "schönen": "schönen Tag noch · iyi günler", "Tag": "der Tag · gün"}, "q": [["Emre kaç Brötchen istiyor?", ["İki", "Bir", "Üç", "Dört"], 0], ["Kahveyi nasıl istiyor?", ["Götürmek için", "Sütlü", "Şekersiz", "Büyük boy"], 0], ["Ne kadar ödüyor?", ["4,50 €", "2,50 €", "5,40 €", "3,00 €"], 0]]}, {"id": "t4", "lv": "A2", "t": "Die Wohnungssuche", "ic": "🔑", "s": [["Emre sucht eine neue Wohnung in Berlin.", "Emre Berlin'de yeni bir daire arıyor."], ["Das ist nicht einfach, denn die Mieten sind sehr hoch.", "Bu kolay değil, çünkü kiralar çok yüksek."], ["Gestern hat er drei Wohnungen besichtigt.", "Dün üç daire gezdi."], ["Die erste war zu teuer, die zweite zu dunkel.", "Birincisi fazla pahalıydı, ikincisi fazla karanlık."], ["Die dritte Wohnung hat ihm sehr gut gefallen.", "Üçüncü daire onun çok hoşuna gitti."], ["Sie hat zwei Zimmer, einen Balkon und liegt in der Nähe der U-Bahn.", "İki odası, bir balkonu var ve metroya yakın."], ["Jetzt muss er nur noch den Mietvertrag unterschreiben.", "Şimdi sadece kira sözleşmesini imzalaması gerekiyor."]], "g": {"sucht": "suchen · aramak", "neue": "neu · yeni", "Wohnung": "die Wohnung · daire", "nicht": "nicht · değil", "einfach": "einfach · kolay", "denn": "denn · çünkü", "Mieten": "die Miete (Pl. die Mieten) · kira", "sehr": "sehr · çok", "hoch": "hoch · yüksek", "Gestern": "gestern · dün", "drei": "drei · üç", "Wohnungen": "die Wohnung (Pl. die Wohnungen) · daire", "besichtigt": "besichtigen · gezmek, görmeye gitmek", "erste": "erste · birinci", "war": "sein (Präteritum: war) · olmak", "zu": "zu · fazla, aşırı", "teuer": "teuer · pahalı", "zweite": "zweite · ikinci", "dunkel": "dunkel · karanlık", "dritte": "dritte · üçüncü", "ihm": "ihm · ona (eril)", "gut": "gut · iyi", "gefallen": "gefallen · hoşa gitmek", "Zimmer": "das Zimmer · oda", "Balkon": "der Balkon · balkon", "liegt": "liegen · bulunmak, yer almak", "Nähe": "in der Nähe · yakınında", "U-Bahn": "die U-Bahn · metro", "Jetzt": "jetzt · şimdi", "muss": "müssen · zorunda olmak", "nur": "nur noch · sadece", "noch": "noch · daha, hâlâ", "Mietvertrag": "der Mietvertrag · kira sözleşmesi", "unterschreiben": "unterschreiben · imzalamak"}, "q": [["Daire bulmak neden zor?", ["Kiralar çok yüksek", "Berlin çok küçük", "Hiç daire yok", "Metro çalışmıyor"], 0], ["Emre dün kaç daire gezdi?", ["Üç", "İki", "Dört", "Bir"], 0], ["Üçüncü dairede neler var?", ["İki oda ve bir balkon", "Bahçe ve garaj", "Üç oda", "Sadece bir oda"], 0]]}, {"id": "t5", "lv": "A2", "t": "Im Fitnessstudio", "ic": "🏋️", "s": [["Dreimal pro Woche geht Emre ins Fitnessstudio.", "Emre haftada üç kez spor salonuna gidiyor."], ["Er trainiert nach einem festen Plan.", "Sabit bir plana göre antrenman yapıyor."], ["Heute ist Rückentag.", "Bugün sırt günü."], ["Vor dem Training wärmt er sich zehn Minuten auf.", "Antrenmandan önce on dakika ısınıyor."], ["Danach macht er Klimmzüge und Rudern.", "Sonra barfiks ve kürek çekme yapıyor."], ["Nach dem Training ist er müde, aber zufrieden.", "Antrenmandan sonra yorgun ama memnun."], ["Zu Hause isst er Reis mit Hähnchen.", "Evde tavuklu pilav yiyor."]], "g": {"Dreimal": "dreimal · üç kez", "pro": "pro Woche · haftada", "Woche": "die Woche · hafta", "geht": "gehen · gitmek", "ins": "in das · -e (içine)", "Fitnessstudio": "das Fitnessstudio · spor salonu", "trainiert": "trainieren · antrenman yapmak", "nach": "nach · -e göre / -den sonra", "festen": "fest · sabit, belirli", "Plan": "der Plan · plan", "Heute": "heute · bugün", "Rückentag": "der Rückentag · sırt günü", "Vor": "vor · -den önce", "Training": "das Training · antrenman", "wärmt": "sich aufwärmen · ısınmak", "sich": "sich · kendini (dönüşlü zamir)", "auf": "aufwärmen · ısınmak (ayrılan ön ek)", "zehn": "zehn · on", "Minuten": "die Minute · dakika", "Danach": "danach · ondan sonra", "macht": "machen · yapmak", "Klimmzüge": "der Klimmzug (Pl. die Klimmzüge) · barfiks", "Rudern": "das Rudern · kürek çekme", "müde": "müde · yorgun", "zufrieden": "zufrieden · memnun", "Zu": "zu Hause · evde", "Hause": "zu Hause · evde", "isst": "essen · yemek", "Reis": "der Reis · pirinç, pilav", "Hähnchen": "das Hähnchen · tavuk"}, "q": [["Emre haftada kaç kez spora gidiyor?", ["Üç kez", "Bir kez", "Her gün", "İki kez"], 0], ["Bugün hangi bölgeyi çalışıyor?", ["Sırt", "Bacak", "Göğüs", "Hiçbiri, dinleniyor"], 0], ["Antrenmandan sonra nasıl hissediyor?", ["Yorgun ama memnun", "Hasta", "Sinirli", "Çok enerjik"], 0]]}, {"id": "t6", "lv": "A2", "t": "Beim Bürgeramt", "ic": "🏛️", "s": [["Nach einem Umzug muss man sich in Deutschland anmelden.", "Taşındıktan sonra Almanya'da adres kaydı yaptırmak gerekir."], ["Emre hat online einen Termin beim Bürgeramt gebucht.", "Emre internetten Bürgeramt'tan randevu aldı."], ["Er bringt seinen Pass und die Wohnungsgeberbestätigung mit.", "Pasaportunu ve ev sahibi onay belgesini yanında götürüyor."], ["Die Beamtin ist freundlich und spricht langsam.", "Memur kadın nazik ve yavaş konuşuyor."], ["Nach zehn Minuten ist alles fertig.", "On dakika sonra her şey hazır."], ["Emre bekommt eine Meldebescheinigung.", "Emre bir ikamet belgesi alıyor."]], "g": {"Nach": "nach · -den sonra", "Umzug": "der Umzug · taşınma", "muss": "müssen · zorunda olmak", "man": "man · insan (genel özne)", "sich": "sich · kendini (dönüşlü zamir)", "Deutschland": "Deutschland · Almanya", "anmelden": "sich anmelden · kaydolmak, adres kaydı yaptırmak", "online": "online · internetten", "Termin": "der Termin · randevu", "beim": "bei dem · -de (kurumda)", "Bürgeramt": "das Bürgeramt · vatandaşlık işleri ofisi", "gebucht": "buchen · rezervasyon yapmak, almak", "bringt": "mitbringen · yanında getirmek", "seinen": "sein · onun (eril sahiplik)", "mit": "mitbringen · yanında getirmek (ayrılan ön ek)", "Pass": "der Pass · pasaport", "Wohnungsgeberbestätigung": "die Wohnungsgeberbestätigung · ev sahibi onay belgesi", "Beamtin": "die Beamtin · memur (kadın)", "freundlich": "freundlich · nazik", "spricht": "sprechen · konuşmak", "langsam": "langsam · yavaş", "zehn": "zehn · on", "Minuten": "die Minute · dakika", "alles": "alles · her şey", "fertig": "fertig · hazır, bitmiş", "bekommt": "bekommen · almak (eline geçmek)", "Meldebescheinigung": "die Meldebescheinigung · ikamet belgesi"}, "q": [["Emre randevuyu nasıl aldı?", ["İnternetten", "Telefonla", "Gidip sırada bekleyerek", "Arkadaşı aldı"], 0], ["Yanında neler götürüyor?", ["Pasaport ve ev sahibi onay belgesi", "Kira sözleşmesi ve maaş bordrosu", "Sadece diploması", "Hiçbir şey"], 0], ["İşlem ne kadar sürüyor?", ["On dakika", "Bir saat", "Bir gün", "Bir hafta"], 0]]}, {"id": "t7", "lv": "B1", "t": "Das Vorstellungsgespräch", "ic": "💼", "s": [["Letzte Woche hatte Emre ein Vorstellungsgespräch bei einer Softwarefirma.", "Geçen hafta Emre'nin bir yazılım şirketinde iş görüşmesi vardı."], ["Er war nervös, weil es sein erstes Gespräch auf Deutsch war.", "Gergindi, çünkü bu onun Almanca ilk görüşmesiydi."], ["Die Personalerin fragte, warum er sich für die Stelle interessiert.", "İK uzmanı, pozisyonla neden ilgilendiğini sordu."], ["Emre erklärte, dass er gern im Team arbeitet und schnell lernt.", "Emre ekip içinde çalışmayı sevdiğini ve hızlı öğrendiğini açıkladı."], ["Außerdem zeigte er ein Projekt, das er im Studium entwickelt hatte.", "Ayrıca üniversitede geliştirdiği bir projeyi gösterdi."], ["Am Ende sagte sie, dass er bald eine Antwort bekommt.", "Sonunda yakında bir cevap alacağını söyledi."]], "g": {"Letzte": "letzte Woche · geçen hafta", "Woche": "die Woche · hafta", "hatte": "haben (Präteritum: hatte) · sahip olmak", "Vorstellungsgespräch": "das Vorstellungsgespräch · iş görüşmesi", "bei": "bei · -de (yerinde)", "Softwarefirma": "die Softwarefirma · yazılım şirketi", "war": "sein (Präteritum: war) · olmak", "nervös": "nervös · gergin", "weil": "weil · çünkü (fiil sona gider)", "erstes": "erste · ilk", "Gespräch": "das Gespräch · görüşme, konuşma", "auf": "auf Deutsch · Almanca olarak", "Personalerin": "die Personalerin · İK uzmanı (kadın)", "fragte": "fragen (Präteritum: fragte) · sormak", "warum": "warum · neden", "sich": "sich interessieren für · ile ilgilenmek", "interessiert": "sich interessieren für · ile ilgilenmek", "Stelle": "die Stelle · pozisyon, iş", "erklärte": "erklären (Präteritum: erklärte) · açıklamak", "dass": "dass · -dığını (fiil sona gider)", "gern": "gern · seve seve", "Team": "das Team · ekip", "arbeitet": "arbeiten · çalışmak", "schnell": "schnell · hızlı", "lernt": "lernen · öğrenmek", "Außerdem": "außerdem · ayrıca", "zeigte": "zeigen (Präteritum: zeigte) · göstermek", "Projekt": "das Projekt · proje", "Studium": "das Studium · üniversite eğitimi", "entwickelt": "entwickeln · geliştirmek", "Ende": "am Ende · sonunda", "sagte": "sagen (Präteritum: sagte) · söylemek", "bald": "bald · yakında", "Antwort": "die Antwort · cevap", "bekommt": "bekommen · almak"}, "q": [["Emre neden gergindi?", ["Almanca ilk görüşmesiydi", "Geç kalmıştı", "Hastaydı", "Pasaportunu unutmuştu"], 0], ["Emre görüşmede ne gösterdi?", ["Okulda geliştirdiği bir projeyi", "Diplomasını", "Pasaportunu", "Fotoğraflarını"], 0], ["Görüşmenin sonucu ne?", ["Yakında cevap alacak", "Hemen işe alındı", "Reddedildi", "Bir daha gelmesi gerekiyor"], 0]]}, {"id": "t8", "lv": "B1", "t": "Wochenende an der Ostsee", "ic": "🌊", "s": [["Am Wochenende sind Emre und seine Freunde an die Ostsee gefahren.", "Hafta sonu Emre ve arkadaşları Baltık Denizi'ne gittiler."], ["Die Fahrt mit dem Regionalzug dauerte etwa drei Stunden.", "Bölgesel trenle yolculuk yaklaşık üç saat sürdü."], ["Obwohl das Wasser ziemlich kalt war, sind sie geschwommen.", "Su oldukça soğuk olmasına rağmen yüzdüler."], ["Abends haben sie am Strand gegrillt und Musik gehört.", "Akşam sahilde mangal yaptılar ve müzik dinlediler."], ["Emre hat viele neue Wörter gelernt, weil seine Freunde nur Deutsch sprechen.", "Emre birçok yeni kelime öğrendi, çünkü arkadaşları sadece Almanca konuşuyor."], ["Nächsten Sommer wollen sie wieder hinfahren.", "Gelecek yaz yine oraya gitmek istiyorlar."]], "g": {"Wochenende": "das Wochenende · hafta sonu", "Freunde": "der Freund (Pl. die Freunde) · arkadaş", "Ostsee": "die Ostsee · Baltık Denizi", "gefahren": "fahren (Perfekt: ist gefahren) · (araçla) gitmek", "Fahrt": "die Fahrt · yolculuk", "Regionalzug": "der Regionalzug · bölgesel tren", "dauerte": "dauern (Präteritum: dauerte) · sürmek", "etwa": "etwa · yaklaşık", "Stunden": "die Stunde (Pl. die Stunden) · saat (süre)", "Obwohl": "obwohl · -e rağmen (fiil sona gider)", "Wasser": "das Wasser · su", "ziemlich": "ziemlich · oldukça", "kalt": "kalt · soğuk", "war": "sein (Präteritum: war) · olmak", "geschwommen": "schwimmen (Perfekt: ist geschwommen) · yüzmek", "Abends": "abends · akşamları", "Strand": "der Strand · plaj, sahil", "gegrillt": "grillen (Perfekt: hat gegrillt) · mangal yapmak", "Musik": "die Musik · müzik", "gehört": "hören (Perfekt: hat gehört) · dinlemek", "viele": "viel · çok", "neue": "neu · yeni", "Wörter": "das Wort (Pl. die Wörter) · kelime", "gelernt": "lernen (Perfekt: hat gelernt) · öğrenmek", "weil": "weil · çünkü (fiil sona gider)", "nur": "nur · sadece", "sprechen": "sprechen · konuşmak", "Nächsten": "nächsten Sommer · gelecek yaz", "Sommer": "der Sommer · yaz", "wollen": "wollen · istemek", "wieder": "wieder · yine, tekrar", "hinfahren": "hinfahren · oraya gitmek"}, "q": [["Yolculuk ne kadar sürdü?", ["Yaklaşık üç saat", "Bir saat", "Beş saat", "Yarım saat"], 0], ["Su nasıldı?", ["Oldukça soğuk", "Çok sıcak", "Kirli", "Ilık"], 0], ["Emre neden çok kelime öğrendi?", ["Arkadaşları sadece Almanca konuşuyor", "Kitap okudu", "Kursa gitti", "Film izledi"], 0]]}];
+TEXTS.push(...[{"id": "t9", "lv": "A2", "t": "Wenn ich mehr Zeit hätte …", "ic": "💭", "s": [["Emre hat im Moment sehr viel Stress.", "Emre şu an çok stresli."], ["Wenn er mehr Zeit hätte, würde er öfter ins Kino gehen.", "Daha çok vakti olsaydı daha sık sinemaya giderdi."], ["Er würde auch gern einen Gitarrenkurs machen.", "Bir de gitar kursuna gitmek isterdi."], ["Seine Freundin sagt: „Du solltest weniger arbeiten.“", "Kız arkadaşı \"Daha az çalışmalısın\" diyor."], ["„An deiner Stelle würde ich am Wochenende das Handy ausmachen.“", "\"Senin yerinde olsam hafta sonu telefonu kapatırdım.\""], ["Emre findet die Idee gut, aber eigentlich wäre er jetzt lieber am Meer.", "Emre fikri beğeniyor ama aslında şu an denizde olmayı tercih ederdi."]], "g": {"hat": "haben · sahip olmak", "im": "im Moment · şu an", "Moment": "der Moment · an", "viel": "viel · çok", "Stress": "der Stress · stres", "Wenn": "wenn · -se, -sa (koşul)", "mehr": "mehr · daha çok", "Zeit": "die Zeit · zaman, vakit", "hätte": "haben (Konj. II: hätte) · sahip olsaydı", "würde": "werden (Konj. II: würde) · -erdi, -ardı", "öfter": "öfter · daha sık", "ins": "in das · -e", "Kino": "das Kino · sinema", "gehen": "gehen · gitmek", "auch": "auch · de, da", "gern": "gern · seve seve", "Gitarrenkurs": "der Gitarrenkurs · gitar kursu", "machen": "machen · yapmak", "Seine": "sein · onun (eril)", "Freundin": "die Freundin · kız arkadaş", "sagt": "sagen · demek", "solltest": "sollen (Konj. II: solltest) · -malısın (tavsiye)", "weniger": "weniger · daha az", "arbeiten": "arbeiten · çalışmak", "An": "an deiner Stelle · senin yerinde olsam", "deiner": "dein · senin", "Stelle": "die Stelle · yer", "Wochenende": "das Wochenende · hafta sonu", "Handy": "das Handy · cep telefonu", "ausmachen": "ausmachen · kapatmak", "findet": "finden · bulmak, düşünmek", "Idee": "die Idee · fikir", "gut": "gut · iyi", "aber": "aber · ama", "eigentlich": "eigentlich · aslında", "wäre": "sein (Konj. II: wäre) · olurdu", "jetzt": "jetzt · şimdi", "lieber": "lieber · tercihen, daha çok", "Meer": "das Meer · deniz"}, "q": [["Emre daha çok vakti olsaydı ne yapardı?", ["Daha sık sinemaya giderdi", "Daha çok çalışırdı", "Taşınırdı", "Daha çok uyurdu"], 0], ["Kız arkadaşı ne tavsiye ediyor?", ["Daha az çalışmasını", "Daha çok spor yapmasını", "Yeni iş bulmasını", "Almanca kursuna gitmesini"], 0], ["Emre aslında şu an nerede olmak isterdi?", ["Denizde", "Sinemada", "İşte", "Evde"], 0]]}, {"id": "t10", "lv": "A2", "t": "Im Sprachkurs", "ic": "🏫", "s": [["Heute ist Emres erster Tag im neuen Sprachkurs.", "Bugün Emre'nin yeni dil kursundaki ilk günü."], ["Er weiß nicht genau, in welchem Raum der Kurs stattfindet.", "Kursun hangi salonda yapıldığını tam bilmiyor."], ["Deshalb fragt er an der Rezeption: „Können Sie mir sagen, wo der Kurs A2.2 ist?“", "Bu yüzden resepsiyonda soruyor: \"A2.2 kursunun nerede olduğunu söyleyebilir misiniz?\""], ["Die Frau antwortet, dass der Kurs im dritten Stock ist.", "Kadın kursun üçüncü katta olduğunu söylüyor."], ["Im Kurs fragt die Lehrerin, ob alle ihre Hausaufgaben gemacht haben.", "Kursta öğretmen herkesin ödevini yapıp yapmadığını soruyor."], ["Emre ist nicht sicher, ob er alles richtig verstanden hat.", "Emre her şeyi doğru anlayıp anlamadığından emin değil."]], "g": {"Heute": "heute · bugün", "Emres": "Emres · Emre'nin", "erster": "erste · ilk", "Tag": "der Tag · gün", "neuen": "neu · yeni", "Sprachkurs": "der Sprachkurs · dil kursu", "weiß": "wissen · bilmek", "genau": "genau · tam olarak", "welchem": "welcher · hangi", "Raum": "der Raum · salon, oda", "Kurs": "der Kurs · kurs", "stattfindet": "stattfinden · yapılmak, gerçekleşmek", "Deshalb": "deshalb · bu yüzden", "fragt": "fragen · sormak", "Rezeption": "die Rezeption · resepsiyon", "Können": "können · -ebilmek", "sagen": "sagen · söylemek", "wo": "wo · nerede", "Frau": "die Frau · kadın", "antwortet": "antworten · cevap vermek", "dass": "dass · -dığını (fiil sona)", "dritten": "dritte · üçüncü", "Stock": "der Stock · kat", "Lehrerin": "die Lehrerin · öğretmen (kadın)", "ob": "ob · -ıp -madığını (fiil sona)", "alle": "alle · herkes", "ihre": "ihr · onların", "Hausaufgaben": "die Hausaufgabe (Pl. die Hausaufgaben) · ev ödevi", "gemacht": "machen (Perfekt: hat gemacht) · yapmak", "sicher": "sicher · emin", "alles": "alles · her şey", "richtig": "richtig · doğru", "verstanden": "verstehen (Perfekt: hat verstanden) · anlamak"}, "q": [["Emre neyi bilmiyor?", ["Kursun hangi salonda olduğunu", "Öğretmenin adını", "Kursun ne zaman bittiğini", "Ödevin ne olduğunu"], 0], ["Kurs nerede?", ["Üçüncü katta", "Birinci katta", "Bodrumda", "Başka bir binada"], 0], ["Öğretmen ne soruyor?", ["Herkesin ödevini yapıp yapmadığını", "Kimin geç kaldığını", "Kimin kitabı olmadığını", "Kimin nereli olduğunu"], 0]]}, {"id": "t11", "lv": "B1", "t": "Die neue Wohnung", "ic": "🏠", "s": [["Die Wohnung, die Emre gefunden hat, liegt in einem ruhigen Viertel.", "Emre'nin bulduğu daire sakin bir semtte."], ["Das Haus wurde 1910 gebaut und letztes Jahr renoviert.", "Ev 1910'da inşa edilmiş ve geçen yıl yenilenmiş."], ["Der Vermieter, mit dem er telefoniert hat, war sehr freundlich.", "Telefonda konuştuğu ev sahibi çok nazikti."], ["Bevor er einzieht, muss noch die Küche eingebaut werden.", "Taşınmadan önce mutfağın da kurulması gerekiyor."], ["Obwohl die Miete ziemlich hoch ist, hat Emre den Vertrag unterschrieben.", "Kira oldukça yüksek olmasına rağmen Emre sözleşmeyi imzaladı."], ["Er freut sich schon darauf, seine Freunde einzuladen.", "Arkadaşlarını davet etmeyi şimdiden dört gözle bekliyor."]], "g": {"Wohnung": "die Wohnung · daire", "die": "die (Relativpronomen) · ki o (dişil)", "gefunden": "finden (Perfekt: hat gefunden) · bulmak", "liegt": "liegen · bulunmak", "ruhigen": "ruhig · sakin", "Viertel": "das Viertel · semt", "Haus": "das Haus · ev", "wurde": "werden (Präteritum, Passiv) · -ildi", "gebaut": "bauen · inşa etmek", "letztes": "letzte · geçen", "Jahr": "das Jahr · yıl", "renoviert": "renovieren · yenilemek", "Vermieter": "der Vermieter · ev sahibi", "mit": "mit · ile", "dem": "dem (Relativpronomen, Dativ) · ki onunla", "telefoniert": "telefonieren · telefonda konuşmak", "war": "sein (Präteritum: war) · olmak", "sehr": "sehr · çok", "freundlich": "freundlich · nazik", "Bevor": "bevor · -den önce (fiil sona)", "einzieht": "einziehen · (eve) taşınmak", "muss": "müssen · zorunda olmak", "Küche": "die Küche · mutfak", "eingebaut": "einbauen · monte etmek, kurmak", "werden": "werden (Passiv) · -ilmek", "Obwohl": "obwohl · -e rağmen (fiil sona)", "Miete": "die Miete · kira", "ziemlich": "ziemlich · oldukça", "hoch": "hoch · yüksek", "Vertrag": "der Vertrag · sözleşme", "unterschrieben": "unterschreiben (Perfekt: hat unterschrieben) · imzalamak", "freut": "sich freuen auf · dört gözle beklemek", "schon": "schon · şimdiden, zaten", "darauf": "darauf · onu (da + auf)", "seine": "sein · onun (eril)", "Freunde": "der Freund (Pl. die Freunde) · arkadaş", "einzuladen": "einladen (zu + Inf.: einzuladen) · davet etmek"}, "q": [["Ev ne zaman inşa edilmiş?", ["1910'da", "Geçen yıl", "1990'da", "2010'da"], 0], ["Taşınmadan önce ne yapılmalı?", ["Mutfak kurulmalı", "Duvarlar boyanmalı", "Kira ödenmeli", "Banyo yenilenmeli"], 0], ["Kira nasıl?", ["Oldukça yüksek", "Çok ucuz", "Normal", "Bilinmiyor"], 0]]}]);
 /* ---------- Claude yetenekleri (sadece Claude içindeki sürüm) ---------- */
 let SAMPLE=null,SLIM=null,DICT=null;
 const ART_URL='https://claude.ai/artifact/2wnwP1ST9g41pa27kDMdHs';
@@ -1212,6 +1449,8 @@ const SCN=[{id:'cafe',ic:'☕',t:'Kafede sipariş',de:'Du bist Barista in einem 
 {id:'job',ic:'💼',t:'İş görüşmesi',de:'Du bist Personalerin und führst ein Vorstellungsgespräch für eine Werkstudentenstelle.'},
 {id:'bahn',ic:'🚆',t:'Tren istasyonu',de:'Du arbeitest am Infoschalter im Bahnhof. Der Reisende braucht Hilfe mit seiner Verbindung.'},
 {id:'small',ic:'🙂',t:'Tanışma',de:'Du bist ein freundlicher Kommilitone an der Hochschule. Ihr lernt euch gerade kennen.'},
+{id:'k2',ic:'💭',t:'Konjunktiv II pratiği',de:'Du bist ein freundlicher Gesprächspartner. Ihr sprecht über Wünsche, Träume und Ratschläge. Stelle Fragen, die eine Antwort im Konjunktiv II verlangen (zum Beispiel: Was würdest du machen, wenn …? Was hättest du gern? Was sollte ich tun?), und benutze selbst oft Konjunktiv II. Achte bei der Korrektur besonders auf hätte, wäre, würde, könnte und sollte.'},
+{id:'indir',ic:'❔',t:'Kibar sorular (indirekte Fragen)',de:'Du arbeitest an der Rezeption einer Sprachschule in Berlin. Der Kunde möchte Informationen und soll höfliche indirekte Fragen benutzen (Können Sie mir sagen, wo …? Wissen Sie, ob …? Ich möchte wissen, wann …). Antworte kurz und frage zurück. Achte bei der Korrektur besonders auf ob, W-Wort und die Verbstellung am Ende.'},
 {id:'frei',ic:'✍️',t:'Serbest konu',de:''}];
 const CHATK='deutsch-chat-v1';let CH=null,CHCTL=null;
 try{CH=JSON.parse(localStorage.getItem(CHATK)||'null')}catch(e){}
@@ -1360,6 +1599,8 @@ unt:b=>{if(L.checked)return;L.ans.splice(+b.dataset.k,1);paintOrder()},
 ml:b=>{if(b.disabled)return;L.ml=+b.dataset.i;document.querySelectorAll('#cl .opt').forEach(x=>x.classList.toggle('sel',x===b));tryMatch()},
 mr:b=>{if(b.disabled)return;L.mr=+b.dataset.i;document.querySelectorAll('#cr .opt').forEach(x=>x.classList.toggle('sel',x===b));tryMatch()},
 astudy:b=>ankiStart(b.dataset.id||'*'),
+setlvl:b=>{S.lvl=b.dataset.l;S.lvlt=Date.now();S.lvlset=1;U.forEach(u=>{if(lr(LVL[u.id])<lr(S.lvl))S.done[u.id]=[true,true,true]});save();render();toast('Seviye: '+S.lvl)},
+pin:b=>{const id=b.dataset.id;S.pin=(S.pin||[]).slice();const i=S.pin.indexOf(id);if(i>=0)S.pin.splice(i,1);else S.pin.push(id);S.pint=Date.now();save();render();toast(i>=0?'Ana ekrandan kaldırıldı':'📌 Ana ekrana eklendi')},
 pv:b=>{PV={v:b.dataset.v,id:b.dataset.id||''};if(PV.v==='text'){RTR=false;RLIS=false}if(PV.v==='speak'&&!SP)spNew();hideWord();render();window.scrollTo(0,0)},
 rw:b=>showWord(b.dataset.w,+b.dataset.s),wclose:()=>hideWord(),
 wadd:()=>{if(!WP||!WP.r)return;const f=WP.r.w.replace(/\s*\(.*?\)\s*/g,' ').trim();if(addCard(f,WP.r.tr,WP.sent)){save();toast('Benim desteme eklendi')}else toast('Bu kart zaten var');hideWord()},
