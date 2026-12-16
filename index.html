@@ -142,6 +142,12 @@ body.bt{font-size:18px}body.bt .opt,body.bt .tok{font-size:20px}body.bt .q{font-
 button.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0 4px}
 .uhr{display:flex;align-items:center;gap:6px}.pinb{background:rgba(255,255,255,.18);border:0;border-radius:10px;font-size:15px;padding:4px 6px;opacity:.45}.pinb.on{opacity:1;background:rgba(255,255,255,.35)}
 .nt{border-collapse:collapse;margin:8px 0;font-size:13.5px;width:100%}.nt td,.nt th{border:1px solid var(--line);padding:4px 6px;text-align:left}.nt th{color:var(--mu);font-weight:600}.note b{color:var(--tx)}
+#fab{position:fixed;right:max(16px,calc(50% - 264px));bottom:calc(78px + env(safe-area-inset-bottom));width:54px;height:54px;border-radius:50%;border:0;background:var(--der);color:#fff;font-size:30px;line-height:1;box-shadow:0 4px 0 rgba(0,0,0,.3),0 6px 16px rgba(0,0,0,.28);z-index:7}
+.qrow{display:flex;gap:10px;align-items:center;margin:4px 0 10px}.qrow select{flex:1;min-width:0}.qrow .chk{flex:none;white-space:nowrap}
+.qin textarea{flex:1;min-height:52px;resize:vertical;font-size:17px}.qin .btn{align-self:stretch}
+.qcard{display:flex;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin-top:10px}.qcard.off{opacity:.5}
+.qsel input{width:22px;height:22px;margin-top:10px}.qf{flex:1;display:grid;gap:6px;min-width:0}.qi{padding:8px 10px}.qde{font-weight:700;font-size:17px}.qx{font-size:13px}
+.qtag{font-size:12px;color:var(--mu);display:flex;align-items:center;justify-content:space-between;gap:6px}.qtag .spk{font-size:14px;padding:0 6px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -158,6 +164,7 @@ button.sec{background:var(--card);border:1px solid var(--line);border-radius:14p
   <button data-a="tab" data-t="set"><b>⚙️</b>Ayarlar</button>
 </div></nav>
 <div id="lesson" hidden></div>
+<button id="fab" data-a="qa" aria-label="Hızlı kart ekle" hidden>＋</button>
 <div id="wpop" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
 
@@ -815,7 +822,7 @@ U.forEach(u=>{u.list=u.items.split('\n').map(s=>mkItem(u.kind,s,u.id));
 
 /* ---------- Cihaz ayarları (senkronlanmaz) ---------- */
 const SK='deutsch-set-v1';
-let C={sound:true,auto:false,vib:true,big:false,goal:50,mute:0,dev:'',gtok:'',gid:'',lsync:0};
+let C={sound:true,auto:false,vib:true,big:false,goal:50,mute:0,dev:'',gtok:'',gid:'',lsync:0,qdeck:'my',qrev:false};
 try{const s=localStorage.getItem(SK);if(s)C=Object.assign(C,JSON.parse(s))}catch(e){}
 if(!C.dev)C.dev='d'+Math.random().toString(36).slice(2,10);
 function saveC(){try{localStorage.setItem(SK,JSON.stringify(C))}catch(e){}}
@@ -1106,7 +1113,7 @@ function nextLesson(){for(let ui=0;ui<U.length;ui++){if(doneN(U[ui])===3)continu
   const d=S.done[U[ui].id]||[];for(let li=0;li<3;li++)if(!d[li])return{ui,li}}return null}
 function renderTop(){const g=S.day[today()]||0,G0=goal();
   $('top').innerHTML=`<div class="tr1"><span>🔥 ${streakNow()}</span><span>⭐ ${S.xp}</span><span class="tb"><span id="syn" class="syn" title="${esc(syncText())}">${syncIcon()}</span><button class="topbtn" data-a="snd" aria-label="Ses aç/kapat">${sndIc()}</button></span></div><div class="goal"><i style="width:${Math.min(100,g/G0*100)}%"></i></div><div class="mu" style="text-align:center;margin-top:3px">Günlük hedef ${Math.min(g,G0)}/${G0} XP${g>=G0?' ✓':''}</div>`}
-function render(){document.body.classList.toggle('bt',!!C.big);renderTop();
+function render(){document.body.classList.toggle('bt',!!C.big);renderTop();$('fab').hidden=!(tab==='path'||tab==='cards');
   document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
   $('main').innerHTML=({path:vPath,cards:vCards,prac:vPrac,set:vSet,stats:vStats})[tab]();
   if(tab==='prac'&&PV.v==='words'){const s=$('sq');s.oninput=()=>{q=s.value;$('wl').innerHTML=wordRows()}}
@@ -1287,14 +1294,14 @@ function vDecks(){const all=queue('*'),tot=qTotal(all),a=AK(),t0=today();let tn=
   return`<div class="card"><div class="dh2"><b>Desteler</b><span class="mu"><i class="cn">Yeni</i> · <i class="cl">Öğren</i> · <i class="cr">Tekrar</i></span></div>${decks().map(d=>`<button class="drow" data-a="av" data-v="deck" data-id="${esc(d.id)}"><span>${d.ic} ${esc(d.name)}</span>${cnts(queue(d.id))}</button>`).join('')}</div>
 <button class="btn" data-a="astudy" data-id="*" ${tot?'':'disabled'}>${tot?'▶ Tümünü çalış · '+tot:'Bugünlük bitti ✓'}</button>
 <p class="mu c">${tn?'Bugün '+tn+' kart çalıştın.':'Önce kartı hatırlamaya çalış, sonra cevabı aç ve ne kadar iyi bildiğini seç. Bildikçe kart daha seyrek gelir.'}</p>
-<div class="g3"><button class="btn alt" data-a="av" data-v="add">+ Kart</button><button class="btn alt" data-a="av" data-v="newdeck">+ Deste</button><button class="btn alt" data-a="av" data-v="imp">İçe aktar</button></div>`}
+<div class="g3"><button class="btn alt" data-a="qa">+ Kart</button><button class="btn alt" data-a="av" data-v="newdeck">+ Deste</button><button class="btn alt" data-a="av" data-v="imp">İçe aktar</button></div>`}
 function vDeck(id){const d=deckById(id);if(!d){AV={v:'list',id:''};return vDecks()}
   const q=queue(id),cf=cfgOf(id),cards=deckCards(id),seen=cards.filter(c=>gs(c.id)).length,tot=qTotal(q),own=!d.b||id==='my';
   return BACK+`<div class="card"><b style="font-size:19px">${d.ic} ${esc(d.name)}</b><div class="big3"><div><b class="cn">${q.nw.length}</b><span class="mu">Yeni</span></div><div><b class="cl">${q.lc}</b><span class="mu">Öğreniliyor</span></div><div><b class="cr">${q.rev.length}</b><span class="mu">Tekrar</span></div></div>
 <button class="btn" data-a="astudy" data-id="${esc(id)}" ${tot?'':'disabled'}>${tot?'▶ Çalış':'Bugünlük bitti ✓'}</button><p class="mu c">${cards.length} kart · ${seen} çalışıldı</p></div>
 <div class="card set"><div class="row"><span><b>Günde yeni kart</b><span class="mu">Her gün en fazla bu kadar yeni kart gelir</span></span><span class="seg"><button data-a="anl" data-d="-5" aria-label="Azalt">−</button><button class="on" tabindex="-1">${cf.nl}</button><button data-a="anl" data-d="5" aria-label="Artır">+</button></span></div>
 ${d.b&&id!=='gram'?`<button class="row" data-a="arev" role="switch" aria-checked="${!!cf.rev}"><span><b>Ters kartlar</b><span class="mu">Türkçe → Almanca kartlarını da ekle</span></span><span class="sw${cf.rev?' on':''}"></span></button>`:''}</div>
-<div class="g2"><button class="btn alt" data-a="av" data-v="browse" data-id="${esc(id)}">Kartlara göz at</button>${own?`<button class="btn alt" data-a="av" data-v="add" data-id="${esc(id)}">+ Kart ekle</button>`:''}</div>
+<div class="g2"><button class="btn alt" data-a="av" data-v="browse" data-id="${esc(id)}">Kartlara göz at</button>${own?`<button class="btn alt" data-a="qa" data-id="${esc(id)}">+ Kart ekle</button>`:''}</div>
 ${!d.b?`<div class="card form"><b>Desteyi düzenle</b><input id="dnm" value="${esc(d.name)}" maxlength="40"><div class="g2"><button class="btn alt" data-a="dren" data-id="${esc(id)}">Adı kaydet</button><button class="btn red" data-a="ddel" data-id="${esc(id)}">Desteyi sil</button></div></div>`:''}`}
 function vAddCard(eid){const a=AK(),m=eid?a.my[eid]:null;
   const pre=m?m.deck:(AV.id&&ownDecks().some(d=>d.id===AV.id)?AV.id:'my');
@@ -1564,6 +1571,75 @@ function vNum(){const L0=C.nlv||'n100';
 <button class="btn" style="margin-top:12px" data-a="nstart">▶ Başla (10 soru)</button></div>
 <div class="card"><b>Saat söyleme</b><div class="mu" style="margin-top:6px;line-height:1.7">3:15 → Viertel nach drei<br>3:30 → <b>halb vier</b> (dördün yarısı!)<br>3:45 → Viertel vor vier<br>3:25 → fünf vor halb vier<br>Resmî: fünfzehn Uhr dreißig</div></div>`}
 
+/* ---------- Hızlı kart ekleme ---------- */
+let QA=null;
+function extraPlain(it){const p=[];if(it.kind==='noun'&&it.pl)p.push('Çoğul: die '+it.pl);
+  if(it.kind==='verb')p.push('er '+it.f[2]+(it.pr?' · '+it.pr+' · '+it.pf:''));if(it.kind==='adj'&&it.opp)p.push('↔ '+it.opp);
+  const ex=exampleFor(it);if(ex)p.push(ex.de+(ex.tr?' ('+ex.tr+')':''));return p.join(' · ')}
+function qaLookup(term){const t=term.trim(),low=t.toLowerCase().replace(/^(der|die|das)\s+/,'');if(!low)return null;
+  for(const it of ALL){if(it.kind==='gram')continue;const d=it.de.toLowerCase();
+    if(d===low||(it.pl&&it.pl.toLowerCase()===low)||(it.f&&it.f.some(f=>f.toLowerCase()===low))||(it.pr&&it.pr.toLowerCase()===low)||(it.pf&&it.pf.split(' ').slice(1).join(' ').toLowerCase()===low))return{f:dn(it),b:it.tr,x:extraPlain(it),src:'app'}}
+  for(const tx of allTexts())for(const k in tx.g||{}){const v=String(tx.g[k]),i=v.indexOf(' · '),lem=(i>0?v.slice(0,i):k).replace(/\s*\(.*?\)/g,'').trim();
+    if(k.toLowerCase()===low||lem.toLowerCase().replace(/^(der|die|das)\s+/,'')===low)return{f:lem,b:i>0?v.slice(i+3):'',x:'',src:'metin'}}
+  const tl=t.toLowerCase(),hit=ALL.find(it=>it.kind!=='gram'&&it.tr.toLowerCase().split(/[,;]\s*/).some(x=>x.replace(/\s*\(.*?\)/g,'').trim()===tl));
+  return hit?{f:dn(hit),b:hit.tr,x:extraPlain(hit),src:'app'}:null}
+function qaDup(){const ex=new Set(Object.values(AK().my).filter(m=>!m.del).map(m=>nz(m.f)));
+  const seen=new Set();QA.items.forEach(x=>{const k=nz(x.f),d=x.f&&ex.has(k),r=x.f&&seen.has(k);if(x.f)seen.add(k);x.dup=d?'kartlarında zaten var':r?'listede iki kez var':(x.src==='app'?'hazır destede de var':'');if(d||r)x.sel=false})}
+function qaOpen(deck){if(deck&&ownDecks().some(d=>d.id===deck)){C.qdeck=deck;saveC()}QA={items:[],busy:0,err:'',draft:'',last:QA&&QA.last||null};openOverlay();qaRender();
+  setTimeout(()=>{try{$('qaIn').focus()}catch(e){}},80)}
+function qaRow(x,k){const tag=x.busy?'⏳ Claude dolduruyor…':x.src==='app'?'✓ Uygulamadan':x.src==='metin'?'✓ Okuma metninden':x.src==='claude'?'✨ Claude doldurdu':'✎ Kendin tamamla';
+  return`<div class="qcard${x.sel?'':' off'}"><label class="qsel"><input type="checkbox" data-qs="${k}" ${x.sel?'checked':''} aria-label="Ekle"></label><div class="qf">
+<input class="qi qde" data-qk="${k}" data-f="f" value="${esc(x.f)}" placeholder="Almanca (ör. der Bahnhof)" ${x.busy?'disabled':''}>
+<input class="qi" data-qk="${k}" data-f="b" value="${esc(x.b)}" placeholder="Türkçe" ${x.busy?'disabled':''}>
+<input class="qi qx" data-qk="${k}" data-f="x" value="${esc(x.x)}" placeholder="Not / örnek (isteğe bağlı)" ${x.busy?'disabled':''}>
+<div class="qtag"><span>${tag}${x.dup?' · '+esc(x.dup):''}</span>${x.f&&!x.busy?spkB(x.f):''}</div></div></div>`}
+function qaCount(){return QA?QA.items.filter(x=>x.sel&&!x.busy&&x.f.trim()&&x.b.trim()).length:0}
+function qaRender(){if(!QA)return;const own=ownDecks();if(!own.some(d=>d.id===C.qdeck))C.qdeck='my';const n=qaCount();
+  $('lesson').innerHTML=`<div class="lh"><button class="x" data-a="qaclose" aria-label="Kapat">✕</button><b style="flex:1;font-size:18px">Hızlı kart ekle</b></div>
+<div class="lbody">
+<div class="qrow"><select id="qaD" aria-label="Deste">${own.map(d=>`<option value="${esc(d.id)}"${d.id===C.qdeck?' selected':''}>${d.ic} ${esc(d.name)}</option>`).join('')}</select><label class="chk"><input type="checkbox" id="qaR" ${C.qrev?'checked':''}> Ters kart</label></div>
+<div class="cin qin"><textarea id="qaIn" rows="2" placeholder="Kelime yaz… (birden çok: virgülle)" enterkeyhint="search" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">${esc(QA.draft||'')}</textarea><button class="btn" data-a="qafind" ${QA.busy?'disabled':''}>Bul</button></div>
+<div class="mu" style="margin-top:6px">${SAMPLE?'Uygulamada olmayan kelimeleri Claude doldurur. Türkçe yazarsan Almancasını bulur.':'Uygulamadaki ve okuma metinlerindeki kelimeler otomatik dolar; diğerlerini kendin tamamla.'} Kendi çevirini vermek için: <code>Bahnhof = istasyon</code></div>
+${QA.err?`<div class="mu" style="color:var(--bad);margin-top:6px">${esc(QA.err)}</div>`:''}
+<div id="qaList">${QA.items.map(qaRow).join('')}</div>
+${QA.last?`<div class="mu c" style="margin-top:12px">✓ Eklendi: ${esc(QA.last.names)} · <button class="lnk" style="width:auto;display:inline;padding:4px" data-a="qaundo">Geri al</button></div>`:''}
+<button class="lnk" data-a="qadetail">✎ Elle detaylı kart (cümle, not…)</button></div>
+<div class="lfoot">${QA.items.length?`<button class="btn" id="qaAdd" data-a="qaadd" ${n&&!QA.busy?'':'disabled'}>${n?n+' kartı ekle':'Ekle'}</button>`:`<button class="btn" data-a="qafind" ${QA.busy?'disabled':''}>Bul</button>`}</div>`}
+function qaUpd(){const b=$('qaAdd');if(b){const n=qaCount();b.disabled=!n||QA.busy;b.textContent=n?n+' kartı ekle':'Ekle'}}
+function qaSaveOpts(){const d=$('qaD'),r=$('qaR');if(d)C.qdeck=d.value;if(r)C.qrev=r.checked;saveC()}
+async function qaFind(){if(!QA||QA.busy)return;const raw=($('qaIn')?$('qaIn').value:'').trim();if(!raw)return;qaSaveOpts();QA.err='';
+  const terms=[...new Set(raw.split(/[\n,;]+/).map(x=>x.trim()).filter(Boolean))].slice(0,30);
+  QA.items=terms.map(t=>{let inp=t,ub='';const m=t.match(/^(.+?)\s*(?:=|:|\t| - | – )\s*(.+)$/);if(m){inp=m[1].trim();ub=m[2].trim()}
+    const r=qaLookup(inp);return r?{in:inp,f:r.f,b:ub||r.b,x:r.x,src:r.src,sel:true}:{in:inp,f:'',b:ub,x:'',src:'',sel:true}});
+  QA.draft='';const unk=QA.items.filter(x=>!x.src);
+  if(unk.length&&SAMPLE){unk.forEach(x=>x.busy=1);QA.busy=1;qaRender();
+    const prompt=`Almanca öğrenen Türk bir öğrenci (A2-B1) için kelime kartı bilgisi hazırla. Girdiler Almanca ya da Türkçe olabilir, yazım hatası içerebilir: ${JSON.stringify(unk.map(x=>x.in))}
+Her girdi için:
+- "de": Almancası, sözlük biçiminde. İsimse artikel ve büyük harfle ("der Bahnhof"), fiilse mastar ("umziehen"), sıfatsa yalın.
+- "tr": kısa Türkçe anlamı (1-3 kelime; gerekirse virgülle iki anlam).
+- "pl": isimse çoğulu, artikelsiz ("Bahnhöfe"); çoğulu yoksa ya da isim değilse "".
+- "verb": fiilse "er-formu · Präteritum · Perfekt" (ör. "zieht um · zog um · ist umgezogen"); değilse "".
+- "ex": A2 seviyesinde kısa, doğal bir örnek cümle; "ex_tr": Türkçesi.
+Girdi Türkçe ise en yaygın Almanca karşılığını ver. Yalnızca JSON dizi döndür, girdilerle aynı sırada:
+[{"in":"girdi","de":"…","tr":"…","pl":"","verb":"","ex":"…","ex_tr":"…"}]`;
+    try{const r=await SAMPLE.json(prompt,{modelTier:'quick'}),arr=Array.isArray(r)?r:[];
+      unk.forEach((x,i)=>{const y=arr.find(a=>a&&String(a.in||'').trim().toLowerCase()===x.in.toLowerCase())||arr[i];x.busy=0;
+        if(y&&y.de){x.f=String(y.de).trim();if(!x.b)x.b=String(y.tr||'').trim();const p=[];if(y.pl)p.push('Çoğul: die '+String(y.pl).replace(/^die\s+/i,''));if(y.verb)p.push(String(y.verb));if(y.ex)p.push(String(y.ex)+(y.ex_tr?' ('+y.ex_tr+')':''));x.x=p.join(' · ');x.src='claude'}else x.f=x.f||x.in})}
+    catch(e){unk.forEach(x=>{x.busy=0;x.f=x.f||x.in});QA.err=serr(e)}
+    QA.busy=0}
+  else unk.forEach(x=>{x.f=x.f||x.in});
+  if(!QA)return;qaDup();qaRender();const first=QA.items.find(x=>!x.b);if(first)setTimeout(()=>{try{document.querySelector(`.qi[data-qk="${QA.items.indexOf(first)}"][data-f="b"]`).focus()}catch(e){}},50)}
+function qaAdd(){if(!QA||QA.busy)return;qaSaveOpts();const deck=C.qdeck,rv=C.qrev?1:0,a=AK(),ids=[],names=[],t=Date.now();
+  QA.items.forEach((x,i)=>{if(!x.sel||!x.f.trim()||!x.b.trim())return;const id='x'+(t+i).toString(36)+Math.random().toString(36).slice(2,5);
+    a.my[id]={id,deck,f:x.f.trim(),b:x.b.trim(),x:(x.x||'').trim(),lang:'f',rv,c:t+i,t};ids.push(id);names.push(x.f.trim())});
+  if(!ids.length)return;save();fx(true);const dk=deckById(deck);
+  QA.last={ids,names:names.slice(0,4).join(', ')+(names.length>4?' +'+(names.length-4):'')+(dk?' → '+dk.name:'')};QA.items=[];qaRender();
+  setTimeout(()=>{try{$('qaIn').focus()}catch(e){}},50)}
+function qaUndo(){if(!QA||!QA.last)return;const a=AK(),now=Date.now();QA.last.ids.forEach(id=>{const m=a.my[id];if(m)a.my[id]=Object.assign({},m,{del:1,t:now})});save();QA.last=null;qaRender();toast('Geri alındı')}
+document.addEventListener('input',e=>{if(!QA)return;const t=e.target;if(t.id==='qaIn'){QA.draft=t.value;return}
+  if(t.dataset&&t.dataset.qk!=null){const x=QA.items[+t.dataset.qk];if(x){x[t.dataset.f]=t.value;qaUpd()}}});
+document.addEventListener('change',e=>{if(!QA)return;const t=e.target;if(t.dataset&&t.dataset.qs!=null){const x=QA.items[+t.dataset.qs];if(x){x.sel=t.checked;t.closest('.qcard').classList.toggle('off',!t.checked);qaUpd()}}else if(t.id==='qaD'||t.id==='qaR')qaSaveOpts()});
+
 /* ---------- Olaylar ---------- */
 function startNext(){const n=nextLesson();if(!n){render();return}const u=U[n.ui];startLesson(buildLesson(u,n.li),{mode:'lesson',uid:u.id,li:n.li})}
 const H={
@@ -1599,6 +1675,9 @@ unt:b=>{if(L.checked)return;L.ans.splice(+b.dataset.k,1);paintOrder()},
 ml:b=>{if(b.disabled)return;L.ml=+b.dataset.i;document.querySelectorAll('#cl .opt').forEach(x=>x.classList.toggle('sel',x===b));tryMatch()},
 mr:b=>{if(b.disabled)return;L.mr=+b.dataset.i;document.querySelectorAll('#cr .opt').forEach(x=>x.classList.toggle('sel',x===b));tryMatch()},
 astudy:b=>ankiStart(b.dataset.id||'*'),
+qa:b=>qaOpen(b&&b.dataset.id),qafind:()=>qaFind(),qaadd:()=>qaAdd(),qaundo:()=>qaUndo(),
+qaclose:()=>{QA=null;closeOverlay();render()},
+qadetail:()=>{const d=C.qdeck;QA=null;closeOverlay();tab='cards';AV={v:'add',id:d};render();window.scrollTo(0,0)},
 setlvl:b=>{S.lvl=b.dataset.l;S.lvlt=Date.now();S.lvlset=1;U.forEach(u=>{if(lr(LVL[u.id])<lr(S.lvl))S.done[u.id]=[true,true,true]});save();render();toast('Seviye: '+S.lvl)},
 pin:b=>{const id=b.dataset.id;S.pin=(S.pin||[]).slice();const i=S.pin.indexOf(id);if(i>=0)S.pin.splice(i,1);else S.pin.push(id);S.pint=Date.now();save();render();toast(i>=0?'Ana ekrandan kaldırıldı':'📌 Ana ekrana eklendi')},
 pv:b=>{PV={v:b.dataset.v,id:b.dataset.id||''};if(PV.v==='text'){RTR=false;RLIS=false}if(PV.v==='speak'&&!SP)spNew();hideWord();render();window.scrollTo(0,0)},
@@ -1680,6 +1759,7 @@ function tryMatch(){if(L.ml==null||L.mr==null)return;const e=cur(),a=L.ml,b=L.mr
   L.ml=L.mr=null}
 document.addEventListener('click',e=>{if(WP&&!e.target.closest('#wpop')&&!e.target.closest('.ww'))hideWord();const b=e.target.closest('[data-a]');if(b&&!b.disabled&&H[b.dataset.a])H[b.dataset.a](b)});
 document.addEventListener('keydown',e=>{
+  if(QA){if(e.key==='Enter'&&!e.shiftKey&&e.target&&e.target.id==='qaIn'){e.preventDefault();qaFind()}else if(e.key==='Escape')H.qaclose();return}
   if(e.key==='Enter'&&e.target&&e.target.id==='cIn'){e.preventDefault();H.csend();return}
   if(e.key==='Enter'&&e.target&&/^kj\d$/.test(e.target.id)){e.preventDefault();const k=+e.target.id.slice(2);if(k<5)$('kj'+(k+1)).focus();else{e.target.blur();kjCheck(false)}return}
   if(A){if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!A.cur)return;if(!A.shown)H.areveal();else agrade(3)}
