@@ -141,7 +141,7 @@ body.bt{font-size:18px}body.bt .opt,body.bt .tok{font-size:20px}body.bt .q{font-
 .sec{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;margin:22px 2px 4px;padding:0;background:none;border:0;font-size:18px;font-weight:800;text-align:left}.sec .mu{font-weight:400;font-size:13px;text-align:right}
 button.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0 4px}
 .uhr{display:flex;align-items:center;gap:6px}.pinb{background:rgba(255,255,255,.18);border:0;border-radius:10px;font-size:15px;padding:4px 6px;opacity:.45}.pinb.on{opacity:1;background:rgba(255,255,255,.35)}
-.nt{border-collapse:collapse;margin:8px 0;font-size:13.5px;width:100%}.nt td,.nt th{border:1px solid var(--line);padding:4px 6px;text-align:left}.nt th{color:var(--mu);font-weight:600}.note b{color:var(--tx)}
+.ntw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}.nt{border-collapse:collapse;font-size:13.5px;width:100%}.nt.ntc{font-size:12.5px}.nt.ntc td,.nt.ntc th{padding:4px 4px}.nt td,.nt th{border:1px solid var(--line);padding:4px 6px;text-align:left}.nt th{color:var(--mu);font-weight:600}.note b{color:var(--tx)}
 #fab{position:fixed;right:max(16px,calc(50% - 264px));bottom:calc(78px + env(safe-area-inset-bottom));width:54px;height:54px;border-radius:50%;border:0;background:var(--der);color:#fff;font-size:30px;line-height:1;box-shadow:0 4px 0 rgba(0,0,0,.3),0 6px 16px rgba(0,0,0,.28);z-index:7}
 .qrow{display:flex;gap:10px;align-items:center;margin:4px 0 10px}.qrow select{flex:1;min-width:0}.qrow .chk{flex:none;white-space:nowrap}
 .qin textarea{flex:1;min-height:52px;resize:vertical;font-size:17px}.qin .btn{align-self:stretch}
@@ -247,7 +247,7 @@ body.noanim *,body.noanim *::before,body.noanim *::after{animation:none!importan
 .rf{color:#ce82ff}.pp{color:var(--tx)}
 .rek{margin-top:8px;text-align:left;display:flex;flex-direction:column;gap:6px}.rk{border-left:3px solid var(--line);padding:2px 0 2px 9px}
 .rkp{font-weight:600;margin-right:8px}.rkt{color:var(--mu);font-size:13px}.rke{font-style:italic;color:var(--mu);font-size:13.5px;margin-top:3px}.rke span{display:block;font-style:normal;font-size:12.5px}
-.intro .w{flex-wrap:wrap}.intro .w>div:first-child{flex:1 1 0;min-width:0}.intro .w>.rek{flex-basis:100%}details.rlv{padding:0;margin-top:6px;color:var(--tx);font-size:inherit}.rlv summary{display:flex;justify-content:space-between;align-items:center;padding:8px 0;cursor:pointer;list-style:none}.rlv summary::-webkit-details-marker{display:none}.rlv summary b::before{content:'▸ ';color:var(--mu)}.rlv[open] summary b::before{content:'▾ '}.catr{display:grid;grid-template-columns:1fr auto;gap:5px 12px;align-items:center;margin:12px 0}.catr .catn{display:flex;justify-content:space-between;gap:8px;font-size:14.5px}.catr .goal{margin:0;grid-column:1}.catr>button,.catr>.mu:last-child{grid-column:2;grid-row:1/span 2;width:auto}.arr{padding:12px 0;border-bottom:1px solid var(--line)}.arr:last-child{border:0}.arh{display:flex;gap:10px;align-items:center;margin-bottom:4px}.arh .art{flex:none;padding:3px 9px;border-radius:8px;font-weight:800;font-size:13px;color:#fff}.art.der{background:var(--der)}.art.die{background:var(--die)}.art.das{background:var(--das)}.arp{display:flex;gap:10px;align-items:center;margin:6px 0}.arp .goal{flex:1;margin:0}.big u{text-decoration-color:var(--pri);text-decoration-thickness:3px;text-underline-offset:5px}.rkl{color:var(--mu);font-size:12px;margin-top:8px;text-align:left}.rks{display:block;font-weight:500;font-size:12.5px;margin-top:3px}
+.intro .w{flex-wrap:wrap}.intro .w>div:first-child{flex:1 1 0;min-width:0}.intro .w>.rek{flex-basis:100%}details.rlv{padding:0;margin-top:6px;color:var(--tx);font-size:inherit}.rlv summary{display:flex;justify-content:space-between;align-items:center;padding:8px 0;cursor:pointer;list-style:none}.rlv summary::-webkit-details-marker{display:none}.rlv summary b::before{content:'▸ ';color:var(--mu)}.rlv[open] summary b::before{content:'▾ '}.catr{display:grid;grid-template-columns:1fr auto;gap:5px 12px;align-items:center;margin:12px 0}.catr .catn{display:flex;justify-content:space-between;gap:8px;font-size:14.5px}.catr .goal{margin:0;grid-column:1}.catr>button,.catr>.mu:last-child{grid-column:2;grid-row:1/span 2;width:auto}.arr{padding:12px 0;border-bottom:1px solid var(--line)}.arr:last-child{border:0}.arh{display:flex;gap:10px;align-items:center;margin-bottom:4px}.arh .art{flex:none;padding:3px 9px;border-radius:8px;font-weight:800;font-size:13px;color:#fff}.art.der{background:var(--der)}.art.die{background:var(--die)}.art.das{background:var(--das)}.arp{display:flex;gap:10px;align-items:center;margin:6px 0}.arp .goal{flex:1;margin:0}.big u{text-decoration-color:var(--pri);text-decoration-thickness:3px;text-underline-offset:5px}.exck{display:flex;gap:10px;align-items:flex-start;padding:7px 0;color:var(--mu);font-size:14.5px}.exck.on{color:var(--tx)}.exck>span:first-child{width:18px;flex:none;font-weight:800;color:var(--bad)}.exck.on>span:first-child{color:var(--ok)}.exck.m input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--pri)}.rkl{color:var(--mu);font-size:12px;margin-top:8px;text-align:left}.rks{display:block;font-weight:500;font-size:12.5px;margin-top:3px}
 .big .rf,.big .pp{font-weight:inherit}
 </style>
 </head>
@@ -2163,7 +2163,7 @@ u49:'Teknoloji ve medya kelimeleri. Bileşik isimlerde artikeli son kelime belir
 u32:'Çoğulun artikeli her zaman "die"dir. Çoğul ekleri ezberlenir: -e (die Tische), -en/-n (die Wohnungen), -er (die Kinder), -s (die Autos) ya da değişmez (die Zimmer). Çoğu zaman ünlü de değişir: der Apfel → die Äpfel, der Bruder → die Brüder.',
 u33:'Präteritum yazı dilinde kullanılır; konuşmada da sein, haben ve modal fiillerde çok yaygındır: ich war, ich hatte, ich konnte. Düzenli fiiller -te alır (wohnte), düzensizlerin kökü değişir (ging, kam, sah). ich ve er formu aynıdır.',
 u31:'Ayrılabilen fiillerde ön ek cümle sonuna gider: aufstehen → "Ich stehe um sieben Uhr auf." an-, auf-, ein-, aus-, mit-, ab- ve zurück- ön ekleri ayrılır.'};
-const NT=(h,rows)=>`<table class="nt">${h?`<tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>`:''}${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table>`;
+const NT=(h,rows)=>`<div class="ntw"><table class="nt${(h||rows[0]).length>4?' ntc':''}">${h?`<tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>`:''}${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table></div>`;
 const NOTEH={
 u20:`<b>Akkusativ</b> = nesne hâli (kimi? neyi?). Sadece eril değişir:`+NT(['','der','die','das','Pl.'],[['Nom.','der / ein','die / eine','das / ein','die'],['Akk.','<b>den / einen</b>','die / eine','das / ein','die']])+`Ich sehe <b>den</b> Tisch. · Ich habe <b>einen</b> Termin.<br>Akkusativ isteyen edatlar: für, ohne, gegen, durch, um.`,
 u21:`<b>Dativ</b> = -e hâli (kime? nerede?).`+NT(['','der','die','das','Pl.'],[['Dat.','<b>dem / einem</b>','<b>der / einer</b>','<b>dem / einem</b>','<b>den</b> + -n']])+`Ich helfe <b>dem</b> Mann. · mit <b>der</b> U-Bahn · mit <b>den</b> Kinder<b>n</b><br>Dativ edatları: mit, bei, aus, zu, von, nach, seit. Dativ fiilleri: helfen, danken, gehören, gefallen, schmecken.`,
@@ -2504,7 +2504,7 @@ function stat(id,ok){if(!id)return;const s=Object.assign({box:0,due:0},S.items[i
 
 /* ---------- Senkron: telefon ↔ bilgisayar ---------- */
 const canon=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.keys(v).sort().reduce((a,x)=>(a[x]=v[x],a),{}):v);
-const core=s=>({dv:s.dv||{},ac:s.ac||{},items:s.items||{},done:s.done||{},custom:s.custom||[],placed:s.placed?1:0,xb:s.xb||0,ak:s.ak||{},rd:s.rd||{},gen:s.gen||{},lvl:s.lvl||'',lvlt:s.lvlt||0,lvlset:s.lvlset?1:0,pin:s.pin||[],pint:s.pint||0,ex:s.ex||{},wr:s.wr||{},exg:s.exg||{},pr:s.pr||{},cs:s.cs||{}});
+const core=s=>({dv:s.dv||{},ac:s.ac||{},items:s.items||{},done:s.done||{},custom:s.custom||[],placed:s.placed?1:0,xb:s.xb||0,ak:s.ak||{},rd:s.rd||{},gen:s.gen||{},lvl:s.lvl||'',lvlt:s.lvlt||0,lvlset:s.lvlset?1:0,pin:s.pin||[],pint:s.pint||0,ex:s.ex||{},wr:s.wr||{},exg:s.exg||{},pr:s.pr||{},cs:s.cs||{},wq:s.wq||{}});
 function mergeS(a,b){const r=JSON.parse(JSON.stringify(a));b=b||{};
   r.dv=r.dv||{};for(const d in b.dv||{}){const x=r.dv[d]||(r.dv[d]={});for(const k in b.dv[d])x[k]=Math.max(x[k]||0,b.dv[d][k]||0)}
   r.ac=r.ac||{};for(const d in b.ac||{}){const x=r.ac[d],y=b.ac[d];if(!x||(y.t||0)>(x.t||0))r.ac[d]=Object.assign({},y)}
@@ -2517,6 +2517,7 @@ function mergeS(a,b){const r=JSON.parse(JSON.stringify(a));b=b||{};
   if(b.rd){r.rd=r.rd||{};for(const id in b.rd){const y=b.rd[id],z=r.rd[id];if(!z||(y.t||0)>(z.t||0))r.rd[id]=Object.assign({},y)}}
   if(b.gen){r.gen=r.gen||{};for(const id in b.gen){const y=b.gen[id],z=r.gen[id];if(!z||(y.tt||0)>(z.tt||0))r.gen[id]=JSON.parse(JSON.stringify(y))}}
   ['ex','wr'].forEach(k=>{if(b[k]){r[k]=r[k]||{};for(const id in b[k]){const y=b[k][id],z=r[k][id];if(y&&(!z||(y.t||0)>(z.t||0)))r[k][id]=JSON.parse(JSON.stringify(y))}}});
+  if(b.wq){r.wq=r.wq||{};for(const k in b.wq){const y=b.wq[k],z=r.wq[k];if(!y)continue;const best=Math.max(y.best||0,z&&z.best||0);r.wq[k]=Object.assign({},(!z||(y.t||0)>(z.t||0))?y:z,{best})}}
   if(b.cs){r.cs=r.cs||{};for(const k in b.cs){const y=b.cs[k],z=r.cs[k];if(y&&(!z||(y.t||0)>(z.t||0)))r.cs[k]=Object.assign({},y)}}
   if(b.pr){r.pr=r.pr||{};for(const k in b.pr){const y=b.pr[k],z=r.pr[k];if(y&&(!z||(y.t||0)>(z.t||0)))r.pr[k]=Object.assign({},y)}}
   if(b.exg){r.exg=r.exg||{};for(const id in b.exg){const y=b.exg[id],z=r.exg[id];if(y&&(!z||(y.tt||0)>(z.tt||0)))r.exg[id]=JSON.parse(JSON.stringify(y))}}
@@ -2549,9 +2550,7 @@ function subscribe(ref){setSync('wait');
     e=>{clearTimeout(tm);if(e&&e.code==='unavailable'){setSync('off');setTimeout(()=>subscribe(ref),20000)}else{SB=null;setSync('none')}})}
   catch(e){clearTimeout(tm);SB=null;setSync('none')}}
 async function initCloud(){if(!(window.claude&&typeof window.claude.use==='function'))return;
-  window.claude.use('tts').then(t=>{if(t)TTSC=t}).catch(()=>{});
   const rp=()=>{if(tab==='prac'&&!L&&!A)render()};
-  window.claude.use('sample').then(s=>{if(s){SAMPLE=s;rp();s.limits().then(l=>{SLIM=l;rp()}).catch(()=>{})}}).catch(()=>{});
   window.claude.use('dictation').then(d=>{if(d){DICT=d;dictInit();rp()}}).catch(()=>{});
   try{const [db,user]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);if(!db||!user)return;
     const id=await user.id();if(!id)return;const ref=db.doc('data/users/'+id+'/state');
@@ -2752,7 +2751,7 @@ function check(){if(!L)return;const e=cur();if(!e)return;
   L.checked=true;fx(ok);L.combo=ok?(L.combo||0)+1:0;
   if(L.mode==='place'){L.pl[e.pu]=(L.pl[e.pu]===undefined?true:L.pl[e.pu])&&ok}else{tally(ok);if(L.mode!=='read')catRec(catOf(e),ok);if(e.item)stat(e.item,ok);else save()}
   if(ok){L.correct++;if(!e.retry&&L.mode!=='place')L.xp+=2}
-  else{L.mist++;L.miss.push({p:promptOf(e),a:right});if(!e.retry&&L.mode!=='place')L.ex.push(Object.assign({},e,{retry:true}))}
+  else{L.mist++;L.miss.push({p:promptOf(e),a:right});if(L.mode==='wq'){const c=catOf(e);if(c)(L.wc=L.wc||{})[c]=(L.wc[c]||0)+1}if(!e.retry&&L.mode!=='place'&&L.mode!=='wq')L.ex.push(Object.assign({},e,{retry:true}))}
   saveCur(1);
   if(e.sa&&canSpeak())say(e.sa);
   const tip=(e.q==='Doğru artikel hangisi?'||msg==='Artikel yanlış!')?artTip(BYID.get(e.item)):'';
@@ -2766,15 +2765,17 @@ function finishPlace(){let last=-1;PLACE.map(id=>U.findIndex(u=>u.id===id)).forE
   for(let i=0;i<=last;i++)S.done[U[i].id]=[true,true,true];S.placed=1;save();L.fin=1;clearCur();
   $('lesson').innerHTML=`<div class="lbody"><div class="hero"><div class="t">🧭</div><h2>${last<0?'Baştan başlıyoruz':last+1+' ünite atlandı'}</h2><p class="mu">${last<0?'Yol senin için en baştan açık.':'İlk '+(last+1)+' ünite tamamlandı olarak işaretlendi. Yol '+(last+2)+'. üniteden devam ediyor.'}</p></div></div><div class="lfoot"><button class="btn" data-a="quit">Devam</button></div>`}
 function finish(){if(L.mode==='place')return finishPlace();
-  const bonus=L.mode==='lesson'?10:L.mode==='read'?5:0,before=S.day[today()]||0;addXp(L.xp+bonus);
+  const bonus=L.mode==='lesson'?10:L.mode==='wq'?15:L.mode==='read'?5:0,before=S.day[today()]||0;addXp(L.xp+bonus);
   if(L.mode==='lesson'){const d=S.done[L.uid]||(S.done[L.uid]=[false,false,false]);d[L.li]=true;save()}
   L.fin=1;clearCur();
   const tot=L.correct+L.mist,acc=tot?Math.round(L.correct/tot*100):100,g=S.day[today()]||0;
   if(L.mode==='read'){(S.rd=S.rd||{})[L.tid]={sc:acc,t:Date.now()};save()}
   if(L.mode==='prac'&&L.pm)prSave(L.pm,acc,100);
+  const wqPrevB=L.mode==='wq'?((S.wq||{})[WKP()]||{}).best:null;if(L.mode==='wq')wqSave(acc);
+  const wqx=L.mode==='wq'?`<div class="card"><b>${wqPrevB!=null?(acc>wqPrevB?'📈 Geçen haftadan iyi':acc<wqPrevB?'📉 Geçen haftadan düşük':'➡️ Geçen haftayla aynı')+' (geçen hafta %'+wqPrevB+')':'İlk haftalık sınavın'}</b>${Object.keys(L.wc||{}).length?`<div class="mu" style="margin:6px 0">Bu sınavda zorlandığın konular:</div>${Object.entries(L.wc).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([c,n])=>`<button class="drow" data-a="catgo" data-c="${esc(c)}"><span><b>${esc(catName(c))}</b><span class="mu">${n} hata · 12 soruluk özel ders</span></span><span class="mu">▶</span></button>`).join('')}`:'<p class="mu" style="margin:6px 0 0">Hiç hata yok, harika!</p>'}</div>`:'';
   const seen=new Set(),ms=L.miss.filter(m=>!seen.has(m.p)&&seen.add(m.p)).slice(0,8);
-  const n=nextLesson(),title={lesson:'Ders tamamlandı!',review:'Tekrar bitti!',read:'Okuma tamamlandı!',num:'Alıştırma bitti!',prac:'Alıştırma bitti!'}[L.mode]||'Bitti!';
-  $('lesson').innerHTML=`<div class="lbody"><div class="hero"><div class="t">${acc>=80?'🎉':'💪'}</div><h2>${title}</h2><div class="stat"><div><b class="cu" data-pre="+" data-to="${L.xp+bonus}">+${L.xp+bonus}</b><span class="mu">XP</span></div><div><b class="cu" data-pre="%" data-to="${acc}">%${acc}</b><span class="mu">doğru</span></div><div><b>🔥 ${streakNow()}</b><span class="mu">seri</span></div></div>${before<goal()&&g>=goal()?'<p><b>🎯 Günlük hedefe ulaştın!</b></p>':''}</div>${ms.length?`<div class="card miss"><b>Gözden geçir</b>${ms.map(m=>`<div class="w"><span>${esc(m.p)}</span><b>${esc(m.a)}</b></div>`).join('')}</div>`:''}</div><div class="lfoot">${L.mode==='prac'?`<button class="btn alt" data-a="pragain" data-k="${esc(L.pm)}">↻ Bir tur daha</button>`:n?`<button class="btn alt nx" data-a="go">▶ Sıradaki ders<span class="mu">${esc(labOf(n.ui,n.li))}</span></button>`:''}<button class="btn" data-a="quit">Bitir</button></div>`;
+  const n=nextLesson(),title={lesson:'Ders tamamlandı!',review:'Tekrar bitti!',read:'Okuma tamamlandı!',num:'Alıştırma bitti!',prac:'Alıştırma bitti!',wq:'Haftalık sınav bitti!'}[L.mode]||'Bitti!';
+  $('lesson').innerHTML=`<div class="lbody"><div class="hero"><div class="t">${acc>=80?'🎉':'💪'}</div><h2>${title}</h2><div class="stat"><div><b class="cu" data-pre="+" data-to="${L.xp+bonus}">+${L.xp+bonus}</b><span class="mu">XP</span></div><div><b class="cu" data-pre="%" data-to="${acc}">%${acc}</b><span class="mu">doğru</span></div><div><b>🔥 ${streakNow()}</b><span class="mu">seri</span></div></div>${before<goal()&&g>=goal()?'<p><b>🎯 Günlük hedefe ulaştın!</b></p>':''}</div>${wqx}${ms.length?`<div class="card miss"><b>Gözden geçir</b>${ms.map(m=>`<div class="w"><span>${esc(m.p)}</span><b>${esc(m.a)}</b></div>`).join('')}</div>`:''}</div><div class="lfoot">${L.mode==='prac'?`<button class="btn alt" data-a="pragain" data-k="${esc(L.pm)}">↻ Bir tur daha</button>`:n?`<button class="btn alt nx" data-a="go">▶ Sıradaki ders<span class="mu">${esc(labOf(n.ui,n.li))}</span></button>`:''}<button class="btn" data-a="quit">Bitir</button></div>`;
   document.querySelectorAll('#lesson .cu').forEach(b=>countUp(b,+b.dataset.to,900));
   if(acc>=80){fx(true);setTimeout(()=>confetti(acc===100?64:44),150)}}
 function quit(){const mid=!!(L&&!L.fin);if(L&&L.fin)clearCur();try{speechSynthesis.cancel()}catch(e){}
@@ -2791,7 +2792,7 @@ function renderTop(){const g=S.day[today()]||0,G0=goal(),w=Math.min(100,g/G0*100
   $('top').innerHTML=`<div class="tr1"><span>🔥 ${streakNow()}</span><span class="${up?'bump':''}">⭐ ${S.xp}</span><span class="tb"><span id="syn" class="syn" title="${esc(syncText())}">${syncIcon()}</span><button class="topbtn" data-a="snd" aria-label="Ses aç/kapat">${sndIc()}</button></span></div><div class="goal${w>=100?' full':''}"><i style="width:${LASTG!=null&&ANIM()?LASTG:w}%"></i></div><div class="mu" style="text-align:center;margin-top:3px">Günlük hedef ${Math.min(g,G0)}/${G0} XP${g>=G0?' ✓':''}</div>`;
   if(LASTG!=null&&LASTG!==w&&ANIM())requestAnimationFrame(()=>requestAnimationFrame(()=>{const i=document.querySelector('#top .goal i');if(i)i.style.width=w+'%'}));
   if(reached&&!L&&!A){confetti(36);toast('🎯 Günlük hedef tamam!')}LASTG=w;LASTXP=S.xp}
-function render(){if(BZ&&BZ.end&&!(tab==='prac'&&PV.v==='blitz'))bzEnd();document.body.classList.toggle('bt',!!C.big);document.body.classList.toggle('noanim',!ANIM());renderTop();$('fab').hidden=!(tab==='path'||tab==='cards'&&(AV.v==='list'||AV.v==='deck'));document.body.classList.toggle('fabon',!$('fab').hidden);setTimeout(histSync,0);
+function render(){if(BZ&&BZ.end&&!(tab==='prac'&&PV.v==='blitz'))bzEnd();document.body.classList.toggle('bt',!!C.big);document.body.classList.toggle('noanim',!ANIM());renderTop();$('fab').hidden=!(tab==='cards'&&(AV.v==='list'||AV.v==='deck'));document.body.classList.toggle('fabon',!$('fab').hidden);setTimeout(histSync,0);
   document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
   $('main').innerHTML=({path:vPath,cards:vCards,prac:vPrac,set:vSet,stats:vStats})[tab]();
   {const vk=vkey();if(vk!==LASTV){LASTV=vk;animIn($('main'),'vin')}}
@@ -2804,7 +2805,7 @@ function render(){if(BZ&&BZ.end&&!(tab==='prac'&&PV.v==='blitz'))bzEnd();documen
   if(tab==='cards'&&AV.v==='imp'){$('iD').onchange=()=>{$('iN').hidden=$('iD').value!=='__new'};
     $('iF').onchange=e=>{const f=e.target.files[0];if(f)f.text().then(t=>{$('iT').value=t;$('iM').textContent=f.name+' okundu: '+t.split(/\r?\n/).filter(x=>x.trim()&&!x.startsWith('#')).length+' satır'})}}}
 function vHome(){const c=getCur(),n=nextLesson(),due=dueCount(),seen=ALL.some(i=>S.items[i.id]);let h='';
-  if(c){const lab=c.mode==='lesson'&&U.some(u=>u.id===c.uid)?labOf(U.findIndex(u=>u.id===c.uid),c.li):({read:'Okuma soruları',place:'Seviye testi',review:'Tekrar',num:'Sayılar ve saat',prac:'Pratik alıştırması'})[c.mode]||'Ders';
+  if(c){const lab=c.mode==='lesson'&&U.some(u=>u.id===c.uid)?labOf(U.findIndex(u=>u.id===c.uid),c.li):({read:'Okuma soruları',place:'Seviye testi',review:'Tekrar',num:'Sayılar ve saat',prac:'Pratik alıştırması',wq:'Haftalık sınav'})[c.mode]||'Ders';
     h=`<div class="card home"><span class="mu">Yarım kalan</span><b>${esc(lab)}</b><div class="goal"><i style="width:${Math.round(c.i/c.ex.length*100)}%"></i></div><button class="btn" data-a="resume">▶ Kaldığın yerden devam</button><button class="lnk" data-a="drop">Bu dersi bırak</button></div>`}
   else if(n)h=`<div class="card home"><span class="mu">Sıradaki ders</span><b>${esc(labOf(n.ui,n.li))}</b><button class="btn" data-a="go">▶ Başla</button></div>`;
   else h=`<div class="card home"><b>🏆 Tüm üniteler bitti!</b><span class="mu">Tekrar ve kartlarla sıcak tut.</span></div>`;
@@ -2815,7 +2816,7 @@ function vHome(){const c=getCur(),n=nextLesson(),due=dueCount(),seen=ALL.some(i=
     :`<button class="drow" data-a="lesson" data-u="${ui}" data-l="${L0}"><span><b>${u.ic} ${esc(u.t)}</b><span class="mu">${subOf(u)} · ${li===undefined?'bitti ✓ · tekrar et':li===2?'Tekrar & cümle':'Ders '+(li+1)}</span></span><span class="mu">▶</span></button>`}).join('')}<div class="mu" style="margin-top:6px">Ünite başlığındaki 📌 ile ekleyip çıkarabilirsin.</div></div>`;
   h=c?h+pc:pc+h;
   const ad=qTotal(queue('*'));
-  return h+`<div class="g2 quick"><button class="btn alt" data-a="review" ${due?'':'data-f="force"'} ${seen?'':'disabled'}>⚡ Hızlı tekrar${due?' · '+due:''}</button><button class="btn alt" data-a="astudy" data-id="*">🗂️ Kartlar${ad?' · '+ad:''}</button></div>`}
+  return h+`<div class="g3 quick"><button class="btn alt" data-a="review" ${due?'':'data-f="force"'} ${seen?'':'disabled'}>⚡ Tekrar${due?' · '+due:''}</button><button class="btn alt" data-a="astudy" data-id="*">🗂️ Kartlar${ad?' · '+ad:''}</button><button class="btn alt" data-a="qa">＋ Kelime</button></div>`+wqHome()}
 function secHead(sb){if(sb==='A1'&&lr(S.lvl)>1)return`<button class="sec" data-a="ux" data-id="A1"><span>A1 · geçildi ✓</span><span class="mu">${OPEN.has('A1')?'gizle ▴':'göster ▾'}</span></button>`;
   const sub={A1:'Temel seviye','A2.1':'A2 temel konuları · tekrar','A2.2':'A2 ikinci yarı · Konjunktiv II, indirekte Fragen…','B1':'Sıradaki hedef'}[sb]||'';
   return`<div class="sec"><span>${sb}</span><span class="mu">${sub}</span></div>`}
@@ -2851,7 +2852,7 @@ ${vSyncCard()}
 <input id="aW" placeholder="Wort (ör. Schlüssel)"><input id="aT" placeholder="Türkçesi"><input id="aE" placeholder="Sıfat için örnek cümle (ör. Der Tisch ist groß.)">
 <button class="btn" data-a="addw">Ekle</button><div class="mu" id="aM">${S.custom.length} kendi kelimen var. Tekrar ve kartlarda çıkar.</div></div>
 <div class="form" style="margin-top:14px"><b>Toplu ekle</b><div class="mu">Her satıra bir kelime. İsim: <code>der;Tisch;masa</code> · Sıfat: <code>adj;groß;büyük;Der Tisch ist groß.</code> (ayraç ; veya sekme)</div><textarea id="bulk" rows="4"></textarea><button class="btn alt" data-a="bulk">Listeyi ekle</button><div class="mu" id="bM"></div></div></details></div>
-<div class="card form"><b>Yedek</b><div class="mu">${SB?'Senkron açıkken yedeğe gerek yok; yine de alabilirsin.':PWA?'Claude içindeki sürümden ilerlemeni taşımak için orada Yedek al, burada Yükle. Yükleme mevcut ilerlemeyle birleştirir.':'İlerlemeni başka cihaza ya da offline sürüme taşımak için yedek al, öbür tarafta yükle.'}</div><textarea id="bk" rows="3"></textarea><div class="g3"><button class="btn alt" data-a="exp">Yedek al</button><button class="btn alt" data-a="copy">Kopyala</button><button class="btn alt" data-a="imp">Yükle</button></div></div>`}
+<div class="card form"><b>Yedek</b><div class="mu">${SB?'Senkron açıkken yedeğe gerek yok; yine de alabilirsin.':'İlerlemeni başka cihaza taşımak için yedek al, öbür tarafta yükle. Yükleme mevcut ilerlemeyle birleştirir.'}</div><div class="g2" style="margin:8px 0"><button class="btn" data-a="bkdl">📥 Dosyaya kaydet</button><label class="btn alt" style="text-align:center;cursor:pointer">📤 Dosyadan yükle<input type="file" id="bkf" accept=".json,application/json" hidden></label></div><details class="exd"><summary>Metin olarak (kopyala / yapıştır)</summary><textarea id="bk" rows="3"></textarea><div class="g3"><button class="btn alt" data-a="exp">Yedek al</button><button class="btn alt" data-a="copy">Kopyala</button><button class="btn alt" data-a="imp">Yükle</button></div></details></div>`}
 function vSyncCard(){
   if(!PWA)return`<div class="card"><b>📲 İnternetsiz kullanım</b><p class="mu">Offline sürüm: <a href="https://tiger1234562.github.io/almanca/">tiger1234562.github.io/almanca</a>. Telefonda aç ve ana ekrana ekle, sonra internetsiz açılır. İlerlemeni taşımak için burada Yedek al, orada Yükle.</p></div>`;
   const inst=STANDALONE?'':`<div class="card"><b>📲 Ana ekrana ekle</b><p class="mu">${INSTALL?'Uygulama olarak kur, internetsiz açılsın.':'iPhone: Safari\'de Paylaş → Ana Ekrana Ekle. Android: Chrome menüsü → Uygulamayı yükle. Kurulunca internetsiz açılır.'}</p>${INSTALL?'<button class="btn" data-a="install">Uygulamayı yükle</button>':''}</div>`;
@@ -2887,6 +2888,29 @@ ${s.n?`<div class="mu">Uygulamadaki isimlerde: ${s.k}/${s.n} uyuyor${ex.length?'
 <button class="btn" data-a="prgo" data-k="artr">▶ Kurala göre tahmin et (12 soru)</button></div>
 <div class="card">${ARR.map(card).join('')}</div>
 <div class="card"><b>Bileşik isimler</b><p class="mu" style="margin:4px 0 0">Artikeli her zaman <b>son kelime</b> belirler: das Haus + die Tür → <b>die</b> Haustür · die Hand + der Schuh → <b>der</b> Handschuh.</p></div>`}
+function bkLoad(txt){try{const o=JSON.parse(String(txt||'').trim());if(!o||typeof o!=='object'||typeof o.xp!=='number')throw 0;
+  if(!o.dv)o.dv={['imp'+(o.xp||0)]:Object.assign({},o.day||{})};if(!o.ac)o.ac={['imp'+(o.xp||0)]:Object.assign({c:0,t:0},o.acc||{})};
+  S=mergeS(S,o);recalc();rebuild();save();render();toast('Yedek yüklendi');return true}catch(e){return false}}
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='bkf'){const f=e.target.files&&e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{if(!bkLoad(r.result))toast('Bu dosya geçerli bir yedek değil')};r.readAsText(f);e.target.value=''}});
+/* ---------- Haftalık sınav ---------- */
+const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())),day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y=t.getUTCFullYear();return y+'-W'+String(Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7)).padStart(2,'0')};
+const WK=()=>isoWeek(new Date()),WKP=()=>isoWeek(new Date(Date.now()-7*DAY));
+function wqBuild(){const now=Date.now(),seenI=ALL.filter(i=>S.items[i.id]),rec=d=>seenI.filter(i=>(S.items[i.id].t||0)>=now-d*DAY);
+  let recent=rec(7);if(recent.length<9)recent=rec(14);if(recent.length<9)recent=rec(30);if(recent.length<9)recent=seenI;
+  const rs=new Set(recent.map(i=>i.id)),old=seenI.filter(i=>!rs.has(i.id)&&S.items[i.id].box>=2),ex=[],used=new Set();
+  const mk=it=>{if(!it||used.has(it.id)||ex.length>=15)return;const ks=kindsOf(it).filter(k=>k!=='listen');if(!ks.length)return;used.add(it.id);const e=G[pick(ks,1)[0]](it);if(e)ex.push(e)};
+  pickW(recent,9).forEach(mk);
+  const wc=weakCats().find(x=>x.p<85&&x.c!=='k2'&&x.c!=='k2p');
+  if(wc)(catDrill(wc.c)||[]).filter(Boolean).filter(e=>!e.item||!used.has(e.item)).slice(0,3).forEach(e=>{if(e.item)used.add(e.item);if(!e.cat&&CATN[wc.c])e.cat=wc.c;ex.push(e)});
+  pick(old.length?old:seenI,30).forEach(mk);
+  if(ex.length<15)pick(ALL.filter(i=>inLv(i)&&i.kind!=='gram'),40).forEach(mk);
+  return shuffle(ex.slice(0,15))}
+function wqGo(){if(tryResume(c=>c.mode==='wq'))return;const ex=wqBuild();if(ex.length<5){toast('Önce birkaç ders çalış');return}startLesson(ex,{mode:'wq'})}
+function wqSave(acc){const k=WK(),p=(S.wq||{})[k];(S.wq=S.wq||{})[k]={sc:acc,best:Math.max(acc,p&&p.best||0),n:((p&&p.n)||0)+1,t:Date.now()};save()}
+function wqHome(){if(!ALL.some(i=>S.items[i.id]))return'';const w=(S.wq||{})[WK()],pv=(S.wq||{})[WKP()];
+  return`<div class="card wqc"><div class="dh2"><b>📝 Haftalık sınav</b><span class="mu">${w?'✓ en iyi %'+w.best:'15 soru · ~5 dk'}</span></div><p class="mu" style="margin:4px 0 10px">${w?'Bu haftanın sınavını çözdün. Pazartesi yenisi açılır; istersen tekrar çöz.':'Bu hafta çalıştıklarından, zayıf konundan ve eski kelimelerden karışık 15 soru.'+(pv?' Geçen hafta: %'+pv.best:'')}</p><button class="btn ${w?'alt':''}" data-a="wqgo">${w?'↻ Tekrar çöz':'▶ Sınava başla'}</button></div>`}
+function wqStats(){const ks=Object.keys(S.wq||{}).sort().reverse().slice(0,8);if(!ks.length)return'';
+  return`<div class="card"><b>📝 Haftalık sınavlar</b>${ks.map(k=>{const w=S.wq[k];return`<div class="catr"><div class="catn"><span>${esc(k.replace(/^(\d+)-W/,'$1 · hafta '))}</span><span class="mu">%${w.best}${w.n>1?' · '+w.n+' kez':''}</span></div><div class="goal"><i style="width:${Math.max(3,w.best)}%;background:${w.best<60?'var(--bad)':w.best<80?'#ff9600':'var(--pri)'}"></i></div></div>`}).join('')}</div>`}
 /* ---------- Konu analizi: hangi kuralda zorlanıyorsun ---------- */
 const CATN={art:'Artikel (der/die/das)',plu:'Çoğul',conj:'Fiil çekimi (Präsens)',prat:'Präteritum',perf:'Perfekt',k2:'Konjunktiv II',k2p:'Konjunktiv II (geçmiş)',
   rekcase:'Edattan sonra Akk/Dat',rekprep:'Edatlı kalıplar',rekpron:'Akk/Dat zamirler',vocab:'Kelime anlamı',adjx:'Sıfatlar (zıt anlam, cümlede)',
@@ -2929,7 +2953,7 @@ function vStats(){const seen=ALL.filter(i=>S.items[i.id]),mastered=seen.filter(i
   return`<div class="card"><b>Son 14 gün (XP)</b><div class="bars">${days.map(d=>`<div style="height:${Math.max(3,(S.day[d.k]||0)/mx*100)}%" title="${S.day[d.k]||0} XP"></div>`).join('')}</div><div class="blab">${days.map(d=>`<span>${d.l}</span>`).join('')}</div></div>
 <div class="card"><div class="g2"><div class="stat2"><b>${S.xp}</b><span class="mu">toplam XP</span></div><div class="stat2"><b>🔥 ${streakNow()}</b><span class="mu">seri · ❄️ ${S.freeze} koruma</span></div><div class="stat2"><b>${seen.length}</b><span class="mu">çalışılan kelime</span></div><div class="stat2"><b>${mastered}</b><span class="mu">iyice oturan</span></div><div class="stat2"><b>${lessons}</b><span class="mu">biten ders</span></div><div class="stat2"><b>%${acc}</b><span class="mu">doğruluk</span></div></div>
 <div class="mu" style="margin-top:12px">Haftalık hedef: ${week}/${G0*5} XP</div><div class="goal"><i style="width:${Math.min(100,week/(G0*5)*100)}%"></i></div></div>
-${catCard()}${ankiStats()}<div class="card"><b>Rozetler</b><div class="chips" style="margin-top:10px">${B.map(b=>`<span class="chip ${b[1]?'':'off'}">${b[0]}</span>`).join('')}</div></div>`}
+${catCard()}${wqStats()}${ankiStats()}<div class="card"><b>Rozetler</b><div class="chips" style="margin-top:10px">${B.map(b=>`<span class="chip ${b[1]?'':'off'}">${b[0]}</span>`).join('')}</div></div>`}
 
 /* ---------- Anki kartları ---------- */
 function AK(){if(!S.ak)S.ak={};const a=S.ak;['c','my','dk','cfg','lg'].forEach(k=>{if(!a[k])a[k]={}});return a}
@@ -3133,23 +3157,22 @@ ${pg('satz','🧱','Cümle kur','Kelimeleri doğru sıraya diz')}
 <div class="card"><div class="pgrp">🗣️ Günlük Almanca</div>
 ${pv('phr','💬','Kalıplar',PD.PHR.length+' durum: doktor, Bürgeramt, ev, ulaşım, iş…')}
 ${pv('dlg','🎭','Diyaloglar','Karşındakine doğru cevabı seç · '+PD.DLG.length+' sahne')}
-${pv('speak','🎤','Konuşma','Cümleyi sesli söyle, kontrol edilsin')}
-${pv('chat','✨','Claude ile sohbet','Serbest konuşma, hataların Türkçe açıklanır')}</div>
+${pv('speak','🎤','Konuşma','Cümleyi sesli söyle, kontrol edilsin')}</div>
 <div class="card"><div class="pgrp">📝 Sınav ve okuma</div>
-${pv('exam','📝','B1 sınav hazırlığı','Lesen, Hören, Schreiben, Sprechen · Goethe/telc'+(nEx?' · '+nEx+' görev çözüldü':''))}
+${row('wqgo','📝','Haftalık sınav','Bu haftanın 15 sorusu'+(((S.wq||{})[WK()])?' · ✓ %'+S.wq[WK()].best:''),'▶','')}
+${pv('exam','📝','B1 sınav hazırlığı','Lesen, Schreiben, Sprechen · Goethe/telc'+(nEx?' · '+nEx+' görev çözüldü':''))}
 ${pv('read','📖','Okuma',`Kısa metinler, kelimeye dokun → anlamı · ${rd}/${tx.length} okundu`)}
 ${pv('num','🔢','Sayılar ve saat','Sayıyı yaz, saati Almanca söyle')}
-${pv('words','📚','Kelime listesi',ALL.filter(i=>i.kind!=='gram').length+' kelime · ara, zayıf kelimeler')}
-${pv('photo','✨','Fotoğraftan kart','Kurs kâğıdının fotoğrafından kelime kartları')}</div>`}
+${pv('words','📚','Kelime listesi',ALL.filter(i=>i.kind!=='gram').length+' kelime · ara, zayıf kelimeler')}</div>`}
 
 /* Okuma */
 const allTexts=()=>TEXTS.concat(Object.values(S.gen||{}).filter(t=>t&&!t.del).sort((a,b)=>(b.c||0)-(a.c||0)));
 const textById=id=>allTexts().find(t=>t.id===id);
 let RTR=false,RLIS=false;
-function vRead(){const tx=allTexts(),gen=!PWA&&SAMPLE;
+function vRead(){const tx=allTexts();
   const row=t=>{const r=S.rd&&S.rd[t.id];return`<button class="drow" data-a="pv" data-v="text" data-id="${esc(t.id)}"><span>${esc(t.ic||'📄')} ${esc(t.t)}</span><span class="mu">${r?'✓ %'+(r.sc|0):'›'}</span></button>`};
   return PBACK+`<div class="card"><b>📖 Okuma</b><p class="mu" style="margin:4px 0 0">Bir kelimeye dokun: anlamını gör, karta ekle. Sonunda anlama soruları var.</p>${['A1','A2','B1'].map(l=>{const ts=tx.filter(t=>t.lv===l),n=ts.filter(t=>S.rd&&S.rd[t.id]).length;return ts.length?`<details class="rlv" ${l==='A1'?'':'open'}><summary><b>${l}</b><span class="mu">${n}/${ts.length} okundu</span></summary>${ts.map(row).join('')}</details>`:''}).join('')}</div>
-${gen?`<div class="card form"><b>✨ Claude'la yeni metin</b><div class="mu">Seviyeni ve konunu seç, Claude sana özel bir metin yazsın.</div><div class="r"><select id="gL"><option>A1</option><option selected>A2</option><option>B1</option></select><input id="gT" placeholder="Konu (ör. doktorda, kafede, hafta sonu)" maxlength="80"></div><button class="btn" data-a="gtext" id="gB">Metin yaz</button><div class="mu" id="gS"></div></div>`:(PWA?`<p class="mu c">Claude'la yeni metin yazdırmak için <a href="${ART_URL}">Claude içindeki sürümü</a> aç.</p>`:'')}`}
+`}
 function tokHtml(sent,si){return sent.split(/(\s+)/).map(w=>{if(/^\s+$/.test(w))return w;const m=w.match(/^([^\p{L}\p{N}]*)([\p{L}\p{N}][\p{L}\p{N}\-']*)?([^\p{L}\p{N}]*)$/u);
   if(!m||!m[2])return esc(w);return esc(m[1])+`<span class="ww" data-a="rw" data-w="${esc(m[2])}" data-s="${si}">${esc(m[2])}</span>`+esc(m[3])}).join('')}
 function vText(id){const t=textById(id);if(!t){PV={v:'read',id:''};return vRead()}const r=S.rd&&S.rd[id];
@@ -3201,7 +3224,7 @@ function wscore(target,said){said=said.replace(/\b\d+\b/g,d=>NUM[d]||d);
 function spPool(){const units=U.filter((u,ui)=>doneN(u)>0||ui<4);let p=[];units.forEach(u=>u.sents.forEach(s=>{if(s.de&&s.tr&&s.de.split(' ').length<=9)p.push(s)}));
   return p.length?p:U[0].sents}
 function spNew(mode){SP={list:pick(spPool(),8),i:0,mode:mode||(SP&&SP.mode)||'read',res:null,ok:0,said:''}}
-function vSpeak(){if(!micOK())return PBACK+`<div class="card"><b>🎤 Konuşma</b><p class="mu">Bu cihaz ya da görünüm mikrofonla konuşma tanımayı desteklemiyor. ${PWA?'Android\'de Chrome, bilgisayarda Chrome ya da Edge kullan.':'Bilgisayarda Chrome ya da Claude masaüstü uygulamasında açmayı dene, ya da offline sürümde Chrome kullan.'}</p></div>`;
+function vSpeak(){if(!micOK())return PBACK+`<div class="card"><b>🎤 Konuşma</b><p class="mu">Bu cihaz ya da görünüm mikrofonla konuşma tanımayı desteklemiyor. ${PWA?'Android\'de Chrome, bilgisayarda Chrome ya da Edge kullan.':'Telefonda Chrome, bilgisayarda Chrome ya da Edge kullan.'}</p></div>`;
   if(!SP)spNew('read');if(SP.i>=SP.list.length)return PBACK+`<div class="card hero"><div class="t">🎤</div><h2>Bitti!</h2><p class="mu">${SP.ok}/${SP.list.length} cümleyi doğru söyledin.</p><button class="btn" data-a="spagain">Yeni cümleler</button></div>`;
   const s=SP.list[SP.i],res=SP.res,trm=SP.mode==='tr';
   return PBACK+`<div class="card"><div class="dh2"><b>🎤 Konuşma</b><span class="seg"><button class="${trm?'':'on'}" data-a="spmode" data-m="read">Sesli oku</button><button class="${trm?'on':''}" data-a="spmode" data-m="tr">Çevir</button></span></div>
@@ -3373,7 +3396,7 @@ const lvPool=f=>{let p=ALL.filter(i=>f(i)&&inLv(i));if(p.length<12)p=ALL.filter(
 function pickW(pool,n){const w=shuffle(pool.filter(i=>{const s=S.items[i.id];return s&&s.w&&s.box<=2})).slice(0,Math.ceil(n/3)),ids=new Set(w.map(i=>i.id));
   return shuffle(w.concat(pick(pool.filter(i=>!ids.has(i.id)),n-w.length)))}
 function prSave(k,sc,max){const p=S.pr&&S.pr[k];(S.pr=S.pr||{})[k]={best:Math.max(sc,p&&p.best||0),last:sc,max,n:((p&&p.n)||0)+1,t:Date.now()};save()}
-function pracGo(k){if(tryResume(c=>c.mode==='prac'&&c.pm===k))return;if(PB[k]){const ex=PB[k]();if(ex)pracStart(k,ex);return}
+function pracGo(k){if(tryResume(c=>c.mode==='prac'&&c.pm===k))return;if(/^cat_/.test(k))return catGo(k.slice(4));if(PB[k]){const ex=PB[k]();if(ex)pracStart(k,ex);return}
   const ph=PD.PHR.find(x=>'phr_'+x.id===k);if(ph)return pracStart(k,phrEx(ph));const dl=PD.DLG.find(x=>'dlg_'+x.id===k);if(dl)return pracStart(k,dlgEx(dl))}
 function pracStart(k,ex){const PC={plural:'plu',adj:'adjend',prep:'prepk',satz:'sent'};(ex||[]).forEach(e=>{if(e&&!e.cat&&PC[k])e.cat=PC[k]});if(!ex||!ex.length){toast('Bu seviyede yeterli içerik yok, seviyeyi "Tümü" yap');return}startLesson(ex,{mode:'prac',pm:k})}
 /* Sıfat ekleri */
@@ -3481,11 +3504,11 @@ const exHead=(t,lab)=>{const r=exRes(t.id);return`<div class="card"><div class="
 function exSave(id,sc,max){const p=S.ex&&S.ex[id];(S.ex=S.ex||{})[id]={sc,max,best:Math.max(sc,p&&p.best||0),n:((p&&p.n)||0)+1,t:Date.now()};save()}
 function vExam(){const t=PV.id&&exById(PV.id);
   if(t){if(!EXS||EXS.id!==t.id)EXS={id:t.id,ans:{},ck:0,pl:{},tx:{},mk:-1};EXS.busy=!!EXBUSY[t.id];return({lesen:vExQ,hoeren:vExQ,schreiben:vExW,sprechen:t.teil===1?vExP1:vExP2})[t.mod](t)}
-  EXS=null;const gen=SAMPLE&&!PWA;
+  EXS=null;
   return PBACK+`<div class="card"><b>📝 B1 sınav hazırlığı</b><p class="mu" style="margin:4px 0 0">Goethe-Zertifikat B1 ve telc B1 formatında görevler. Sınavda 4 bölüm var: Lesen 65 dk · Hören 40 dk · Schreiben 60 dk · Sprechen 15 dk. Her bölümden en az %60 alırsan geçersin.</p></div>`+
   EXMOD.map(([m,ic,de,tr])=>{const ts=exAll().filter(t=>t.mod===m),dn=ts.filter(t=>exRes(t.id)),avg=dn.length?Math.round(dn.reduce((s,t)=>s+exPct(exRes(t.id)),0)/dn.length):0;
-    return`<div class="card"><div class="dh2"><b>${ic} ${de} · ${tr}</b><span class="mu">${dn.length}/${ts.length}${dn.length?` · ort. <b style="color:var(${avg>=60?'--ok':'--bad'})">%${avg}</b>`:''}</span></div>${ts.map(exRow).join('')}${gen&&EXGV[m]?exGenForm(m):''}</div>`}).join('')+
-  (PWA?`<p class="mu c">Yazma ve konuşmayı puanlatmak ya da yeni görev ürettirmek için <a href="${ART_URL}">Claude içindeki sürümü</a> aç.</p>`:'')}
+    return`<div class="card"><div class="dh2"><b>${ic} ${de} · ${tr}</b><span class="mu">${dn.length}/${ts.length}${dn.length?` · ort. <b style="color:var(${avg>=60?'--ok':'--bad'})">%${avg}</b>`:''}</span></div>${ts.map(exRow).join('')}</div>`}).join('')+
+  ''}
 function exRow(t){const r=exRes(t.id),p=exPct(r);return`<button class="drow" data-a="pv" data-v="exam" data-id="${esc(t.id)}"><span><b>${esc(t.ic||'')} Teil ${t.teil} · ${esc(t.t)}</b><span class="mu">${esc(t.sub||'')}</span></span><span class="mu">${r?`<b style="color:var(${p>=60?'--ok':'--bad'})">%${p}</b>`:'›'}</span></button>`}
 function exGenForm(m){return`<div class="form exgen"><div class="mu" style="margin-top:10px">✨ Claude'la yeni görev</div><div class="r"><select id="exG_${m}">${EXGV[m].map(v=>`<option value="${v[0]}">${esc(v[1])}</option>`).join('')}</select><button class="btn alt" data-a="exgen" data-m="${m}" ${EXGEN?'disabled':''}>${EXGEN===m?'Yazıyor…':'Üret'}</button></div><input id="exGT_${m}" placeholder="Konu (isteğe bağlı: spor, iş, tatil…)" maxlength="60">${EXGERR&&EXGEN0===m?`<div class="mu" style="color:var(--bad)">${esc(EXGERR)}</div>`:''}</div>`}
 async function exGen(m){if(!SAMPLE||EXGEN)return;const v=($('exG_'+m)||{}).value||EXGV[m][0][0],tp=(($('exGT_'+m)||{}).value||'').trim();EXGEN=m;EXGEN0=m;EXGERR='';render();
@@ -3519,31 +3542,51 @@ function vExQ(t){const ck=EXS.ck,isH=t.mod==='hoeren';let n=0,tot=0,ok=0;
 function exCheck(){const t=exById(EXS&&EXS.id);if(!t)return;let ok=0,tot=0;t.blocks.forEach((b,bi)=>b.qs.forEach((q,k)=>{tot++;if(EXS.ans[bi+'.'+k]===q.a)ok++}));
   EXS.ck=1;exSave(t.id,ok,tot);addXp(ok);fx(ok/tot>=.6);render();{const c=document.querySelector('.exres .cu');if(c)countUp(c,ok,800)}if(ok===tot)setTimeout(()=>confetti(50),200);setTimeout(()=>{const e=document.querySelector('.exres');if(e)e.scrollIntoView({block:'center'})},50)}
 /* Schreiben */
-function vExW(t){const txt=EXDR[t.id]||'',wc=wcount(txt),wr=S.wr&&S.wr[t.id],gen=SAMPLE&&!PWA,run=EXTM&&EXTM.id===t.id;
+function vExW(t){const txt=EXDR[t.id]||'',wc=wcount(txt),wr=S.wr&&S.wr[t.id],run=EXTM&&EXTM.id===t.id;
   return EXBACK+exHead(t,'Schreiben')+`${t.quote?`<div class="exquote"><b>${esc(t.quote.who)}:</b> ${esc(t.quote.text)}</div>`:''}${t.lp.length?`<ul class="exlp">${t.lp.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}<p class="mu" style="margin:6px 0 0">💡 ${esc(t.tr)} · ${t.pts} puan</p>
 <details class="exd"><summary>🧰 Kalıplar (Redemittel)</summary>${exRM(EXRM[t.typ])}</details></div>
 <div class="card form"><div class="dh2"><b>Metnin <span class="mu" style="font-weight:400">· taslak otomatik kaydedilir</span></b><span class="mu"><span id="exWc" class="${exWcCls(wc,t.words)}">${wc}</span> / ~${t.words} kelime</span></div>
 <textarea id="exW" data-id="${esc(t.id)}" rows="10" placeholder="${t.typ==='form'?'Sehr geehrte …':t.typ==='inf'?'Liebe … / Lieber …':'Ich finde …'}" autocapitalize="sentences" spellcheck="false">${esc(txt)}</textarea>
 <div class="extimer"><button class="lnk" data-a="extimer" data-m="${t.min}">${run?'⏹ Süreyi durdur':'⏱ '+t.min+' dakikalık süreyi başlat'}</button><span id="exTm" class="mu">${run?exTmText():''}</span></div>
-${gen?`<button class="btn" data-a="exeval" ${EXS.busy?'disabled':''}>${EXS.busy?'Claude değerlendiriyor…':'✨ Claude puanlasın'}</button>${EXS.busy?'<button class="lnk" data-a="exabort">Durdur</button>':''}`:`<p class="mu" style="margin:0">${PWA?`Puanlama <a href="${ART_URL}">Claude içindeki sürümde</a>. Metnini kopyalayıp oradaki aynı göreve yapıştırabilirsin.`:'Puanlama için Claude bağlantısı bekleniyor.'}</p>`}
-${EXS.err?`<div class="mu" style="color:var(--bad)">${esc(EXS.err)}</div>`:''}
 <div class="g2"><button class="btn alt" data-a="excopy">Kopyala</button><button class="btn alt" data-a="exmuster">${EXS.mu?'Örneği gizle':'Örnek cevap'}</button></div>
-${EXS.mu?`<div class="exmu">${exLines(t.muster)}<div class="c">${spkB(t.muster)}</div></div>`:''}</div>
+${EXS.mu?`<div class="exmu">${exLines(t.muster)}</div>`:''}</div>
+${exSelfCard(t,txt)}
 ${wr&&wr.res?exResHtml(t,wr):''}`}
+/* Yazma ve konuşma: offline kontrol listesi */
+const EXCON=['weil','dass','denn','deshalb','trotzdem','obwohl','wenn','als','aber','außerdem','damit','sondern','danach','zuerst','dann','zum Beispiel'];
+const rmUsed=(rm,txt)=>{const low=' '+txt.toLowerCase().replace(/\s+/g,' ')+' ';let n=0;(rm||[]).forEach(([h,l])=>l.forEach(x=>{const k=x.replace(/[….!?,]+/g,' ').replace(/\s+/g,' ').trim().toLowerCase().split(' ').slice(0,3).join(' ');if(k.length>4&&low.includes(k))n++}));return n};
+function exChecks(t,txt){const wc=wcount(txt),A=[],M=[];
+  if(t.mod==='schreiben'){
+    A.push([wc>=Math.round(t.words*.8)&&wc<=Math.round(t.words*1.6),`Kelime sayısı uygun (yaklaşık ${t.words}; şu an ${wc})`]);
+    if(t.typ==='inf'){A.push([/^\s*(Liebe|Lieber|Hallo|Hi)\b/.test(txt),'Samimi hitapla başladın (Liebe … / Lieber …)']);A.push([/(Grüße|Gruß|Bis bald|Bis dann|Dein|Deine)\s*[,!.]?\s*\S*\s*$/m.test(txt.trim()),'Selamla bitirdin (Viele Grüße …)'])}
+    if(t.typ==='form'){A.push([/Sehr geehrte/.test(txt),'Resmî hitap (Sehr geehrte …)']);A.push([/Mit freundlichen Grüßen/.test(txt),'Resmî kapanış (Mit freundlichen Grüßen)'])}
+    if(t.typ==='mein')A.push([/(Ich finde|Meiner Meinung nach|Ich bin der Meinung|Ich denke|Ich glaube)/.test(txt),'Görüşünü açıkça söyledin (Meiner Meinung nach …)']);
+    const cn=EXCON.filter(c=>new RegExp('(^|[^\\p{L}])'+c+'([^\\p{L}]|$)','iu').test(txt));A.push([cn.length>=3,`En az 3 farklı bağlaç (${cn.length?cn.join(', '):'yok'})`]);
+    A.push([rmUsed(EXRM[t.typ],txt)>=2,'Kalıplardan en az 2 tanesini kullandın']);
+    (t.lp.length?t.lp.map(p=>'İçerik: '+p):['Diğer görüşe tepki verdin','Kendi görüşünü gerekçelendirdin','Bir örnek verdin']).forEach(x=>M.push(x));
+    M.push('Fiiller yan cümlede sonda (… weil ich keine Zeit habe)');
+  }else if(t.teil===1){t.lp.forEach(p=>M.push('Konuştun: '+p));M.push('Öneri yaptın (Wollen wir … ? / Wie wäre es mit …?)');M.push('Bir öneriye karşı çıkıp alternatif sundun');M.push('Sonunda birlikte karar verdiniz')}
+  else{const fs=exFol(t);A.push([fs.every(f=>wcount(f)>=8),'Her slayt için en az birkaç cümle yazdın']);A.push([wc>=150,`Sunum yeterince uzun (en az ~150 kelime; şu an ${wc})`]);
+    A.push([rmUsed(EXRM.praes,txt)>=3,'Sunum kalıplarından en az 3 tanesini kullandın']);M.push('Süre tutarak (3 dk) sesli prova ettin');M.push('Teil 3 için bir soru hazırladın')}
+  return{A,M}}
+function exSelfCard(t,txt){const{A,M}=exChecks(t,txt),ck=EXS.self||(EXS.self={}),ok=A.filter(x=>x[0]).length+M.filter((x,k)=>ck[k]).length,tot=A.length+M.length,r=exRes(t.id);
+  return`<div class="card"><b>✅ Kendini kontrol et</b><p class="mu" style="margin:4px 0 6px">Otomatik kontroller metninden hesaplanır, diğerlerini kendin işaretle.</p>
+${A.map(([o,l])=>`<div class="exck ${o?'on':''}"><span>${o?'✓':'✗'}</span><span>${esc(l)}</span></div>`).join('')}
+${M.map((l,k)=>`<label class="exck m ${ck[k]?'on':''}"><input type="checkbox" data-a="exself" data-k="${k}" ${ck[k]?'checked':''}><span>${esc(l)}</span></label>`).join('')}
+<button class="btn" data-a="exselfsave" style="margin-top:10px">Kaydet · ${ok}/${tot} (%${Math.round(ok/tot*100)})</button>${r?`<p class="mu c" style="margin:6px 0 0">Son kayıt: %${exPct(r)}</p>`:''}</div>`}
 function exTmText(){if(!EXTM)return'';const s=Math.max(0,Math.round((EXTM.end-Date.now())/1000));return s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} kaldı`:'Süre doldu ⏰'}
 /* Sprechen */
-function vExP1(t){const gen=SAMPLE&&!PWA;
+function vExP1(t){
   return EXBACK+exHead(t,'Sprechen')+`<ul class="exlp">${t.lp.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p class="mu" style="margin:6px 0 0">💡 ${esc(t.tr)}</p><details class="exd"><summary>🧰 Kalıplar (Redemittel)</summary>${exRM(EXRM.plan)}</details></div>
-<div class="card">${gen?`<button class="btn" data-a="exchat">💬 Claude partnerinle prova et</button><p class="mu" style="margin:6px 0 0">Claude partnerin olur: öneri yapar, bazen karşı çıkar, her mesajını düzeltir. Mikrofonla da konuşabilirsin.</p>`:`<p class="mu" style="margin:0">${PWA?`Claude ile prova <a href="${ART_URL}">Claude içindeki sürümde</a>. Burada örnek diyaloğu dinleyip kendi cümlelerinle sesli tekrar et.`:'Prova için Claude bağlantısı bekleniyor.'}</p>`}</div>
-<div class="card"><div class="dh2"><b>Örnek diyalog</b></div><div class="extx">${exLines(t.muster)}</div></div>`}
+<div class="card"><div class="dh2"><b>Örnek diyalog</b></div><div class="extx">${exLines(t.muster)}</div><p class="mu" style="margin:8px 0 0">Önce örneği oku, sonra kendi cümlelerinle sesli prova et. Bir arkadaşla oynarsan daha iyi.</p></div>
+${exSelfCard(t,'')}`}
 const exFol=t=>{const a=Array.isArray(EXDR[t.id])?EXDR[t.id]:[];return t.folien.map((f,k)=>a[k]||'')};
-function vExP2(t){const fs=exFol(t),wr=S.wr&&S.wr[t.id],gen=SAMPLE&&!PWA,mic=micOK();
+function vExP2(t){const fs=exFol(t),wr=S.wr&&S.wr[t.id],mic=micOK();
   return EXBACK+exHead(t,'Sprechen')+`<p class="mu" style="margin:0">💡 ${esc(t.tr)}</p><details class="exd"><summary>🧰 Kalıplar (Redemittel)</summary>${exRM(EXRM.praes)}</details></div>
-${t.folien.map((f,k)=>`<div class="card form exfol"><div class="dh2"><b>Folie ${k+1} · ${esc(f[0])}</b>${mic?`<button class="micbtn sm${EXS.mk===k?' act':''}" data-a="exmic" data-k="${k}" aria-label="Konuş">${EXS.mk===k&&MIC.on?'⏹':'🎤'}</button>`:''}</div><div class="mu">${esc(f[1])}</div><textarea class="exF" data-k="${k}" rows="3" placeholder="${mic?'🎤 ile konuş ya da yaz…':'Söyleyeceklerini yaz…'}" spellcheck="false">${esc(fs[k])}</textarea>${EXS.mk===k?'<div class="mu" id="micout"></div>':''}<details class="exd"><summary>Örnek</summary><div class="exmu">${esc(t.muster[k])} ${spkB(t.muster[k])}</div></details></div>`).join('')}
+${t.folien.map((f,k)=>`<div class="card form exfol"><div class="dh2"><b>Folie ${k+1} · ${esc(f[0])}</b>${mic?`<button class="micbtn sm${EXS.mk===k?' act':''}" data-a="exmic" data-k="${k}" aria-label="Konuş">${EXS.mk===k&&MIC.on?'⏹':'🎤'}</button>`:''}</div><div class="mu">${esc(f[1])}</div><textarea class="exF" data-k="${k}" rows="3" placeholder="${mic?'🎤 ile konuş ya da yaz…':'Söyleyeceklerini yaz…'}" spellcheck="false">${esc(fs[k])}</textarea>${EXS.mk===k?'<div class="mu" id="micout"></div>':''}<details class="exd"><summary>Örnek</summary><div class="exmu">${esc(t.muster[k])}</div></details></div>`).join('')}
 <div class="card form"><div class="mu">Toplam <b id="exPc">${wcount(fs.join(' '))}</b> kelime · 3 dakikalık sunum yaklaşık 250-350 kelime.</div>
-${gen?`<button class="btn" data-a="exeval" ${EXS.busy?'disabled':''}>${EXS.busy?'Claude değerlendiriyor…':'✨ Claude puanlasın'}</button>${EXS.busy?'<button class="lnk" data-a="exabort">Durdur</button>':''}`:`<p class="mu" style="margin:0">${PWA?`Puanlama <a href="${ART_URL}">Claude içindeki sürümde</a>. Bu arada örnekleri okuyup sesli tekrar edebilirsin.`:'Puanlama için Claude bağlantısı bekleniyor.'}</p>`}
-${EXS.err?`<div class="mu" style="color:var(--bad)">${esc(EXS.err)}</div>`:''}
 <details class="exd"><summary>📄 Örnek sunum</summary><div class="extx">${t.muster.map(x=>`<p>${esc(x)}</p>`).join('')}</div></details><div class="g2"><button class="btn alt" data-a="exclear" style="grid-column:1/-1">${EXS.clr?'Emin misin? Dokun':'Temizle'}</button></div></div>
+${exSelfCard(t,fs.join('\n'))}
 ${wr&&wr.res?exResHtml(t,wr):''}`}
 /* Claude değerlendirmesi */
 function exPromptW(t,txt,wc){const typ={inf:'arkadaşa gayriresmî e-posta',mein:'bir foruma görüş yazısı',form:'kısa resmî e-posta'}[t.typ];
@@ -3661,8 +3704,9 @@ function qaUpd(){const b=$('qaAdd');if(b){const n=qaCount();b.disabled=!n||QA.bu
 function qaSaveOpts(){const d=$('qaD'),r=$('qaR');if(d)C.qdeck=d.value;if(r)C.qrev=r.checked;saveC()}
 async function qaFind(){if(!QA||QA.busy)return;const qa=QA;const raw=($('qaIn')?$('qaIn').value:'').trim();if(!raw)return;qaSaveOpts();QA.err='';
   const terms=[...new Set(raw.split(/[\n,;]+/).map(x=>x.trim()).filter(Boolean))].slice(0,30);
-  QA.items=terms.map(t=>{let inp=t,ub='';const m=t.match(/^(.+?)\s*(?:=|:|\t| - | – )\s*(.+)$/);if(m){inp=m[1].trim();ub=m[2].trim()}
+  const prevQ=QA.items||[];QA.items=terms.map(t=>{let inp=t,ub='';const m=t.match(/^(.+?)\s*(?:=|:|\t| - | – )\s*(.+)$/);if(m){inp=m[1].trim();ub=m[2].trim()}
     const r=qaLookup(inp);return r?{in:inp,f:r.f,b:ub||r.b,x:r.x,src:r.src,sel:true}:{in:inp,f:'',b:ub,x:'',src:'',sel:true}});
+  {const nw=new Set(QA.items.map(x=>x.in.toLowerCase()));QA.items=QA.items.concat(prevQ.filter(x=>!nw.has(String(x.in).toLowerCase())))}
   QA.draft='';const unk=QA.items.filter(x=>!x.src);
   if(unk.length&&SAMPLE){unk.forEach(x=>x.busy=1);QA.busy=1;qaRender();
     const prompt=`Almanca öğrenen Türk bir öğrenci (A2-B1) için kelime kartı bilgisi hazırla. Girdiler Almanca ya da Türkçe olabilir, yazım hatası içerebilir: ${JSON.stringify(unk.map(x=>x.in))}
@@ -3728,7 +3772,7 @@ ml:b=>{if(b.disabled)return;L.ml=+b.dataset.i;document.querySelectorAll('#cl .op
 mr:b=>{if(b.disabled)return;L.mr=+b.dataset.i;document.querySelectorAll('#cr .opt').forEach(x=>x.classList.toggle('sel',x===b));tryMatch()},
 astudy:b=>ankiStart(b.dataset.id||'*'),
 plv:b=>{C.plv=b.dataset.l;saveC();render()},prgo:b=>pracGo(b.dataset.k),pragain:b=>pracGo(b.dataset.k),
-bzgo:b=>bzStart(b.dataset.t),catgo:b=>catGo(b.dataset.c),catall:()=>{CATALL=!CATALL;render()},bza:b=>bzAns(+b.dataset.k),bzstop:()=>bzEnd(),
+bzgo:b=>bzStart(b.dataset.t),wqgo:()=>wqGo(),catgo:b=>catGo(b.dataset.c),catall:()=>{CATALL=!CATALL;render()},bza:b=>bzAns(+b.dataset.k),bzstop:()=>bzEnd(),
 phrgo:b=>pracGo('phr_'+b.dataset.id),dlggo:b=>pracGo('dlg_'+b.dataset.id),
 exgen:b=>exGen(b.dataset.m),exck:()=>exCheck(),exeval:()=>exEval(),excard:()=>exCards(),
 exans:b=>{if(!EXS||EXS.ck)return;EXS.ans[b.dataset.q]=+b.dataset.k;b.parentNode.querySelectorAll('.exopt').forEach(x=>x.classList.toggle('sel',x===b));
@@ -3748,6 +3792,8 @@ exabort:()=>{if(EXCTL)try{EXCTL.abort()}catch(e){}},
 excopy:()=>{const t=exById(EXS&&EXS.id),v=t?(EXDR[t.id]||''):'';if(!v.trim()){toast('Önce bir şey yaz');return}
   try{navigator.clipboard.writeText(v).then(()=>toast('Kopyalandı'),()=>toast('Kopyalanamadı, metni elle seç'))}catch(e){toast('Kopyalanamadı, metni elle seç')}},
 exmuster:()=>{if(EXS){EXS.mu=!EXS.mu;render()}},
+exself:b=>{if(!EXS)return;const s=EXS.self||(EXS.self={});s[+b.dataset.k]=b.checked;render()},
+exselfsave:()=>{const t=exById(EXS&&EXS.id);if(!t)return;const txt=t.mod==='schreiben'?(EXDR[t.id]||''):t.teil===1?'':exFol(t).join('\n'),{A,M}=exChecks(t,txt),ck=EXS.self||{},ok=A.filter(x=>x[0]).length+M.filter((x,k)=>ck[k]).length;exSave(t.id,ok,A.length+M.length);toast('Kaydedildi: %'+Math.round(ok/(A.length+M.length)*100));render()},
 exclear:()=>{if(!EXS)return;if(!EXS.clr){EXS.clr=1;render();return}EXS.clr=0;delete EXDR[EXS.id];saveEXDR();render()},
 exchat:()=>{const t=exById(EXS&&EXS.id);if(!t||!SAMPLE)return;
   CH={scn:'exam',role:`Du bist Gesprächspartner in der mündlichen Prüfung Goethe-Zertifikat B1, Teil 1 (Gemeinsam etwas planen). ${t.role} Mach eigene Vorschläge, reagiere auf die Vorschläge des Prüflings und widersprich manchmal höflich mit einer Begründung, damit er argumentieren muss. Sprich die Punkte nacheinander an. Wenn alle Punkte geplant sind, fasse den Plan in einem Satz zusammen. Ihr duzt euch.`,
@@ -3826,9 +3872,10 @@ addw:()=>{const kind=$('aK').value,de0=$('aW').value.trim(),tr=$('aT').value.tri
   S.custom.push({kind,art:$('aA').value,de,tr,ex:$('aE').value.trim()});S.items['c:'+de]={box:0,due:0,t:Date.now()};rebuild();save();
   $('aM').textContent=(kind==='noun'?$('aA').value+' ':'')+de+' eklendi.';$('aW').value=$('aT').value=$('aE').value=''},
 exp:()=>{$('bk').value=JSON.stringify(S)},
-imp:()=>{try{const o=JSON.parse($('bk').value.trim());if(!o||typeof o!=='object'||typeof o.xp!=='number')throw 0;
-  if(!o.dv)o.dv={['imp'+(o.xp||0)]:Object.assign({},o.day||{})};if(!o.ac)o.ac={['imp'+(o.xp||0)]:Object.assign({c:0,t:0},o.acc||{})};
-  S=mergeS(S,o);recalc();rebuild();save();render();toast('Yedek yüklendi')}catch(e){$('bk').value='';$('bk').placeholder='Geçersiz yedek.'}}
+bkdl:async()=>{const fn='almanca-yedek-'+ymd(new Date())+'.json',data=JSON.stringify(S);
+  if(!PWA&&window.claude){try{const d=await window.claude.use('downloads');if(d){await d.save({filename:fn,data});toast('Yedek dosyası kaydedildi');return}}catch(e){toast('Kaydedilmedi. Metin olarak yedek alabilirsin.');return}}
+  try{const b=new Blob([data],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast('Yedek dosyası indirildi')}catch(e){toast('İndirilemedi, metin olarak yedek al')}},
+imp:()=>{if(!bkLoad($('bk').value)){$('bk').value='';$('bk').placeholder='Geçersiz yedek.'}}
 };
 function tryMatch(){if(L.ml==null||L.mr==null)return;const e=cur(),a=L.ml,b=L.mr;
   const L1=document.querySelector(`#cl [data-i="${a}"]`),R1=document.querySelector(`#cr [data-i="${b}"]`);
