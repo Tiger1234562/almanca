@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<title>Deutsch – Almanca v2</title>
+<title>Deutsch – Almanca</title>
 <meta name="claude:search" content="Duolingo ve Busuu tarzı, telefona uygun Almanca öğrenme uygulaması. A1–B1 ünite yolu, isimler (der/die/das), sıfatlar, fiiller ve dilbilgisi; çoktan seçmeli, yazma, eşleştirme ve cümle kurma alıştırmaları. Anki gibi desteler ve Tekrar/Zor/İyi/Kolay aralıklı tekrar kartları, dokununca çeviren okuma metinleri, sesli konuşma alıştırması, Claude ile rol yapma sohbeti, fotoğraftan kart çıkarma, kendi kartlarını ekleme ve içe aktarma, yarım kalan dersi sürdürme, sessiz mod, XP ve seri içerir; internetsiz de çalışabilir. Koyu ve açık temalı.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
@@ -4704,6 +4704,9 @@ function sched(s0,g,now,td,nofz){const fresh=!s0||s0.s==='x',s=Object.assign({s:
 function ivlLab(s,now,td){if(s.s!=='r'){const m=Math.round((s.due-now)/60e3);return m<1?'<1dk':m<60?m+'dk':Math.round(m/60)+'sa'}
   const d=s.dd-td,f=x=>String(+x.toFixed(1)).replace('.',',');return d<30?d+'g':d<365?f(d/30)+'ay':f(d/365)+'y'}
 const nl2=t=>esc(t).replace(/\n/g,'<br>');
+/* Almanca metinde artikelleri renklendir: der/die/das (başta, satır başında, "/" ya da "·" sonrası), sich mor */
+const artHtml=t=>nl2(t).replace(/(^|<br>|\/\s*|·\s*)(der|die|das)(?= )/g,(m,p,a)=>p+`<span class="${a}">${a}</span>`).replace(/(^|<br>|\/\s*)sich(?= )/g,(m,p)=>p+'<b class="rf">sich</b>');
+const htmlF=c=>{if(c.it)return c.r?esc(c.it.tr):(c.it.kind==='gram'?esc(c.it.sent):dh(c.it));const t=c.r?c.m.b:c.m.f,de=(c.m.lang==='f')!==!!c.r;return de?artHtml(t):nl2(t)};
 const spkB=t=>'';
 function exampleFor(it){if(it.kind==='adj'&&it.ex)return{de:it.ex,tr:it.extr};const u=U.find(u=>u.id===it.unit);if(!u)return null;
   const ws=[it.de].concat(it.kind==='verb'?it.f.map(x=>x.split(' ')[0]):[]).map(w=>w.toLowerCase());
@@ -4720,9 +4723,9 @@ function side(c,back){
     const de=`<div class="big">${dh(it)}${spkB(dn(it))}</div>`,tr=`<div class="${c.r?'big':'fct'}">${esc(it.tr)}</div>`;
     return back?(c.r?de:tr)+extraHtml(it):(c.r?tr:de)}
   const m=c.m,f=c.r?m.b:m.f,b=c.r?m.f:m.b,fde=!c.r&&m.lang==='f',bde=c.r&&m.lang==='f';
-  if(!back)return`<div class="big sm">${nl2(f)}${fde?spkB(f):''}</div>`;
+  if(!back)return`<div class="big sm">${fde?artHtml(f):nl2(f)}${fde?spkB(f):''}</div>`;
   const rv=/\+ (Akk|Dat)/.test(m.x||'')?null:customVerb(m);
-  return`<div class="fct">${nl2(b)}${bde?spkB(b):''}</div>${m.x?`<div class="fex">${nl2(m.x)}</div>`:''}${rv?rekHtml(rv,1)+rekLeg([rv]):''}`}
+  return`<div class="fct">${bde?artHtml(b):nl2(b)}${bde?spkB(b):''}</div>${m.x?`<div class="fex">${nl2(m.x)}</div>`:''}${rv?rekHtml(rv,1)+rekLeg([rv]):''}`}
 function customVerb(m){for(const t of[m.f,m.b]){const k=String(t||'').trim().toLowerCase().replace(/^(sich|der|die|das)\s+/,'');const w=k.split(/\s+/)[0],key=VRL[k]||VRL[w];if(key)return{kind:VR[key].k,de:key}}return null}
 function sayOf(c,back){if(c.it){const it=c.it;if(it.kind==='gram')return back?it.de:'';return!!back===!!c.r?dn(it):''}
   const m=c.m;if(m.lang!=='f')return'';return!!back===!!c.r?m.f:''}
@@ -4796,7 +4799,7 @@ function vImp(){return BACK+`<div class="card form"><b>Kartları içe aktar</b><
 function browseRows(id){const k=nz(BQ),td=aday(),cards=deckCards(id).filter(c=>!k||nz(plainF(c)+' '+plainB(c)).includes(k));
   const rows=cards.slice(0,250).map(c=>{const raw=AK().c[c.id],s=gs(c.id),susp=raw&&raw.susp;
     const st=susp?'<i class="chip0">askıda</i>':!s?'<i class="chip0 cn">yeni</i>':s.s!=='r'?'<i class="chip0 cl">öğreniliyor</i>':`<i class="chip0 cr">${s.dd<=td?'bugün':(s.dd-td)+' gün sonra'}</i>`;
-    return`<div class="brow"><div><b>${esc(plainF(c))}${c.r?' <span class="mu" style="display:inline">(ters)</span>':''}</b><span class="mu">${esc(plainB(c))}</span>${st}</div><div class="bact"><button data-a="asusp" data-id="${esc(c.id)}" aria-label="${susp?'Devam ettir':'Askıya al'}">${susp?'▶':'⏸'}</button>${s?`<button data-a="areset" data-id="${esc(c.id)}" aria-label="Sıfırla">↺</button>`:''}${c.m?`<button data-a="av" data-v="edit" data-id="${esc(c.m.id)}" aria-label="Düzenle">✎</button>`:''}</div></div>`}).join('');
+    return`<div class="brow"><div><b>${htmlF(c)}${c.r?' <span class="mu" style="display:inline">(ters)</span>':''}</b><span class="mu">${esc(plainB(c))}</span>${st}</div><div class="bact"><button data-a="asusp" data-id="${esc(c.id)}" aria-label="${susp?'Devam ettir':'Askıya al'}">${susp?'▶':'⏸'}</button>${s?`<button data-a="areset" data-id="${esc(c.id)}" aria-label="Sıfırla">↺</button>`:''}${c.m?`<button data-a="av" data-v="edit" data-id="${esc(c.m.id)}" aria-label="Düzenle">✎</button>`:''}</div></div>`}).join('');
   return`<div class="mu" style="margin:8px 0">${cards.length} kart${cards.length>250?' (ilk 250 gösteriliyor)':''} · ⏸ askıya al · ↺ sıfırla</div>${rows||'<div class="mu">Kart yok.</div>'}`}
 function vBrowse(id){const d=deckById(id);if(!d){AV={v:'list',id:''};return vDecks()}
   return`<button class="lnk bk" data-a="av" data-v="deck" data-id="${esc(id)}">← ${esc(d.name)}</button><div class="card"><input id="bq" placeholder="Kartlarda ara…" value="${esc(BQ)}"><div id="bl">${browseRows(id)}</div></div>`}
