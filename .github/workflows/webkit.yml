@@ -13,5 +13,6 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: pip install playwright && playwright install --with-deps webkit
+      - run: pip install playwright fsrs && playwright install --with-deps webkit
       - run: python3 tests/webkit.py
+      - run: MOTOR=webkit python3 tests/zamanlayici.py
