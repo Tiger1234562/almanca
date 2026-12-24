@@ -281,7 +281,8 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const pick=(a,n)=>shuffle(a).slice(0,n);
-const nz=s=>String(s).toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[.,!?]/g,'').trim().replace(/\s+/g,' ');
+/* Türkçe klavyeden gelen İ ve ı da i sayılır */
+const nz=s=>String(s).normalize('NFC').replace(/[İı]/g,'i').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[.,!?]/g,'').trim().replace(/\s+/g,' ');
 const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const today=()=>ymd(new Date());
 const DAY=864e5,GAP=[0,1,2,4,8,16,32];
@@ -4047,15 +4048,20 @@ async function initCloud(){if(!(window.claude&&typeof window.claude.use==='funct
   catch(e){SB=null;setSync('none')}}
 /* Offline sürüm: GitHub Gist senkronu */
 const GH='https://api.github.com',GF='deutsch-progress.json',GD='Deutsch app ilerleme (otomatik senkron)';
-async function gh(path,opt){const r=await fetch(GH+path,Object.assign({cache:'no-store'},opt||{},{headers:{Authorization:'Bearer '+C.gtok,Accept:'application/vnd.github+json','Content-Type':'application/json'}}));
+async function ghRes(path,opt,hd){const r=await fetch(GH+path,Object.assign({cache:'no-store'},opt||{},{headers:Object.assign({Authorization:'Bearer '+C.gtok,Accept:'application/vnd.github+json'},opt&&opt.body?{'Content-Type':'application/json'}:{},hd||{})}));
+  if(r.status===304)return r;
   if(r.status===401){const e=new Error('auth');e.fatal=1;e.auth=1;throw e}
   if(r.status===404){const e=new Error('notfound');e.fatal=1;throw e}
-  if(!r.ok)throw new Error('http '+r.status);return r.json()}
+  if(!r.ok)throw new Error('http '+r.status);return r}
+const gh=async(path,opt)=>(await ghRes(path,opt)).json();
 async function gistFind(){for(let p=1;p<=5;p++){const l=await gh('/gists?per_page=100&page='+p);const g=l.find(x=>x.description===GD&&x.files&&x.files[GF]);if(g)return g.id;if(l.length<100)break}
   const g=await gh('/gists',{method:'POST',body:JSON.stringify({description:GD,public:false,files:{[GF]:{content:JSON.stringify(S)}}})});return g.id}
-async function gistRead(){const g=await gh('/gists/'+C.gid),f=g.files&&g.files[GF];if(!f)return null;
-  let c=f.content;if(f.truncated)c=await(await fetch(f.raw_url,{cache:'no-store'})).text();return c?JSON.parse(c):null}
-const GSB={write:json=>gh('/gists/'+C.gid,{method:'PATCH',body:JSON.stringify({files:{[GF]:{content:json}}})}),pull:async quiet=>applyRemote(await gistRead(),true,quiet)};
+/* Son bakıştan beri değişmediyse GitHub kısa bir "aynı" yanıtı verir: her dakika bütün ilerleme yeniden inmez */
+let GTAG='',GTID='',GTOFF=false;const GSAME={};
+async function gistRead(){const tag=!GTOFF&&GTID===C.gid?GTAG:'';let r;try{r=await ghRes('/gists/'+C.gid,null,tag?{'If-None-Match':tag}:null)}catch(e){if(tag&&e instanceof TypeError&&navigator.onLine!==false){GTAG='';GTOFF=true}throw e}
+  if(r.status===304)return GSAME;const et=r.headers.get('etag')||'',g=await r.json(),f=g.files&&g.files[GF];if(!f)return null;
+  let c=f.content;if(f.truncated)c=await(await fetch(f.raw_url,{cache:'no-store'})).text();const o=c?JSON.parse(c):null;GTAG=et;GTID=C.gid;return o}
+const GSB={write:json=>gh('/gists/'+C.gid,{method:'PATCH',body:JSON.stringify({files:{[GF]:{content:json}}})}),pull:async quiet=>{const r=await gistRead();if(r!==GSAME)return applyRemote(r,true,quiet);READY=true;setSync('ok');if(!quiet)schedulePush()}};
 function gistPull(){if(SB!==GSB||pushing)return;if(!READY)setSync('wait');
   GSB.pull(false).catch(e=>{if(e&&e.fatal){SB=null;setSync('none');if(e.auth)toast('Senkron token\'ı geçersiz. Ayarlar\'dan yeniden bağlan.')}else setSync('off')})}
 function gistInit(){if(!PWA||!C.gtok||!C.gid)return;SB=GSB;gistPull()}
@@ -5042,14 +5048,14 @@ function ankiRender(){const c=A.cur,q=A.q,s=gs(c.id),k=!s?'n':s.s==='r'?'r':'l',
 <div class="lfoot" id="lf">${A.shown?gradeBtns(c,s):'<button class="btn" data-a="areveal">Cevabı göster</button>'}</div>`;
   if(A.shown)bindSwipe(ok=>agrade(ok?3:1))}
 function agrade(g){if(!A||!A.cur||!A.shown)return;const c=A.cur,a=AK(),now=Date.now(),td=aday(),raw=a.c[c.id],cur0=gs(c.id);
-  A.undo.push({id:c.id,prev:raw?JSON.parse(JSON.stringify(raw)):null,c});if(A.undo.length>30)A.undo.shift();
+  A.undo.push({id:c.id,prev:raw?JSON.parse(JSON.stringify(raw)):null,c,g});if(A.undo.length>30)A.undo.shift();
   const ns=sched(cur0,g,now,td);ns.t=now;a.c[c.id]=ns;
   const lg=(a.lg[DEV]=a.lg[DEV]||{}),k=today(),e=lg[k]||(lg[k]=[0,0]);e[0]++;if(g>1)e[1]++;
   A.done++;buzz(g>1);
   if(!cur0||cur0.ld!==td)addXp(1);else save();ankiNext()}
 function aundo(){if(!A||!A.undo.length)return;const u=A.undo.pop(),a=AK(),now=Date.now();
   a.c[u.id]=u.prev?Object.assign({},u.prev,{t:now}):{s:'x',t:now};
-  const lg=(a.lg[DEV]||{})[today()];if(lg&&lg[0]>0)lg[0]--;save();A.cur=u.c;A.shown=false;A.q=queue(A.did);ankiRender()}
+  const lg=(a.lg[DEV]||{})[today()];if(lg&&lg[0]>0){lg[0]--;if(u.g>1&&lg[1]>0)lg[1]--}save();A.cur=u.c;A.shown=false;A.q=queue(A.did);ankiRender()}
 function ankiDone(q){const now=Date.now(),mins=q.later?Math.max(1,Math.ceil((q.later.due-now)/60e3)):0,did=A.did;
   const more=did!=='*'&&deckCards(did).some(c=>{const r=AK().c[c.id];return!gs(c.id)&&!(r&&r.susp)});
   $('lesson').innerHTML=`<div class="lbody"><div class="hero"><div class="t">${A.done?'🎉':'✅'}</div><h2>${A.done?'Bugünlük bitti!':'Şu an çalışılacak kart yok'}</h2><p class="mu">${A.done?A.done+' kart çalıştın. ':''}${q.later?'Bir öğrenme kartı '+mins+' dk sonra hazır olacak.':'Yeni tekrarlar yarın gelecek.'}</p>${more?'<button class="btn alt" data-a="amore" style="margin-top:8px">+10 yeni kart (sadece bugün)</button>':''}</div></div><div class="lfoot"><button class="btn" data-a="aquit">Desteler</button></div>`}
@@ -5866,7 +5872,7 @@ kimp:()=>{const a=AK();let did=$('iD').value;if(did==='__new'){const n=$('iN').v
   save();if(n){AV={v:'deck',id:did};render();toast(n+' kart eklendi')}else $('iM').textContent='Eklenecek kart bulunamadı. Her satır "ön;arka" biçiminde olmalı.'},
 install:async()=>{if(!INSTALL)return;INSTALL.prompt();try{await INSTALL.userChoice}catch(e){}INSTALL=null;render()},
 gcon:async()=>{const t=$('gt').value.trim();if(!t){$('gM').textContent='Token gerekli.';return}$('gM').textContent='Bağlanıyor…';C.gtok=t;
-  try{C.gid=await gistFind();saveC();SB=GSB;READY=false;await GSB.pull(false);toast('☁️ Senkron bağlandı');render()}
+  try{C.gid=await gistFind();saveC();SB=GSB;READY=false;GTAG='';await GSB.pull(false);toast('☁️ Senkron bağlandı');render()}
   catch(e){C.gtok='';C.gid='';saveC();SB=null;setSync('none');const m=$('gM');if(m)m.textContent=e&&e.auth?'Token geçersiz ya da gist izni yok.':'Bağlanamadı. İnternet bağlantını kontrol et.'}},
 gdis:()=>{C.gtok='';C.gid='';saveC();SB=null;READY=false;setSync('none');render()},
 gsync:async()=>{if(SB!==GSB)return;dirty=true;try{await GSB.pull(false);await push();toast(SYNC==='ok'?'Eşitlendi':'Eşitlenemedi');render()}catch(e){setSync('off');toast('Eşitlenemedi')}},
@@ -5919,7 +5925,7 @@ if(window.visualViewport){const v=visualViewport,fit=()=>{const l=$('lesson'),k=
 render();
 setTimeout(()=>known(''),1500); /* sözlük dizini boşta hazırlansın, ilk kontrol takılmasın */
 initCloud();
-if(PWA){if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').then(r=>{try{r.update()}catch(e){}}).catch(()=>{});
+if(PWA){if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});
     navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had){if(tab==='set'&&!typing())render();return}if($('upd'))return;const d=document.createElement('div');d.id='upd';d.innerHTML='<span>Yeni sürüm hazır</span><button class="btn" id="updb">Yenile</button><button class="x" id="updx" aria-label="Kapat">✕</button>';document.body.appendChild(d);
       $('updb').onclick=()=>{if(slT)saveLocalNow();location.reload()};$('updx').onclick=()=>d.remove()})}
   try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}

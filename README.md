@@ -7,3 +7,7 @@ Duolingo/Busuu tarzı dersler ve Anki tarzı kartlarla Almanca çalışma uygula
 - Cihazlar arası senkron: Ayarlar → GitHub Gist senkronu (sadece `gist` izinli token).
 
 Tek dosyalık uygulama: `index.html`. `sw.js` çevrimdışı önbellek, `manifest.webmanifest` kurulum bilgisi.
+
+## Test
+
+`python3 tests/kontrol.py` (Playwright ister): bütün kelimelerin soruları, Gist eşitlemesi, internetsiz açılış. `index.html` değişince `sw.js` içindeki `V`, dosyanın sha1 özetinin ilk 10 hanesi olmalı; test bunu da denetler.
