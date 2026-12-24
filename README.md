@@ -10,4 +10,6 @@ Tek dosyalık uygulama: `index.html`. `sw.js` çevrimdışı önbellek, `manifes
 
 ## Test
 
-`python3 tests/kontrol.py` (Playwright ister): bütün kelimelerin soruları, Gist eşitlemesi, internetsiz açılış. `index.html` değişince `sw.js` içindeki `V`, dosyanın sha1 özetinin ilk 10 hanesi olmalı; test bunu da denetler.
+`python3 tests/kontrol.py` (Playwright ister): bütün kelimelerin soruları, Gist eşitlemesi, internetsiz açılış, yanlış şıkların gerçekten yanlış olması. `index.html` değişince `sw.js` içindeki `V`, dosyanın sha1 özetinin ilk 10 hanesi olmalı; test bunu da denetler.
+
+`tests/webkit.py` uygulamayı iPhone’un motorunda (WebKit) dener; GitHub her yüklemede çalıştırır. Yerelde `MOTOR=chromium python3 tests/webkit.py`, daha uzun tarama için `TUR=12`.

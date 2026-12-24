@@ -39,6 +39,11 @@ with sync_playwright() as p:
       U.forEach(u=>S.done[u.id]=[true,true,true]);ALL.forEach(it=>kindsOf(it).forEach(k=>see(G[k](it),it,k)));U.forEach(u=>[0,1,2].forEach(l=>buildLesson(u,l).forEach(e=>{if(e.t==='order'&&!e.words.every(x=>e.bank.includes(x)))bad.push(['order',u.id,e.sa])})));
       const ids=new Set();ALL.forEach(i=>{if(ids.has(i.id))bad.push(['aynı kimlik',i.id]);ids.add(i.id)});return bad}""")
     ok('bütün kelimelerin soruları tutarlı', not kotu, [len(kotu), kotu[:8]])
+    cift = E("""()=>{const bad=new Set(),az=new Set(),A=ALL.filter(x=>x.kind==='adj');ALL.filter(i=>i.kind!=='gram').forEach(it=>{const ay=ALL.filter(x=>x.id!==it.id&&same(x.tr,it.tr)),tr=new Set(ay.map(x=>x.tr).concat(it.tr)),de=new Set(ay.map(dn));
+        for(let n=0;n<8;n++)for(const k of ['mcTr','mcDe',...(it.ex?['cloze']:[]),...(it.opp?['opp']:[])]){const e=G[k](it);if(e.opts.length!==4)az.add(it.id+' '+k);e.opts.filter(o=>o!==e.ans).forEach(o=>{if(k==='mcTr'?tr.has(o):k==='opp'?A.some(x=>x.de===o&&x.opp===it.de):k==='cloze'?ay.some(x=>x.de===o):de.has(o))bad.add(k+' '+it.id+' ~ '+o)})}});
+      return[[...bad],[...az]]}""")
+    ok('yanlış şıklardan hiçbiri de doğru değil', not cift[0], [len(cift[0]), cift[0][:8]]); ok('her soruda dört şık var', not cift[1], cift[1][:8])
+    ok('eş anlamlı yazılınca kabul, dar anlamlısı ret', E("()=>{const y=(v,id)=>{const it=BYID.get(id),e=G.type(it);return judge(v,e.ans[0],e.noun,e).ok},b=d=>ALL.find(i=>i.de===d).id;return[y('das Angebot',b('Rabatt')),y('der Rabatt',b('Angebot')),y('der Student',b('Studentin'))].map(Number)}") == [1, 0, 0])
     ok('Türkçe klavyenin ı ve İ harfi kabul ediliyor', E("['ıch gehe','İch gehe'].every(v=>judge(v,'ich gehe',0,{}).ok)")); ok('yanlış yine yanlış', not E("judge('der Tür','die Tür',1,{}).ok"))
     r = E("()=>{ankiStart('A2');H.areveal();agrade(3);const lg=()=>AK().lg[DEV][today()].slice(),a=lg();aundo();const b=lg();H.areveal();agrade(1);const c=lg();H.aquit();return[a,b,c]}"); ok('geri alınan kart hatırlama yüzdesini bozmuyor', r == [[1, 1], [0, 0], [1, 0]], r)
     # eşitleme: ikinci bakışta bütün ilerleme yeniden inmez, değişince iner
