@@ -4016,7 +4016,10 @@ function mergeS(a,b){const r=JSON.parse(JSON.stringify(a));b=b||{};
 const syncIcon=()=>({ok:'☁️',off:'📴',wait:'⏳'})[SYNC]||'';
 const syncText=()=>({ok:'☁️ Senkron açık'+(PWA?' (GitHub Gist)':'')+': telefonda ve bilgisayarda aynı ilerleme.',off:'📴 Şu an bağlantı yok. İlerleme bu cihazda kayıtlı, internet gelince eşitlenir.',wait:'⏳ Senkron bağlanıyor…'})[SYNC]||(PWA?'Senkron kapalı. Aşağıdan GitHub Gist ile açabilirsin.':'Senkron bu görünümde yok: ilerleme sadece bu cihazda. Aşağıdaki yedekle taşıyabilirsin.');
 function setSync(s){SYNC=s;const el=$('syn');if(el){el.textContent=syncIcon();el.title=syncText()}}
-function schedulePush(){if(!SB||!READY||!dirty)return;clearTimeout(pushT);const g=SB===GSB;pushT=setTimeout(push,Date.now()-lastPush>(g?30000:20000)?300:(g?8000:2500))}
+/* Gist'e her gönderişte bütün ilerleme gidip geliyor: çalışırken iki dakikada bir yeter. Ders bitince, uygulamadan çıkınca hemen gider */
+const busyNow=()=>!!(L||A||QA);let pushSlow=false;
+function schedulePush(){if(!SB||!READY||!dirty)return;clearTimeout(pushT);const g=SB===GSB,s=Date.now()-lastPush;pushSlow=g&&busyNow();pushT=setTimeout(push,pushSlow?Math.max(300,120000-s):s>(g?30000:20000)?300:(g?8000:2500))}
+function pushSoon(){if(pushSlow&&dirty&&!busyNow())schedulePush()}
 function applyRemote(r,definitive,quiet){
   if(r){const m=mergeS(S,r),cm=canon(core(m));
     if(cm!==canon(core(S))){S=m;recalc();saveLocal();rebuild();if(L||A||typing())renderTop();else render()}
@@ -4061,7 +4064,8 @@ let GTAG='',GTID='',GTOFF=false;const GSAME={};
 async function gistRead(){const tag=!GTOFF&&GTID===C.gid?GTAG:'';let r;try{r=await ghRes('/gists/'+C.gid,null,tag?{'If-None-Match':tag}:null)}catch(e){if(tag&&e instanceof TypeError&&navigator.onLine!==false){GTAG='';GTOFF=true}throw e}
   if(r.status===304)return GSAME;const et=r.headers.get('etag')||'',g=await r.json(),f=g.files&&g.files[GF];if(!f)return null;
   let c=f.content;if(f.truncated)c=await(await fetch(f.raw_url,{cache:'no-store'})).text();const o=c?JSON.parse(c):null;GTAG=et;GTID=C.gid;return o}
-const GSB={write:json=>gh('/gists/'+C.gid,{method:'PATCH',body:JSON.stringify({files:{[GF]:{content:json}}})}),pull:async quiet=>{const r=await gistRead();if(r!==GSAME)return applyRemote(r,true,quiet);READY=true;setSync('ok');if(!quiet)schedulePush()}};
+/* Kendi yazdığımızın etiketi saklanır, yoksa bir sonraki bakışta aynı ilerleme geri iner */
+const GSB={write:async json=>{const id=C.gid;GTAG='';const r=await ghRes('/gists/'+id,{method:'PATCH',body:JSON.stringify({files:{[GF]:{content:json}}})}),et=r.headers.get('etag')||'';await r.text();if(id===C.gid){GTAG=et;GTID=id}},pull:async quiet=>{const r=await gistRead();if(r!==GSAME)return applyRemote(r,true,quiet);READY=true;setSync('ok');if(!quiet)schedulePush()}};
 function gistPull(){if(SB!==GSB||pushing)return;if(!READY)setSync('wait');
   GSB.pull(false).catch(e=>{if(e&&e.fatal){SB=null;setSync('none');if(e.auth)toast('Senkron token\'ı geçersiz. Ayarlar\'dan yeniden bağlan.')}else setSync('off')})}
 function gistInit(){if(!PWA||!C.gtok||!C.gid)return;SB=GSB;gistPull()}
@@ -4077,7 +4081,7 @@ function say(t,slow){if(!t)return;const my=++sayTok;
     if(my===sayTok&&!['viewer_stopped','busy','rate_limited'].includes(c))deviceSay(t,slow)});return}
   deviceSay(t,slow)}
 function prime(){if(primed||!hasSS)return;primed=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}}
-function beep(ok){if(!C.sound)return;try{actx=actx||new(window.AudioContext||window.webkitAudioContext)();const o=actx.createOscillator(),g=actx.createGain(),t=actx.currentTime;
+function beep(ok){if(!C.sound)return;try{actx=actx||new(window.AudioContext||window.webkitAudioContext)();if(actx.state!=='running')actx.resume().catch(()=>{}); /* iPhone telefon gelince ya da arka plana geçince sesi durdurur */const o=actx.createOscillator(),g=actx.createGain(),t=actx.currentTime;
   o.connect(g);g.connect(actx.destination);if(ok){o.type='sine';o.frequency.setValueAtTime(660,t);o.frequency.setValueAtTime(990,t+.09)}else{o.type='triangle';o.frequency.setValueAtTime(240,t);o.frequency.setValueAtTime(180,t+.1)}
   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.12,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.28);o.start(t);o.stop(t+.3)}catch(e){}}
 const ANIM=()=>C.anim!==false&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -4574,7 +4578,7 @@ function renderTop(){const g=S.day[today()]||0,G0=goal(),w=Math.min(100,g/G0*100
   $('top').innerHTML=`<div class="tr1"><span>🔥 ${streakNow()}</span><span class="${up?'bump':''}">⭐ ${S.xp}</span><span class="tb"><span id="syn" class="syn" title="${esc(syncText())}">${syncIcon()}</span><button class="topbtn" data-a="snd" aria-label="Ses aç/kapat">${sndIc()}</button></span></div><div class="goal${w>=100?' full':''}"><i style="width:${LASTG!=null&&ANIM()?LASTG:w}%"></i></div><div class="mu" style="text-align:center;margin-top:3px">Günlük hedef ${Math.min(g,G0)}/${G0} XP${g>=G0?' ✓':''}</div>`;
   if(LASTG!=null&&LASTG!==w&&ANIM())requestAnimationFrame(()=>requestAnimationFrame(()=>{const i=document.querySelector('#top .goal i');if(i)i.style.width=w+'%'}));
   if(reached&&!L&&!A){confetti(36);toast('🎯 Günlük hedef tamam!')}LASTG=w;LASTXP=S.xp}
-function render(){if(BZ&&BZ.end&&!(tab==='prac'&&PV.v==='blitz'))bzEnd();document.body.classList.toggle('bt',!!C.big);document.body.classList.toggle('noanim',!ANIM());renderTop();$('fab').hidden=!(tab==='cards'&&(AV.v==='list'||AV.v==='deck'));document.body.classList.toggle('fabon',!$('fab').hidden);setTimeout(histSync,0);
+function render(){if(BZ&&BZ.end&&!(tab==='prac'&&PV.v==='blitz'))bzEnd();document.body.classList.toggle('bt',!!C.big);document.body.classList.toggle('noanim',!ANIM());renderTop();$('fab').hidden=!(tab==='cards'&&(AV.v==='list'||AV.v==='deck'));document.body.classList.toggle('fabon',!$('fab').hidden);setTimeout(histSync,0);pushSoon();
   document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
   document.querySelectorAll('.unit[data-uh]').forEach(x=>{const h=x.clientHeight;if(h)UH[x.dataset.uh]=h});
   $('main').innerHTML=({path:vPath,cards:vCards,prac:vPrac,set:vSet,stats:vStats})[tab]();
