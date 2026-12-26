@@ -1,0 +1,1341 @@
+Antenne|anten
+Arbeitstag|iş günü
+Besitzer|sahip
+Brett|tahta; (satranç) tahta
+Chefin|kadın patron, müdire
+Chef|patron, şef
+Dame|hanımefendi; vezir (satranç)
+Dank|teşekkür
+Eis|buz; dondurma
+Eismond|buz uydusu
+Mond|ay; uydu
+Fahrgast|yolcu
+Fahrzeug|araç, taşıt
+Feuer|ateş, yangın
+Flug|uçuş
+Foto|fotoğraf
+der Funk|telsiz
+Funkgerät|telsiz (cihazı)
+Fußballspiel|futbol maçı
+Gewürz|baharat
+Gott|Tanrı
+Großmutter|büyükanne
+Großvater|büyükbaba
+Oma|nine, büyükanne
+Opa|dede
+Gänsehaut|tüylerin diken diken olması
+Handgelenk|bilek
+Haustür|apartman/ev kapısı
+Herr|bey, bay
+Frau|kadın; hanım, bayan
+Ingenieurin|kadın mühendis
+Ingenieur|mühendis
+Klavierspielerin|kadın piyanist
+Kuchen|kek, pasta
+König|kral; şah (satranç)
+Königin|kraliçe
+Küchentisch|mutfak masası
+Leute|insanlar
+Licht|ışık
+Linse|mercimek; mercek
+Mal|kez, defa
+mal|bir, hele (cümleyi yumuşatır); kere
+Mitternacht|gece yarısı
+Monatskarte|aylık bilet
+Nachbarin|kadın komşu
+Nachmittag|öğleden sonra
+Name|isim, ad
+nein|hayır
+ja|evet
+Norden|kuzey
+Nord|kuzey
+Süd|güney
+Süden|güney
+Westen|batı
+Osten|doğu
+Nummer|numara
+Paar|çift
+paar|birkaç (ein paar)
+Papa|baba
+Mama|anne
+Quatsch|saçmalık
+Rauchmelder|duman dedektörü
+das Rauschen|hışırtı, cızırtı
+Regenschirm|şemsiye
+Schirm|şemsiye
+Reiseschach|seyahat satrancı
+Rollstuhl|tekerlekli sandalye
+Ruf|çağrı; ün, itibar
+Rückseite|arka taraf
+Schach|satranç
+Schachspiel|satranç takımı; satranç
+das Schild|tabela, levha
+Schluck|yudum
+Schutzanzug|koruyucu giysi
+Schürze|önlük
+Seitenstraße|ara sokak
+Station|istasyon; durak
+Steintisch|taş masa
+Stock|kat; sopa
+Telefonnummer|telefon numarası
+Thermoskanne|termos
+Treppenhaus|merdiven boşluğu
+Uhrmacher|saatçi
+Vase|vazo
+Wasserschaden|su hasarı, su baskını
+Schaden|hasar, zarar
+Flohmarkt|bit pazarı
+Zettel|not kâğıdı
+Aufzug|asansör
+Hof|avlu
+Geduld|sabır
+Prüfung|sınav
+Akku|pil, şarj
+Becher|bardak, kupa
+Dose|kutu, konserve
+Gewürzregal|baharatlık
+Heft|defter
+Seite|sayfa; taraf
+Paar Schuhe|çift ayakkabı
+Rezept|tarif; reçete
+Wand|duvar
+Haltestelle|durak
+Eingang|giriş
+Krankenhaus|hastane
+Sorge|endişe, kaygı
+Bein|bacak
+Versuch|deneme
+Löffel|kaşık
+Topf|tencere
+Kantine|yemekhane, kantin
+Karotte|havuç
+Salz|tuz
+Suppe|çorba
+Liebe|aşk, sevgi
+Stecker|fiş
+Brücke|köprü
+Nachricht|haber; mesaj
+Stimme|ses; oy
+Spaß|eğlence, keyif
+Gespräch|konuşma, görüşme
+Vorstellungsgespräch|iş görüşmesi
+Studium|üniversite öğrenimi
+Angst|korku
+Sturm|fırtına
+Schlüssel|anahtar
+Baby|bebek
+Arm|kol; kucak
+arm|fakir; zavallı
+Hut|şapka
+Mütze|bere, kep
+Fehler|hata
+Spieler|oyuncu
+Mädchen|kız çocuğu, kız
+Platz|yer; meydan
+Aufgabe|görev; ödev
+Regel|kural
+Notfall|acil durum
+Rad|tekerlek; bisiklet
+Hand|el
+Tasse|fincan
+Fahrt|yolculuk
+Geburtstag|doğum günü
+Mensch|insan
+Erde|dünya; toprak
+Laden|dükkân
+Brille|gözlük
+Ohr|kulak
+Auge|göz
+Papier|kâğıt
+Uhr|saat
+Zeit|zaman
+das Klingeln|zil sesi, çalış
+abschließen|kilitlemek; tamamlamak
+abgeschlossen|kilitli; tamamlanmış
+abfahren|hareket etmek, kalkmak
+angeln|balık tutmak
+ausgraben|kazıp çıkarmak
+backen|(fırında) pişirmek
+sich bedanken|teşekkür etmek
+bedanken|teşekkür etmek
+beschließen|karar vermek
+brennen|yanmak
+buchen|ayırtmak, rezervasyon yapmak
+dauern|sürmek
+drehen|çevirmek, döndürmek
+umdrehen|çevirmek, ters çevirmek
+einschalten|açmak (cihaz)
+ausschalten|kapatmak (cihaz)
+schalten|çalıştırmak, vites/devre değiştirmek
+anschalten|açmak (cihaz)
+erinnern|hatırlatmak; sich erinnern: hatırlamak
+feiern|kutlamak
+folgen|takip etmek, izlemek
+funktionieren|çalışmak, işlemek
+halten|tutmak; durmak
+herausfinden|öğrenmek, bulup ortaya çıkarmak
+herausziehen|çekip çıkarmak
+hinfahren|(oraya) gitmek
+hinlegen|koymak, yatırmak
+hinsehen|bakmak
+hinsetzen|oturtmak; sich hinsetzen: oturmak
+hängen|asılı olmak; asmak
+kaputtgehen|bozulmak
+klingeln|(zil) çalmak
+klingen|(kulağa) gelmek, tınlamak
+klopfen|(kapıyı) çalmak, vurmak
+lächeln|gülümsemek
+lachen|gülmek
+laufen|koşmak; yürümek; çalışmak (cihaz)
+weglaufen|kaçmak
+legen|koymak, yatırmak
+nennen|adlandırmak, demek
+probieren|denemek, tadına bakmak
+reden|konuşmak
+regnen|yağmur yağmak
+rennen|koşmak
+reparieren|tamir etmek
+reservieren|ayırtmak
+rufen|seslenmek, çağırmak
+schicken|göndermek
+schiefgehen|ters gitmek
+schließen|kapatmak
+schmecken|tadı … olmak, lezzetli olmak
+sperren|kapatmak, engellemek
+gesperrt|kapalı (yol)
+stecken|sokmak; saplı durmak
+stecken bleiben|saplanıp kalmak
+stehen bleiben|durmak, durup kalmak
+stehen|(ayakta) durmak; yazmak (yazılı olmak)
+steigen|çıkmak, binmek; artmak
+stellen|koymak (dik); sormak (Frage)
+streiten|kavga etmek, tartışmak
+ticken|tıklamak (saat)
+tragen|giymek, takmak; taşımak
+treffen|buluşmak; rastlamak
+verabschieden|uğurlamak; sich verabschieden: vedalaşmak
+verändern|değiştirmek
+verlassen|terk etmek, ayrılmak
+verlieren|kaybetmek
+vermissen|özlemek
+verpassen|kaçırmak (tren, fırsat)
+verstecken|saklamak, gizlemek
+versteckt|gizli, saklı
+wählen|seçmek; çevirmek (numara)
+weitergehen|yürümeye devam etmek
+zurückgeben|geri vermek
+zurückkommen|geri gelmek
+zuhören|dinlemek
+ziehen|çekmek; taşınmak
+anziehen|giymek
+ausziehen|soyunmak; (evden) çıkmak
+aussehen|görünmek
+aufstehen|kalkmak
+aufhören|bırakmak, sona ermek
+aufgehen|açılmak
+aufmachen|açmak
+zumachen|kapatmak
+anmachen|açmak (ışık, cihaz)
+ausmachen|kapatmak, söndürmek
+mitbringen|yanında getirmek
+mitnehmen|yanına almak, götürmek
+einladen|davet etmek
+einsteigen|binmek
+aussteigen|inmek
+umsteigen|aktarma yapmak
+dürfen|izinli olmak, -ebilmek
+also|yani; öyleyse, böylece
+beide|ikisi de
+besser|daha iyi
+bisschen|biraz (ein bisschen)
+dabei|yanında; bu sırada
+daneben|yanında
+daher|bu yüzden
+dahin|oraya
+dahinter|arkasında
+damit|onunla; -sın diye
+danach|ondan sonra
+daran|ona, onda
+darauf|üzerine, üzerinde; buna
+daraus|bundan, içinden
+darin|içinde
+darum|bu yüzden
+darunter|altında
+darüber|üzerinde; bunun hakkında
+davon|bundan, ondan
+davor|önünde; ondan önce
+dafür|bunun için; buna karşılık
+dagegen|buna karşı
+dadurch|böylece, bu sayede
+dazu|buna, ayrıca
+dazukommen|eklenmek, katılmak
+drin|içinde
+drinnen|içeride
+draußen|dışarıda
+dick|kalın; koyu; şişman
+eigen|kendi, kendine ait
+einzig|tek, yegâne
+endlich|sonunda, nihayet
+frisch|taze
+genau|tam, kesin; aynen
+genug|yeterince
+glauben|inanmak, sanmak
+halb|yarım; buçuktan yarım saat önce
+heiß|çok sıcak
+hinter|arkasında, arkasına
+komisch|tuhaf; komik
+langweilig|sıkıcı
+laut|gürültülü, yüksek sesle; -e göre|lauter,laute,lauten,lautes,lauteste,lautesten
+leer|boş
+leid|es tut mir leid: üzgünüm
+leise|sessiz, alçak sesle
+letzte|son; geçen|letzter,letzten,letztes,letztem
+meist|en çok; çoğunlukla
+meisten|en çok; çoğu|meiste
+meistens|çoğunlukla
+miteinander|birbirleriyle, birlikte
+möglich|mümkün
+nass|ıslak
+nah|yakın
+nächste|gelecek, bir sonraki|nächster,nächsten,nächstes,nächstem
+natürlich|elbette, tabii
+neugierig|meraklı
+offen|açık
+richtig|doğru
+schief|eğri, yamuk
+schrecklich|berbat, korkunç
+schließlich|sonunda; ne de olsa
+seitdem|o zamandan beri
+sofort|hemen
+sogar|bile, hatta
+still|sessiz, sakin
+stumm|sessiz, dilsiz
+trotzdem|yine de, buna rağmen
+unter|altında, altına; arasında
+wahrscheinlich|muhtemelen, galiba
+weiter|devam; daha ileri
+winzig|minicik
+wirklich|gerçek, gerçekten
+wunderbar|harika
+voll|dolu
+egal|fark etmez, önemsiz
+hin|oraya
+hoch|yüksek; yukarı
+worüber|ne hakkında
+woher|nereden
+wohin|nereye
+eines|bir
+erste|ilk, birinci|erster,ersten,erstes,erstem
+zweite|ikinci|zweiter,zweiten,zweites,zweitem
+dritte|üçüncü|dritter,dritten,drittes,drittem
+vierte|dördüncü|vierter,vierten,viertes,viertem
+siebte|yedinci
+achte|sekizinci
+dreihundertmal|üç yüz kez
+dreihundertvierzigste|üç yüz kırkıncı
+neunzehn|on dokuz
+vierzehn|on dört
+achtundsiebzig|yetmiş sekiz
+zweiundachtzig|seksen iki
+Januar|ocak
+Februar|şubat
+März|mart
+April|nisan
+Mai|mayıs
+Juni|haziran
+Juli|temmuz
+August|ağustos
+September|eylül
+Oktober|ekim
+November|kasım
+Dezember|aralık
+bereits|çoktan, zaten
+wegen|-den dolayı, yüzünden
+einige|bazı, birkaç
+einiges|bir şeyler, epey şey
+gar|hiç (gar nicht)
+solche|böyle, bu tür|solcher,solchen,solches,solchem
+sowie|ve ayrıca, hem de
+sowohl|sowohl … als auch: hem … hem de
+zwar|gerçi
+wohl|herhalde; iyi
+eben|az önce; işte
+gelten|geçerli olmak, sayılmak
+gerne|seve seve
+direkt|doğrudan
+kriegen|almak, elde etmek
+schauen|bakmak
+Ding|şey, nesne
+Punkt|nokta; puan
+daran denken|onu düşünmek
+halt|işte (vurgu); dur!
+der Halt|durak; destek
+überhaupt|hiç; genel olarak
+gemeinsam|birlikte, ortak
+Bereich|alan, bölge
+dank|sayesinde
+ebenfalls|aynı şekilde, de/da
+eher|daha çok, daha ziyade
+rein|saf, temiz; içeri
+falsch|yanlış
+Million|milyon
+Milliarde|milyar
+Mitglied|üye
+Form|biçim, şekil
+gegenüber|karşısında; -e karşı
+oben|yukarıda
+unten|aşağıda
+entstehen|oluşmak, ortaya çıkmak
+Tod|ölüm
+tot|ölü
+toll|harika
+los|haydi; başlamış
+her|buraya; beri
+folgend|aşağıdaki, sonraki
+Österreich|Avusturya
+Österreicher|Avusturyalı
+Bayern|Bavyera
+Blick|bakış; manzara
+persönlich|kişisel, şahsen
+allgemein|genel
+entsprechend|uygun, buna göre
+entsprechen|uygun olmak, karşılık gelmek
+ähnlich|benzer
+Prozent|yüzde
+selber|kendisi
+europäisch|Avrupai, Avrupa'ya ait
+Europa|Avrupa
+Moment|an
+raus|dışarı
+super|süper
+wert|değerinde, değer
+Wert|değer
+Werk|eser; fabrika
+dienen|hizmet etmek, yaramak
+Text|metin
+Lage|durum; konum
+wieso|neden
+Gemeinde|belediye, cemaat
+Weise|biçim, tarz
+aufgrund|nedeniyle
+insgesamt|toplamda
+völlig|tamamen
+zudem|ayrıca, üstelik
+bilden|oluşturmak
+Bildung|eğitim
+Meter|metre
+Typ|tip; adam
+gelingen|başarmak, başarılı olmak
+ach|ah, ya
+außer|-in dışında
+irgendwie|bir şekilde
+irgendwo|bir yerde
+irgendwann|bir gün, bir ara
+irgendwas|herhangi bir şey
+irgendein|herhangi bir
+irgendwelche|herhangi
+vorbei|geçmiş, bitmiş; önünden
+ebenso|aynı şekilde
+wobei|bu sırada; gerçi
+Einsatz|görev; kullanım; çaba
+wahr|gerçek, doğru
+Menge|miktar; kalabalık
+Präsident|başkan, cumhurbaşkanı
+Region|bölge
+aktiv|aktif
+positiv|olumlu
+negativ|olumsuz
+Höhe|yükseklik
+bezeichnen|adlandırmak, nitelemek
+komplett|tamamen, eksiksiz
+insbesondere|özellikle
+Raum|oda, mekân
+Kreis|daire, çember; ilçe
+Reihe|sıra, dizi
+Grund|sebep; zemin
+gründen|kurmak
+Bahn|tren, demiryolu
+veröffentlichen|yayımlamak
+absolut|kesinlikle, mutlak
+gleichzeitig|aynı anda
+Rahmen|çerçeve
+rechts|sağda
+links|solda
+Schweiz|İsviçre
+technisch|teknik
+Kultur|kültür
+beweisen|kanıtlamak
+Titel|başlık, unvan
+Zahl|sayı
+angeben|belirtmek; hava atmak
+Opfer|kurban
+verloren|kaybolmuş, kayıp
+zumindest|en azından
+mindestens|en az
+höchstens|en fazla
+zusätzlich|ek olarak
+begreifen|kavramak
+unterschiedlich|farklı
+Fall|durum, vaka; düşüş
+Gebiet|bölge, alan
+hinaus|dışarıya
+gewiss|kesin, belli
+besondere|özel
+besonder|özel
+drauf|üstünde
+Medium|medya, araç
+weiterhin|hâlâ, bundan sonra da
+überall|her yerde
+Linie|hat, çizgi
+melden|bildirmek; sich melden: haber vermek
+derselbe|aynı
+dieselbe|aynı
+dasselbe|aynısı
+dennoch|yine de
+somit|böylece
+ehemalig|eski, önceki
+erfolgen|gerçekleşmek
+Flüchtling|mülteci
+angreifen|saldırmak
+Angriff|saldırı
+Politiker|politikacı
+jeweils|her biri, her seferinde
+Nähe|yakınlık
+historisch|tarihî
+französisch|Fransızca, Fransız
+englisch|İngilizce, İngiliz
+russisch|Rusça, Rus
+türkisch|Türkçe, Türk
+italienisch|İtalyanca, İtalyan
+spanisch|İspanyolca, İspanyol
+erneut|yeniden
+geschehen|olmak, meydana gelmek
+Frankreich|Fransa
+Russland|Rusya
+Italien|İtalya
+Spanien|İspanya
+Griechenland|Yunanistan
+Polen|Polonya
+Schweden|İsveç
+England|İngiltere
+Amerika|Amerika
+Afrika|Afrika
+Fußball|futbol; futbol topu
+heraus|dışarı
+nochmal|bir daha
+erwähnen|bahsetmek, anmak
+erleben|yaşamak, başından geçmek
+Erlebnis|yaşantı, deneyim
+Volk|halk
+beispielsweise|örneğin
+mittlerweile|bu arada, artık
+teilweise|kısmen
+weder|weder … noch: ne … ne de
+wesentlich|önemli, esas; oldukça
+Hälfte|yarı
+unterwegs|yolda
+zuvor|daha önce
+testen|test etmek
+hassen|nefret etmek
+gering|az, düşük
+ansehen|bakmak, izlemek
+darstellen|göstermek, canlandırmak
+jener|şu, o
+Grad|derece
+Kampf|mücadele, kavga
+kämpfen|mücadele etmek
+Kraft|güç, kuvvet
+okay|tamam
+ergeben|sonucunu vermek
+erhöhen|artırmak, yükseltmek
+alleine|yalnız
+entfernt|uzakta
+entfernen|uzaklaştırmak, çıkarmak
+genauso|aynı şekilde
+lediglich|sadece
+soweit|-dığı kadarıyla; hazır
+einsetzen|kullanmak, yerleştirmek
+total|tamamen, aşırı
+sich verhalten|davranmak
+Verhalten|davranış
+Verhältnis|ilişki; oran
+Inhalt|içerik
+vorhanden|mevcut
+betragen|tutmak (miktar)
+greifen|tutmak, kavramak
+durchaus|kesinlikle, gayet
+niemals|asla
+Unterstützung|destek
+Verfügung|zur Verfügung: emrinde, hazır
+verfügen|sahip olmak
+Aussage|ifade
+Aktion|eylem, kampanya
+dumm|aptal
+Rest|geri kalan
+beziehen|taşınmak; sich beziehen: -e dayanmak
+Schuld|suç
+schuld|suçlu
+Schulden|borçlar
+Organisation|kuruluş, organizasyon
+gestalten|biçimlendirmek, tasarlamak
+knapp|kıt; ucu ucuna, neredeyse
+vermutlich|tahminen, galiba
+Kommentar|yorum
+entweder|entweder … oder: ya … ya da
+rund|yuvarlak; yaklaşık
+Schluss|son
+beteiligen|dâhil etmek; sich beteiligen: katılmak
+Hintergrund|arka plan
+behandeln|tedavi etmek; davranmak
+Behandlung|tedavi; muamele
+heißen|adı … olmak, demek olmak
+China|Çin
+Gewalt|şiddet
+Gold|altın
+Waffe|silah
+Jugendliche|genç
+jugendlich|genç, gençlere ait
+Jugend|gençlik
+betreffen|ilgilendirmek
+wissenschaftlich|bilimsel
+Wissenschaft|bilim
+Wissenschaftler|bilim insanı
+töten|öldürmek
+übrig|kalan, artan
+übrigens|bu arada, sahi
+stammen|kaynaklanmak, -den gelmek
+Szene|sahne
+läuten|(zil) çalmak
+offenbar|belli ki
+offensichtlich|açıkça, belli
+heilig|kutsal
+Teilnehmer|katılımcı
+ursprünglich|aslen, başlangıçta
+Verlauf|gidişat, seyir
+Prozess|süreç; dava
+Version|sürüm
+zwingen|zorlamak
+verfahren|hareket etmek; yolunu şaşırmak
+Zeichen|işaret
+zuletzt|son olarak
+extrem|aşırı
+Soldat|asker
+Stern|yıldız
+betrachten|incelemek, bakmak
+Stein|taş
+Modell|model
+Kilometer|kilometre
+Lied|şarkı
+derzeit|şu anda
+Zusammenhang|bağlantı, bağlam
+Grundlage|temel
+Anteil|pay
+auftreten|sahneye çıkmak; ortaya çıkmak
+Einrichtung|kurum; döşeme
+Anspruch|hak, talep
+richten|yöneltmek
+Richter|hâkim, yargıç
+Sicht|görüş
+speziell|özel
+vertreten|temsil etmek
+Vertreter|temsilci
+erfüllen|yerine getirmek
+zentral|merkezî
+Anzahl|sayı, adet
+baden|yıkanmak, yüzmek
+bloß|sadece; acaba
+immerhin|en azından, yine de
+Meister|usta; şampiyon
+eröffnen|açmak, açılış yapmak
+Strecke|güzergâh, mesafe
+unabhängig|bağımsız
+vollständig|eksiksiz
+Kontrolle|kontrol
+Schutz|koruma
+schützen|korumak
+wagen|cesaret etmek
+Wagen|araba; vagon
+fremd|yabancı
+weltweit|dünya çapında
+durchführen|uygulamak, yürütmek
+Quelle|kaynak
+Studie|araştırma, çalışma
+verfolgen|takip etmek, kovalamak
+Maßnahme|önlem
+möglichst|mümkün olduğunca
+willkommen|hoş geldin(iz)
+Bund|birlik; federal devlet
+fassen|tutmak, kavramak
+sichern|güvenceye almak
+Maschine|makine
+mancher|bazısı
+Spur|iz
+Reaktion|tepki
+gebären|doğurmak
+geboren|doğmuş
+relativ|nispeten
+stets|daima
+gucken|bakmak
+beobachten|gözlemlemek
+Ehre|onur
+Methode|yöntem
+Figur|figür, karakter
+Charakter|karakter
+wild|vahşi, yabani
+unglaublich|inanılmaz
+Religion|din
+ausschließlich|yalnızca
+hinten|arkada
+vorne|önde
+vorn|önde
+wenden|çevirmek; sich wenden an: başvurmak
+feststellen|saptamak, fark etmek
+real|gerçek
+innere|iç
+Kaiser|imparator
+treiben|sürmek, yapmak (Sport)
+leiten|yönetmek
+Leitung|yönetim; hat, boru
+bewusst|bilinçli
+entscheiden|karar vermek
+entschieden|kararlı
+fort|uzağa, gitmiş
+Literatur|edebiyat
+schade|yazık
+Zusammenarbeit|iş birliği
+Seele|ruh
+konkret|somut
+decken|örtmek
+erwachsen|yetişkin
+Erwachsene|yetişkin
+Forschung|araştırma
+ermöglichen|mümkün kılmak
+üblich|alışılmış
+Vorschlag|öneri
+vorschlagen|önermek
+verbreiten|yaymak
+aufbauen|kurmak, inşa etmek
+Art|tür, tarz
+Urteil|yargı, karar
+süß|tatlı, şirin
+schätzen|tahmin etmek; değer vermek
+präsentieren|sunmak
+fördern|desteklemek
+Gegensatz|karşıtlık
+grundsätzlich|ilke olarak
+Netz|ağ
+zuhause|evde
+das Zuhause|ev, yuva
+dicht|yoğun, sık
+Fläche|alan, yüzey
+Eindruck|izlenim
+hingegen|buna karşılık
+Telefon|telefon
+zugleich|aynı zamanda
+Ansicht|görüş
+bestehend|mevcut
+bestehen|var olmak; başarmak (sınav)
+Witz|fıkra, şaka
+witzig|komik
+Einheit|birim; birlik
+Experte|uzman
+finanziell|mali, maddi
+Demokratie|demokrasi
+längst|çoktan
+Umstand|koşul, durum
+Änderung|değişiklik
+ändern|değiştirmek
+herstellen|üretmek
+Tätigkeit|faaliyet, iş
+Zuschauer|seyirci
+diesmal|bu kez
+näher|daha yakın
+Spitze|uç, zirve
+Tour|tur
+verdammt|lanet olsun; çok
+Lager|depo; kamp
+Tatsache|gerçek, olgu
+tatsächlich|gerçekten
+menschlich|insani
+genießen|tadını çıkarmak
+Forderung|talep
+fordern|talep etmek
+außen|dışarıda
+innen|içeride
+Bürgermeister|belediye başkanı
+Bürger|vatandaş
+Gegner|rakip
+Heimat|memleket
+Industrie|sanayi
+Mehrheit|çoğunluk
+benötigen|ihtiyaç duymak
+kommend|gelecek
+Traum|rüya, hayal
+träumen|rüya görmek, hayal kurmak
+Verwendung|kullanım
+verwenden|kullanmak
+betonen|vurgulamak
+Besucher|ziyaretçi
+Besuch|ziyaret
+Eisen|demir
+Ereignis|olay
+Standort|konum
+Detail|ayrıntı
+Tradition|gelenek
+herum|etrafında
+um herum|etrafında
+Verwaltung|yönetim, idare
+existieren|var olmak
+stattfinden|gerçekleşmek, yapılmak
+ausgehen|dışarı çıkmak; sönmek
+stärken|güçlendirmek
+Stärke|güç
+freiwillig|gönüllü
+Journalist|gazeteci
+erstellen|hazırlamak, oluşturmak
+stoßen|itmek, çarpmak
+betroffen|etkilenmiş
+begleiten|eşlik etmek
+Marke|marka; pul
+riesig|devasa
+Riese|dev
+Rand|kenar
+angeblich|sözde
+scheitern|başarısız olmak
+ewig|sonsuz
+großartig|muhteşem
+rechtlich|hukuki
+ausschließen|dışlamak
+Frieden|barış
+Krieg|savaş
+Gelegenheit|fırsat
+Geschäft|dükkân; iş
+hauptsächlich|başlıca
+möglicherweise|belki
+Öffentlichkeit|kamuoyu
+öffentlich|kamuya açık
+Sammlung|koleksiyon
+sammeln|toplamak
+derjenige|o kişi ki
+Schrift|yazı
+genannt|adlı
+Not|sıkıntı, zor durum
+selbstverständlich|elbette, doğal
+Verlust|kayıp
+erheblich|önemli ölçüde
+fett|yağlı, kalın
+Fett|yağ
+Mitte|orta
+mitten|tam ortasında
+Einführung|giriş, tanıtım
+unmöglich|imkânsız
+vergangen|geçmiş
+Vergangenheit|geçmiş
+umsetzen|uygulamak
+unmittelbar|doğrudan, hemen
+Geist|ruh, zihin; hayalet
+Zweifel|şüphe
+fein|ince, zarif
+Nerv|sinir
+Bedenken|kaygı, çekince
+räumen|boşaltmak, kaldırmak
+aufräumen|toplamak, düzenlemek
+herzlich|içten, samimi
+Herz|kalp
+Alkohol|alkol
+Hinweis|ipucu, uyarı
+Fähigkeit|yetenek
+fähig|yetenekli
+vermeiden|kaçınmak
+Aufmerksamkeit|dikkat, ilgi
+aufmerksam|dikkatli
+entlang|boyunca
+Holz|odun, ahşap
+Länge|uzunluk
+runter|aşağı
+rauf|yukarı
+teils|kısmen
+Täter|fail
+erforderlich|gerekli
+Gewinn|kazanç
+Gewinner|kazanan
+Sieger|galip
+Sieg|zafer
+Weihnachten|Noel
+der Wille|irade
+Eigenschaft|özellik
+Einwohner|sakin, nüfus
+Bewohner|sakin
+Anwalt|avukat
+Held|kahraman
+ansonsten|bunun dışında
+bislang|şimdiye kadar
+bisher|şimdiye kadar
+kritisieren|eleştirmek
+Boot|tekne, bot
+Schiff|gemi
+blöd|aptalca
+künftig|gelecekteki
+Zukunft|gelecek
+heben|kaldırmak
+andererseits|diğer yandan
+einerseits|bir yandan
+Aufnahme|kayıt; kabul
+Publikum|seyirci, izleyici
+Umgang|muamele, ilişki
+Verkauf|satış
+Verständnis|anlayış
+weshalb|neden; bu yüzden
+Handlung|eylem; olay örgüsü
+handeln|davranmak; ticaret yapmak
+aufstellen|kurmak, dikmek
+akzeptieren|kabul etmek
+Lehre|öğreti; çıraklık
+lehren|öğretmek
+wunderschön|çok güzel, harika
+geraten|düşmek, girmek (bir duruma)
+Stufe|basamak; aşama
+Treppe|merdiven
+Beschreibung|tarif, betimleme
+beschreiben|tarif etmek
+desto|je … desto: ne kadar … o kadar
+Gang|koridor; vites
+Tipp|ipucu, tavsiye
+Zugang|erişim
+überprüfen|kontrol etmek
+prüfen|kontrol etmek, sınamak
+verursachen|sebep olmak
+Mauer|duvar, sur
+eindeutig|açık, net
+Gegenteil|zıt, karşıt
+Ton|ses, ton
+verpflichten|yükümlü kılmak
+heftig|şiddetli
+beeinflussen|etkilemek
+schießen|ateş etmek
+lohnen|sich lohnen: değmek
+nahezu|neredeyse
+beinahe|neredeyse
+vereinen|birleştirmek
+jemals|hiç, herhangi bir zaman
+Minister|bakan
+Niveau|seviye
+Widerstand|direniş
+Wolf|kurt
+klären|açıklığa kavuşturmak
+verteidigen|savunmak
+Prinz|prens
+Prinzessin|prenses
+binden|bağlamak
+Verbindung|bağlantı
+verbinden|bağlamak
+drohen|tehdit etmek
+bedienen|hizmet etmek; kullanmak
+anscheinend|görünüşe göre
+Droge|uyuşturucu
+Leser|okur
+Mühe|zahmet, çaba
+ohnehin|zaten
+spätestens|en geç
+Wettbewerb|yarışma, rekabet
+kehren|süpürmek; dönmek
+Dienst|hizmet, görev
+bereiten|hazırlamak
+unbekannt|bilinmeyen
+bekannt|tanınmış, bilinen
+berühmt|ünlü
+befreien|kurtarmak
+wetten|bahse girmek
+Wette|bahis
+einst|bir zamanlar
+Fluch|lanet
+fluchen|küfretmek
+aussprechen|telaffuz etmek; dile getirmek
+Herausforderung|zorluk, meydan okuma
+Mord|cinayet
+Mörder|katil
+Schwanz|kuyruk
+Schwierigkeit|zorluk
+weh|weh tun: acımak
+Verbesserung|iyileştirme
+verbessern|iyileştirmek
+beruflich|mesleki
+erfassen|kaydetmek, kavramak
+herrschen|hüküm sürmek
+Kohle|kömür
+anstatt|yerine
+Silber|gümüş
+vorkommen|olmak, rastlanmak
+Grab|mezar
+graben|kazmak
+körperlich|bedensel
+Körper|vücut, beden
+gefangen|tutsak
+fangen|yakalamak
+Engel|melek
+Krise|kriz
+Mist|kahretsin; gübre
+grüßen|selam vermek
+Gruß|selam
+ergänzen|tamamlamak
+nackt|çıplak
+Alltag|günlük hayat
+ernsthaft|ciddi
+ernst|ciddi
+Geburt|doğum
+Kern|çekirdek
+Kreuz|haç; çapraz
+Schatten|gölge
+Schicksal|kader
+Unternehmen|şirket
+Verbrechen|suç
+Übersicht|genel bakış
+ansprechen|hitap etmek
+spüren|hissetmek
+fühlen|hissetmek
+Gefühl|duygu
+geheim|gizli
+Geheimnis|sır
+Spannung|gerilim
+spannend|heyecanlı, sürükleyici
+hübsch|güzel, hoş
+Erkrankung|hastalık
+Krankheit|hastalık
+Rückkehr|dönüş
+Gegenstand|nesne, eşya
+Botschaft|mesaj; büyükelçilik
+Geschwindigkeit|hız
+Herkunft|köken
+Lebensmittel|gıda maddesi
+hinein|içeri
+Gefängnis|hapishane
+Zufall|tesadüf
+zufällig|tesadüfen
+berühren|dokunmak
+Übung|alıştırma
+Löwe|aslan
+fressen|(hayvan) yemek
+beachten|dikkate almak
+stürzen|düşmek, devrilmek
+trainieren|antrenman yapmak
+sichtbar|görünür
+ignorieren|görmezden gelmek
+versorgen|bakmak, sağlamak
+Kapitel|bölüm (kitap)
+wozu|ne için
+gefährlich|tehlikeli
+Gefahr|tehlike
+fehlen|eksik olmak
+Abenteuer|macera
+gegenseitig|karşılıklı
+jederzeit|her zaman
+Kerl|herif, adam
+Schuss|atış, kurşun sesi
+Schönheit|güzellik
+Wesen|varlık, yaratık
+überwiegend|çoğunlukla
+hinterher|sonradan; peşinden
+Mischung|karışım
+übel|kötü, fena
+nachher|sonra
+Wirklichkeit|gerçeklik
+mächtig|güçlü, kudretli
+Macht|güç, iktidar
+fließen|akmak
+Leiche|ceset
+endgültig|kesin, nihai
+Gerechtigkeit|adalet
+gerecht|adil
+Teufel|şeytan
+Vorsicht|dikkat
+vorsichtig|dikkatli
+verwandeln|dönüştürmek
+wahrnehmen|algılamak, fark etmek
+auseinander|ayrı, birbirinden
+Burg|kale
+Schloss|şato; kilit
+Jäger|avcı
+mehrmals|birkaç kez
+Ritter|şövalye
+Schwert|kılıç
+Innenstadt|şehir merkezi
+übergeben|teslim etmek
+auswählen|seçmek
+enorm|muazzam
+Bedürfnis|ihtiyaç
+blasen|üflemek
+Entfernung|mesafe
+Hafen|liman
+Sand|kum
+verrückt|deli, çılgın
+zugeben|itiraf etmek
+klauen|çalmak, aşırmak
+stehlen|çalmak
+Trennung|ayrılık
+Wahnsinn|delilik
+Feind|düşman
+Flügel|kanat
+Haufen|yığın
+Leidenschaft|tutku
+Schriftsteller|yazar
+überleben|hayatta kalmak
+träge|tembel, ağır
+Träne|gözyaşı
+weinen|ağlamak
+trauen|güvenmek; sich trauen: cesaret etmek
+vertrauen|güvenmek
+Vertrauen|güven
+zurückkehren|geri dönmek
+tauchen|dalmak
+auftauchen|ortaya çıkmak
+verschwinden|kaybolmak
+anhören|dinlemek
+Erzählung|öykü
+beruhigen|sakinleştirmek
+lehnen|yaslamak
+auffallen|dikkat çekmek
+Befehl|emir
+befehlen|emretmek
+einander|birbirine, birbirini
+erstaunlich|şaşırtıcı
+Gipfel|zirve
+empfinden|hissetmek
+bedeutend|önemli
+Zigarette|sigara
+rasch|hızlı, çabuk
+plötzlich|aniden, birden
+Vordergrund|ön plan
+saugen|emmek
+Unsinn|saçmalık
+verbrennen|yakmak, yanmak
+vergehen|geçmek (zaman)
+Lücke|boşluk
+Bewusstsein|bilinç
+Buchstabe|harf
+Erwartung|beklenti
+erwarten|beklemek (ummak)
+Wald|orman
+Baum|ağaç
+Blatt|yaprak; kâğıt
+Himmel|gökyüzü
+Sonne|güneş
+Fluss|nehir
+See|göl; deniz
+Meer|deniz
+Berg|dağ
+Dorf|köy
+Straße|cadde, sokak
+Weg|yol
+weg|gitmiş, uzakta
+Tier|hayvan
+Vogel|kuş
+Katze|kedi
+Hund|köpek
+Pferd|at
+Fisch|balık
+Kopf|baş, kafa
+Haar|saç, kıl
+Gesicht|yüz
+Mund|ağız
+Nase|burun
+Zahn|diş
+Hals|boyun; boğaz
+Rücken|sırt
+Bauch|karın
+Fuß|ayak
+Knie|diz
+Finger|parmak
+Schulter|omuz
+Blut|kan
+Haut|cilt, deri
+Knochen|kemik
+Stuhl|sandalye
+Boden|zemin, yer
+Decke|battaniye; tavan
+Dach|çatı
+Keller|bodrum
+Ecke|köşe
+Glas|bardak; cam
+Flasche|şişe
+Teller|tabak
+Messer|bıçak
+Gabel|çatal
+Tasche|çanta; cep
+Kleid|elbise
+Kleidung|giyim
+Hemd|gömlek
+Jacke|ceket
+Mantel|palto
+Hose|pantolon
+Schuh|ayakkabı
+Geschichte|hikâye; tarih
+Buch|kitap
+Bild|resim
+Brief|mektup
+Wort|kelime
+Satz|cümle
+Sprache|dil
+Frage|soru
+Antwort|cevap
+antworten|cevap vermek
+Leben|hayat, yaşam
+leben|yaşamak
+sterben|ölmek
+schlafen|uyumak
+einschlafen|uykuya dalmak
+aufwachen|uyanmak
+wecken|uyandırmak
+wachsen|büyümek
+schreien|bağırmak
+flüstern|fısıldamak
+schweigen|susmak
+nicken|başıyla onaylamak
+seufzen|iç çekmek
+zittern|titremek
+springen|atlamak
+fallen|düşmek
+fliegen|uçmak
+schwimmen|yüzmek
+werfen|atmak
+brechen|kırmak
+schlagen|vurmak
+schieben|itmek
+drücken|basmak, sıkmak
+reißen|yırtmak, koparmak
+bewegen|hareket ettirmek
+Bewegung|hareket
+erreichen|ulaşmak
+verstehen|anlamak
+erkennen|tanımak, fark etmek
+bemerken|fark etmek
+merken|fark etmek; sich merken: aklında tutmak
+hoffen|umut etmek
+Hoffnung|umut
+wünschen|dilemek
+Wunsch|dilek
+fürchten|korkmak
+lügen|yalan söylemek
+Lüge|yalan
+Wahrheit|gerçek, hakikat
+versprechen|söz vermek
+verzeihen|affetmek
+heiraten|evlenmek
+küssen|öpmek
+Kuss|öpücük
+umarmen|sarılmak
+Mann|adam; koca
+Junge|erkek çocuk
+Kind|çocuk
+Sohn|oğul
+Tochter|kız evlat
+Bruder|erkek kardeş
+Schwester|kız kardeş
+Freund|arkadaş; sevgili
+Fremde|yabancı
+Polizei|polis
+Polizist|polis memuru
+Arzt|doktor
+Lehrer|öğretmen
+Schüler|öğrenci
+Kunde|müşteri
+Gast|misafir
+dunkel|karanlık; koyu
+Dunkelheit|karanlık
+hell|aydınlık; açık (renk)
+schwach|zayıf
+stark|güçlü
+müde|yorgun
+wütend|öfkeli
+böse|kötü; kızgın
+traurig|üzgün
+glücklich|mutlu
+einsam|yalnız
+ruhig|sakin
+Ruhe|sessizlik, huzur
+tief|derin
+breit|geniş
+eng|dar
+schmal|dar, ince
+flach|düz, sığ
+scharf|keskin; acı
+weich|yumuşak
+hart|sert
+mitten in|-in tam ortasında
+vielleicht|belki
+beziehungsweise|yani, daha doğrusu
+gegenwärtig|şu anki
+niemand|hiç kimse
+nirgendwo|hiçbir yerde
+nirgends|hiçbir yerde
+herein|içeri
+hinauf|yukarıya
+hinunter|aşağıya
+herunter|aşağıya
+vorwärts|ileri
+rückwärts|geriye
+seltsam|tuhaf
+merkwürdig|tuhaf
+ziemlich|oldukça
+kaum|neredeyse hiç
+jedoch|ancak, fakat
+sobald|-er -mez
+solange|-dığı sürece
+falls|eğer, -dığı takdirde
+indem|-erek
+sodass|öyle ki
+sonst|yoksa; başka
+bloßen|sadece
+drüben|öbür tarafta
+gestern|dün
+heute|bugün
+morgen|yarın
+Morgen|sabah
+übermorgen|öbür gün
+vorgestern|evvelsi gün
+neulich|geçenlerde
+kürzlich|yakın zamanda
+inzwischen|bu arada
+zunächst|önce, ilk olarak
+schließlich doch|sonunda yine de
+fünfte|beşinci|fünfter,fünften,fünftes,fünftem
+sechste|altıncı|sechster,sechsten,sechstes
+beste|en iyi|besten,bester,bestes,bestem
+erst|ancak, henüz; önce
+Viertel|çeyrek; mahalle
+die Linde|ıhlamur ağacı
+setzen|oturtmak, koymak; sich setzen: oturmak
+fragen|sormak; sich fragen: merak etmek
+freuen|sevindirmek; sich freuen: sevinmek
+interessieren|ilgilendirmek; sich interessieren: ilgilenmek
+vorstellen|tanıtmak; sich vorstellen: kendini tanıtmak, hayal etmek
+ärgern|kızdırmak; sich ärgern: kızmak
+waschen|yıkamak; sich waschen: yıkanmak
+beeilen|sich beeilen: acele etmek
+kümmern|sich kümmern um: ilgilenmek
+unterhalten|eğlendirmek; sich unterhalten: sohbet etmek
+bewerben|sich bewerben: başvurmak
+anmelden|kaydettirmek; sich anmelden: kaydolmak
+ausruhen|sich ausruhen: dinlenmek
+verlieben|sich verlieben: âşık olmak
+verspäten|sich verspäten: gecikmek
+entschuldigen|affetmek; sich entschuldigen: özür dilemek
+wundern|şaşırtmak; sich wundern: şaşırmak
+konzentrieren|sich konzentrieren: odaklanmak
+gewöhnen|alıştırmak; sich gewöhnen an: alışmak
+geben|vermek; es gibt: … var
+spielen|oynamak; çalmak (müzik)
+anders|başka türlü, farklı
+Hamburg|Hamburg (şehir)
+Leipzig|Leipzig (şehir)
+Potsdam|Potsdam (şehir)
+München|Münih (şehir)
+Köln|Köln (şehir)
+Frankfurt|Frankfurt (şehir)
+Stuttgart|Stuttgart (şehir)
+Dresden|Dresden (şehir)
+Wien|Viyana (şehir)
+Zürich|Zürih (şehir)
+-lauter
+-stehenbleiben
+-steckenbleiben
+-Türen

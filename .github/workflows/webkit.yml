@@ -16,3 +16,4 @@ jobs:
       - run: pip install playwright fsrs && playwright install --with-deps webkit
       - run: python3 tests/webkit.py
       - run: MOTOR=webkit python3 tests/zamanlayici.py
+      - run: MOTOR=webkit python3 tests/lesen.py

@@ -49,7 +49,7 @@ def tara(g, tohum, n):
     ok(f'rastgele dokunma {tohum}', not kotu, [len(H), len(set(H)), kotu[:2], H[-6:] if kotu else '']); ok(f'yana taşma yok {tohum}', not tas, list(tas.items())[:4])
 with sync_playwright() as p:
     b, cx, g = telefon(p, sun(KOK), service_workers='block'); E = g.evaluate; w = g.wait_for_timeout; g.wait_for_function("typeof H==='object'"); w(500)
-    for t in ('path', 'cards', 'prac', 'stats', 'set'): E("t=>H.tab({dataset:{t}})", t); w(250); ok(f'{t} sığıyor', not E(TASMA), E(TASMA))
+    for t in ('path', 'cards', 'lesen', 'prac', 'stats', 'set'): E("t=>H.tab({dataset:{t}})", t); w(250); ok(f'{t} sığıyor', not E(TASMA), E(TASMA))
     # her soru türü: ekrana sığıyor, doğru cevap kabul ediliyor, sonraki düğmesi görünür
     E("H.tab({dataset:{t:'path'}})"); r = E("""async()=>{const bek=ms=>new Promise(r=>setTimeout(r,ms)),bad=[],say={};for(let u=0;u<U.length;u+=9)for(let l=0;l<3;l++){startLesson(buildLesson(U[u],l),{mode:'lesson',uid:U[u].id,li:l});await bek(30);for(let i=0;i<L.ex.length;i++){const t=L.ex[i].t;if((say[t]=(say[t]||0)+1)>25)continue;L.i=i;L.checked=false;renderEx();document.getAnimations().forEach(a=>{try{a.finish()}catch(e){}});await bek(8);const w=document.getElementById('lesson');if(w.scrollWidth>document.documentElement.clientWidth+1)bad.push([U[u].id,l,i,t,'taşıyor',w.scrollWidth]);if(/undefined|NaN/.test(w.innerText))bad.push([U[u].id,l,i,t,'undefined'])}quit&&quit();await bek(20)}return[say,bad.slice(0,6),bad.length]}"""); ok('soru ekranları sığıyor', not r[2], r)
     ok('hata yok', not g.hata, g.hata[:3]); g.hata.clear()
